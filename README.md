@@ -5,10 +5,10 @@ Nem tudo precisa estar desenhado.
 Requer Node.js 22+. Abra a pasta tracos e execute `npm install`, depois `npm run dev`. Acesse http://localhost:3000. Em outro terminal `npm run studio` abre http://localhost:3001. `npm test` executa testes do motor. `npm run build` compila os dois apps.
 
 ## Estado real
-Protótipo local jogável, sem credenciais. Vinte conceitos, três idiomas, tutorial, dicas, tentativas, histórico local, compartilhamento de texto e Studio somente leitura. A API usa conteúdo JSON no servidor. O cliente controla contadores na demonstração: NÃO é seguro para ranking competitivo. Não publicar Studio nem usar ranking real antes de implementar autenticação e sessões autoritativas. Não há integração Supabase ativa. Migration e seed SQL são ponto de partida; aplicar em projeto de desenvolvimento e revisar antes de produção. O calendário usa UTC e rotação de vinte conceitos; repetição é esperada. Não há anúncios.
+Protótipo local jogável com cadastro por nickname, senha derivada no servidor, sessão HttpOnly e progresso autoritativo para usuários com Supabase configurado. Vinte conceitos, três idiomas, tutorial, dicas, histórico local, compartilhamento de texto e Studio somente leitura. Sem credenciais Supabase, a experiência continua sendo uma demonstração local e não é segura para ranking. O ranking e os totais dependem da migration `0002_accounts_rankings.sql` e da service role apenas no servidor. O calendário usa UTC e rotação de vinte conceitos; repetição é esperada. Não há anúncios.
 
 ## Supabase
-Execute `npm run seed` para regenerar supabase/seed.sql. Aplique a migration e depois seed no SQL Editor de um projeto de teste. Os desenhos ficam em JSONB privado, inicialmente draft. Próxima etapa: API server-only com conexão PostgreSQL ou RPC restrita, autenticação, transações de sessão, aprovação e calendário. Não exponha schema private nem chaves privilegiadas.
+Execute `npm run seed` para regenerar supabase/seed.sql. Aplique as migrations em ordem e depois o seed no SQL Editor de um projeto de teste. Configure `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` e `SUPABASE_SERVICE_ROLE_KEY` somente no ambiente do servidor. Os desenhos ficam em JSONB privado, inicialmente draft. Ainda faltam rate limit, recuperação de conta, verificação de identidade e hardening de produção. Não exponha schema private nem chaves privilegiadas.
 
 ## Arquitetura
 apps/play e apps/studio; packages/drawing-engine, drawing-schema, game-engine, database, i18n; content/concepts e drawings; scripts; supabase; tests; docs.

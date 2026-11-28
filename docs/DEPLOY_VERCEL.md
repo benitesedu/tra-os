@@ -20,5 +20,7 @@ Root Directory como `apps/studio` e use `npm run build` como build.
 
 ## Variáveis de ambiente
 
-Não há variáveis obrigatórias no protótipo atual. Não publique chaves
-privilegiadas do Supabase; a integração Supabase ainda não está ativa.
+Configure na Vercel as variáveis `NEXT_PUBLIC_SUPABASE_URL` (ou `SUPABASE_URL`)
+e `SUPABASE_SERVICE_ROLE_KEY` como variável server-only. Nunca coloque a
+service role no código do cliente. Aplique as migrations do diretório
+`supabase/migrations` no projeto Supabase antes do primeiro cadastro.

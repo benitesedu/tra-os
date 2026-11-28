@@ -7,6 +7,8 @@
   --tracos-border:#2B323D;
   --tracos-error:#E18B89;
   --tracos-warning:#D7AD55;
+  --tracos-font-min:13px;
+  --tracos-font-body:16px;
   --tracos-radius-card:20px;
   --tracos-radius-control:12px;
 }

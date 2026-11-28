@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'Traços — O desafio diário dos traços',
   description: 'Observe. Imagine. Descubra. Você consegue desvendar o desenho de hoje?',
+  icons: {
+    icon: '/logo.svg',
+  },
   alternates: {
     languages: {
       'pt-BR': siteUrl,
