@@ -1,0 +1,9 @@
+{
+  "id": "fax-machine",
+  "category": "general",
+  "translations": {
+    "pt": "Fax",
+    "en": "Fax machine",
+    "es": "Máquina de fax"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "books",
+  "category": "general",
+  "translations": {
+    "pt": "Livros",
+    "en": "Books",
+    "es": "Libros"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "battery",
+  "category": "general",
+  "translations": {
+    "pt": "Pilha",
+    "en": "Battery",
+    "es": "Pila"
+  }
+}

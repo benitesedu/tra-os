@@ -1,0 +1,9 @@
+{
+  "id": "toilet",
+  "category": "general",
+  "translations": {
+    "pt": "Vaso sanitário",
+    "en": "Toilet",
+    "es": "Inodoro"
+  }
+}

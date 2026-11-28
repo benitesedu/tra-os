@@ -1,0 +1,9 @@
+{
+  "id": "seat",
+  "category": "general",
+  "translations": {
+    "pt": "Assento",
+    "en": "Seat",
+    "es": "Asiento de transporte"
+  }
+}

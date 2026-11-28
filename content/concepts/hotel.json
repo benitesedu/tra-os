@@ -1,0 +1,9 @@
+{
+  "id": "hotel",
+  "category": "general",
+  "translations": {
+    "pt": "Hotel",
+    "en": "Hotel",
+    "es": "Hotel"
+  }
+}

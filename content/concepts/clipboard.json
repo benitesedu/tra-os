@@ -1,0 +1,9 @@
+{
+  "id": "clipboard",
+  "category": "general",
+  "translations": {
+    "pt": "Prancheta",
+    "en": "Clipboard",
+    "es": "Portapapeles"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "lock",
+  "category": "general",
+  "translations": {
+    "pt": "Cadeado",
+    "en": "Lock",
+    "es": "Candado cerrado"
+  }
+}

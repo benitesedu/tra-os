@@ -1,0 +1,9 @@
+{
+  "id": "musical-score",
+  "category": "general",
+  "translations": {
+    "pt": "Partitura musical",
+    "en": "Musical score",
+    "es": "Pentagrama"
+  }
+}

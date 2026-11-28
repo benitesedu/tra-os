@@ -1,0 +1,9 @@
+{
+  "id": "vertical-traffic-light",
+  "category": "general",
+  "translations": {
+    "pt": "Semáforo vertical",
+    "en": "Vertical traffic light",
+    "es": "Semáforo"
+  }
+}

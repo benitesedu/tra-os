@@ -1,0 +1,9 @@
+{
+  "id": "package",
+  "category": "general",
+  "translations": {
+    "pt": "Pacote",
+    "en": "Package",
+    "es": "Paquete"
+  }
+}

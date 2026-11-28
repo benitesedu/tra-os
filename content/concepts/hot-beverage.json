@@ -1,0 +1,9 @@
+{
+  "id": "hot-beverage",
+  "category": "general",
+  "translations": {
+    "pt": "Café",
+    "en": "Hot beverage",
+    "es": "Bebida caliente"
+  }
+}

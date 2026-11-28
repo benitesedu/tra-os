@@ -1,0 +1,9 @@
+{
+  "id": "fish",
+  "category": "general",
+  "translations": {
+    "pt": "Peixe",
+    "en": "Fish",
+    "es": "Pez"
+  }
+}

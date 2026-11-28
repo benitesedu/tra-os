@@ -1,0 +1,9 @@
+{
+  "id": "video-game",
+  "category": "general",
+  "translations": {
+    "pt": "Videogame",
+    "en": "Video game",
+    "es": "Mando de videoconsola"
+  }
+}

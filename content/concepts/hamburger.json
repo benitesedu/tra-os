@@ -1,0 +1,9 @@
+{
+  "id": "hamburger",
+  "category": "general",
+  "translations": {
+    "pt": "Hambúrguer",
+    "en": "Hamburger",
+    "es": "Hamburguesa"
+  }
+}

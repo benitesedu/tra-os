@@ -1,0 +1,9 @@
+{
+  "id": "pill",
+  "category": "general",
+  "translations": {
+    "pt": "Comprimido",
+    "en": "Pill",
+    "es": "Píldora"
+  }
+}

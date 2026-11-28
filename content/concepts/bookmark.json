@@ -1,0 +1,9 @@
+{
+  "id": "bookmark",
+  "category": "general",
+  "translations": {
+    "pt": "Marcador de página",
+    "en": "Bookmark",
+    "es": "Marcapáginas"
+  }
+}

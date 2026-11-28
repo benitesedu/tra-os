@@ -1,0 +1,9 @@
+{
+  "id": "ticket",
+  "category": "general",
+  "translations": {
+    "pt": "Ingresso",
+    "en": "Ticket",
+    "es": "Tique"
+  }
+}

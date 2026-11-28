@@ -1,0 +1,9 @@
+{
+  "id": "oncoming-taxi",
+  "category": "general",
+  "translations": {
+    "pt": "Táxi se aproximando",
+    "en": "Oncoming taxi",
+    "es": "Taxi próximo"
+  }
+}

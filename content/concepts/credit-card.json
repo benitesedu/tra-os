@@ -1,0 +1,9 @@
+{
+  "id": "credit-card",
+  "category": "general",
+  "translations": {
+    "pt": "Cartão de crédito",
+    "en": "Credit card",
+    "es": "Tarjeta de crédito"
+  }
+}

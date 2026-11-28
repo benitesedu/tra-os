@@ -1,0 +1,9 @@
+{
+  "id": "bird",
+  "category": "general",
+  "translations": {
+    "pt": "Pássaro",
+    "en": "Bird",
+    "es": "Pájaro"
+  }
+}

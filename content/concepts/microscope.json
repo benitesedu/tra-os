@@ -1,0 +1,9 @@
+{
+  "id": "microscope",
+  "category": "general",
+  "translations": {
+    "pt": "Microscópio",
+    "en": "Microscope",
+    "es": "Microscopio"
+  }
+}

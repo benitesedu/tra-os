@@ -1,0 +1,9 @@
+{
+  "id": "snake",
+  "category": "general",
+  "translations": {
+    "pt": "Cobra",
+    "en": "Snake",
+    "es": "Serpiente"
+  }
+}

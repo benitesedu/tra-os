@@ -1,0 +1,9 @@
+{
+  "id": "penguin",
+  "category": "general",
+  "translations": {
+    "pt": "Pinguim",
+    "en": "Penguin",
+    "es": "Pingüino"
+  }
+}

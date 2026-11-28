@@ -1,0 +1,9 @@
+{
+  "id": "banana",
+  "category": "general",
+  "translations": {
+    "pt": "Banana",
+    "en": "Banana",
+    "es": "Plátano"
+  }
+}

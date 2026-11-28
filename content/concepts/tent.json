@@ -1,0 +1,9 @@
+{
+  "id": "tent",
+  "category": "general",
+  "translations": {
+    "pt": "Barraca",
+    "en": "Tent",
+    "es": "Tienda de campaña"
+  }
+}

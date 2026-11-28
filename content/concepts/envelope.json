@@ -1,0 +1,9 @@
+{
+  "id": "envelope",
+  "category": "general",
+  "translations": {
+    "pt": "Envelope",
+    "en": "Envelope",
+    "es": "Sobre"
+  }
+}

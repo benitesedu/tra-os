@@ -1,0 +1,9 @@
+{
+  "id": "floppy-disk",
+  "category": "general",
+  "translations": {
+    "pt": "Disquete",
+    "en": "Floppy disk",
+    "es": "Disquete"
+  }
+}

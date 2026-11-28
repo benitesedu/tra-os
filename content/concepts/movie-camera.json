@@ -1,0 +1,9 @@
+{
+  "id": "movie-camera",
+  "category": "general",
+  "translations": {
+    "pt": "Câmera de cinema",
+    "en": "Movie camera",
+    "es": "Cámara de cine"
+  }
+}

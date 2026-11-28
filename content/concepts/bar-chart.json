@@ -1,0 +1,9 @@
+{
+  "id": "bar-chart",
+  "category": "general",
+  "translations": {
+    "pt": "Gráfico de barras",
+    "en": "Bar chart",
+    "es": "Gráfico de barras"
+  }
+}

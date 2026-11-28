@@ -1,0 +1,9 @@
+{
+  "id": "postbox",
+  "category": "general",
+  "translations": {
+    "pt": "Caixa de correio",
+    "en": "Postbox",
+    "es": "Buzón"
+  }
+}

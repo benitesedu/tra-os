@@ -1,0 +1,9 @@
+{
+  "id": "newspaper",
+  "category": "general",
+  "translations": {
+    "pt": "Jornal",
+    "en": "Newspaper",
+    "es": "Periódico"
+  }
+}

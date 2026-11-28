@@ -1,0 +1,9 @@
+{
+  "id": "chicken",
+  "category": "general",
+  "translations": {
+    "pt": "Galinha",
+    "en": "Chicken",
+    "es": "Gallina"
+  }
+}

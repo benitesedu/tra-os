@@ -1,0 +1,9 @@
+{
+  "id": "cat",
+  "category": "general",
+  "translations": {
+    "pt": "Gato",
+    "en": "Cat",
+    "es": "Gato"
+  }
+}

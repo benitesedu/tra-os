@@ -1,0 +1,9 @@
+{
+  "id": "game-die",
+  "category": "general",
+  "translations": {
+    "pt": "Jogo de dado",
+    "en": "Game die",
+    "es": "Dado"
+  }
+}

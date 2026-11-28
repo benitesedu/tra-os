@@ -1,0 +1,9 @@
+{
+  "id": "mouse",
+  "category": "general",
+  "translations": {
+    "pt": "Camundongo",
+    "en": "Mouse",
+    "es": "Ratón"
+  }
+}

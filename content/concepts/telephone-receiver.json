@@ -1,0 +1,9 @@
+{
+  "id": "telephone-receiver",
+  "category": "general",
+  "translations": {
+    "pt": "Telefone",
+    "en": "Telephone receiver",
+    "es": "Auricular de teléfono"
+  }
+}

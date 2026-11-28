@@ -1,0 +1,9 @@
+{
+  "id": "memo",
+  "category": "general",
+  "translations": {
+    "pt": "Memorando",
+    "en": "Memo",
+    "es": "Cuaderno de notas"
+  }
+}

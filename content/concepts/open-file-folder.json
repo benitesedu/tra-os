@@ -1,0 +1,9 @@
+{
+  "id": "open-file-folder",
+  "category": "general",
+  "translations": {
+    "pt": "Pasta de arquivos aberta",
+    "en": "Open file folder",
+    "es": "Carpeta de archivos abierta"
+  }
+}

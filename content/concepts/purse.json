@@ -1,0 +1,9 @@
+{
+  "id": "purse",
+  "category": "general",
+  "translations": {
+    "pt": "Bolsinha",
+    "en": "Purse",
+    "es": "Monedero"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobile-phone",
+  "category": "general",
+  "translations": {
+    "pt": "Telefone celular",
+    "en": "Mobile phone",
+    "es": "Teléfono móvil"
+  }
+}

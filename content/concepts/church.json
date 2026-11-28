@@ -1,0 +1,9 @@
+{
+  "id": "church",
+  "category": "general",
+  "translations": {
+    "pt": "Igreja",
+    "en": "Church",
+    "es": "Iglesia"
+  }
+}

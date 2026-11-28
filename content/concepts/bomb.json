@@ -1,0 +1,9 @@
+{
+  "id": "bomb",
+  "category": "general",
+  "translations": {
+    "pt": "Bomba",
+    "en": "Bomb",
+    "es": "Bomba"
+  }
+}

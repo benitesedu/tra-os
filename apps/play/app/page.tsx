@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { BookOpen, History } from 'lucide-react';
 import { AppHeader, AppNavigation, AnswerInput, AuthScreen, DailyChallengeCard, DailyChallengeHeader, DrawingCard, DrawingLoading, GameResult, HintButton, LanguageChallengeCard, LanguageSelector, NavigationCard, PlayerStats, PrimaryButton, RankingPanel, TutorialGame, WeeklyProgressCalendar } from './components';
 import { DrawingView } from '../../../packages/drawing-engine';
-import { library } from '../../../packages/database/content';
+import { CONTENT_COUNT } from '../../../packages/database/content-meta';
 import { dailyIndex, normalize } from '../../../packages/game-engine/index.mjs';
 import { messages } from '../../../packages/i18n';
 import trainingDrawingJson from '../../../content/training/bicycle.json';
@@ -75,6 +75,7 @@ export default function Page() {
   const [screen, setScreen] = useState<Screen>('home');
   const [games, setGames] = useState<Record<string, Game>>({});
   const [ready, setReady] = useState(false);
+  const [authReady, setAuthReady] = useState(false);
   const [guess, setGuess] = useState('');
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState('');
@@ -94,7 +95,7 @@ export default function Page() {
   const attempts = game.attempts || [];
   const ended = Boolean(result?.won || result?.failed);
   const possiblePoints = Math.max(0, 100 - (game.level - 1) * 15 - game.errors * 5);
-  const challengeNumberFor = (language: Lang) => `#${String(dailyIndex(day(), language, library.length) + 1).padStart(3, '0')}`;
+  const challengeNumberFor = (language: Lang) => `#${String(dailyIndex(day(), language, CONTENT_COUNT) + 1).padStart(3, '0')}`;
   const challengeNumber = challengeNumberFor(locale);
   const primaryChallengeNumber = challengeNumberFor(primary);
   const primaryGame = games[`${day()}:${primary}`];
@@ -107,32 +108,40 @@ export default function Page() {
   const trainingAnswer = ({ pt: 'Bicicleta', en: 'Bicycle', es: 'Bicicleta' } as const)[ui];
 
   useEffect(() => {
-    void fetch('/api/auth').then((response) => response.json()).then((data) => setUser(data.user || null)).catch(() => undefined);
+    void fetch('/api/auth').then((response) => response.json()).then((data) => setUser(data.user || null)).catch(() => undefined).finally(() => setAuthReady(true));
   }, []);
 
   useEffect(() => {
+    if (!authReady) return;
+    let cancelled = false;
     try {
       const prefs = JSON.parse(localStorage.getItem('tracos-prefs') || 'null');
       const completed = Boolean(prefs?.tutorialCompleted);
       if (prefs) { setUi(prefs.ui); setPrimary(prefs.primary); setEnabled(prefs.enabled); setLocale(prefs.primary); setTutorialCompleted(completed); setScreen('home'); }
-      const saved = JSON.parse(localStorage.getItem('tracos-games') || '{}');
-      const migrated = Object.fromEntries(Object.entries(saved).map(([itemKey, item]) => {
-        const oldGame = item as Game;
-        return [itemKey, oldGame.result && !oldGame.result.wordLength ? { level: oldGame.level || 1, errors: oldGame.errors || 0, attempts: [] } : { ...oldGame, attempts: oldGame.attempts || [] }];
-      }));
-      setGames(migrated);
+      if (!user) {
+        const saved = JSON.parse(localStorage.getItem('tracos-games') || '{}');
+        const migrated = Object.fromEntries(Object.entries(saved).map(([itemKey, item]) => {
+          const oldGame = item as Game;
+          return [itemKey, oldGame.result && !oldGame.result.wordLength ? { level: oldGame.level || 1, errors: oldGame.errors || 0, attempts: [] } : { ...oldGame, attempts: oldGame.attempts || [] }];
+        }));
+        setGames(migrated);
+        setReady(true);
+      } else {
+        void fetch('/api/history').then(async (response) => { const data = await response.json(); if (!response.ok) throw new Error(data.error); const remoteGames = Object.fromEntries((data.entries || []).map((entry: { challenge_date: string; language_code: Lang; points: number; won: boolean; hints: number; errors: number }) => [`${entry.challenge_date}:${entry.language_code}`, { level: Math.min(5, entry.hints + 1), errors: entry.errors, attempts: [], result: { day: entry.challenge_date, locale: entry.language_code, wordLength: 0, feedback: [], drawing: trainingDrawing, won: entry.won, failed: !entry.won, errors: entry.errors, points: entry.points, answer: null } }])); if (!cancelled) { setGames(remoteGames); setReady(true); } }).catch(() => { if (!cancelled) { setGames({}); setReady(true); } });
+      }
     } catch {
       // Ignore malformed local demo data and start with clean preferences.
+      setGames({}); setReady(true);
     }
-    setReady(true);
-  }, []);
+    return () => { cancelled = true; };
+  }, [authReady, user]);
 
   useEffect(() => {
-    if (ready) {
+    if (ready && !user) {
       localStorage.setItem('tracos-prefs', JSON.stringify({ ui, primary, enabled, tutorialCompleted }));
       localStorage.setItem('tracos-games', JSON.stringify(games));
     }
-  }, [ready, ui, primary, enabled, tutorialCompleted, games]);
+  }, [ready, user, ui, primary, enabled, tutorialCompleted, games]);
 
   async function request(level: number, errors: number, answer?: string, action: 'start' | 'hint' | 'guess' = answer ? 'guess' : 'start') {
     setBusy(true); setNotice('');

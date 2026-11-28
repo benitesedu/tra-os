@@ -1,0 +1,9 @@
+{
+  "id": "bank",
+  "category": "general",
+  "translations": {
+    "pt": "Banco",
+    "en": "Bank",
+    "es": "Banco"
+  }
+}

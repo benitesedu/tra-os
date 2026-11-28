@@ -1,0 +1,9 @@
+{
+  "id": "ambulance",
+  "category": "general",
+  "translations": {
+    "pt": "Ambulância",
+    "en": "Ambulance",
+    "es": "Ambulancia"
+  }
+}

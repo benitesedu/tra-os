@@ -1,0 +1,9 @@
+{
+  "id": "personal-computer",
+  "category": "general",
+  "translations": {
+    "pt": "Laptop",
+    "en": "Personal computer",
+    "es": "Ordenador portátil"
+  }
+}

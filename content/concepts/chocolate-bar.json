@@ -1,0 +1,9 @@
+{
+  "id": "chocolate-bar",
+  "category": "general",
+  "translations": {
+    "pt": "Chocolate",
+    "en": "Chocolate bar",
+    "es": "Tableta de chocolate"
+  }
+}

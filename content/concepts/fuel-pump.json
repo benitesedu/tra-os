@@ -1,0 +1,9 @@
+{
+  "id": "fuel-pump",
+  "category": "general",
+  "translations": {
+    "pt": "Posto de gasolina",
+    "en": "Fuel pump",
+    "es": "Surtidor de gasolina"
+  }
+}

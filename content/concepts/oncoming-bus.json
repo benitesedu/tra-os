@@ -1,0 +1,9 @@
+{
+  "id": "oncoming-bus",
+  "category": "general",
+  "translations": {
+    "pt": "Ônibus se aproximando",
+    "en": "Oncoming bus",
+    "es": "Autobús próximo"
+  }
+}

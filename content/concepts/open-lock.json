@@ -1,0 +1,9 @@
+{
+  "id": "open-lock",
+  "category": "general",
+  "translations": {
+    "pt": "Cadeado aberto",
+    "en": "Open lock",
+    "es": "Candado abierto"
+  }
+}

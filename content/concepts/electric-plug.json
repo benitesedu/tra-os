@@ -1,0 +1,9 @@
+{
+  "id": "electric-plug",
+  "category": "general",
+  "translations": {
+    "pt": "Tomada elétrica",
+    "en": "Electric plug",
+    "es": "Enchufe eléctrico"
+  }
+}

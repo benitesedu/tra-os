@@ -1,0 +1,9 @@
+{
+  "id": "t-shirt",
+  "category": "general",
+  "translations": {
+    "pt": "Camiseta",
+    "en": "T-shirt",
+    "es": "Camiseta"
+  }
+}

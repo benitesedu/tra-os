@@ -1,0 +1,9 @@
+{
+  "id": "microphone",
+  "category": "general",
+  "translations": {
+    "pt": "Microfone",
+    "en": "Microphone",
+    "es": "Micrófono"
+  }
+}

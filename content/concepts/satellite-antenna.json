@@ -1,0 +1,9 @@
+{
+  "id": "satellite-antenna",
+  "category": "general",
+  "translations": {
+    "pt": "Antena parabólica",
+    "en": "Satellite antenna",
+    "es": "Antena de satélite"
+  }
+}

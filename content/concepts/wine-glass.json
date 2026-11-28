@@ -1,0 +1,9 @@
+{
+  "id": "wine-glass",
+  "category": "general",
+  "translations": {
+    "pt": "Vinho",
+    "en": "Wine glass",
+    "es": "Copa de vino"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "door",
+  "category": "general",
+  "translations": {
+    "pt": "Porta",
+    "en": "Door",
+    "es": "Puerta"
+  }
+}

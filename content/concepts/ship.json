@@ -1,0 +1,9 @@
+{
+  "id": "ship",
+  "category": "general",
+  "translations": {
+    "pt": "Navio",
+    "en": "Ship",
+    "es": "Barco"
+  }
+}

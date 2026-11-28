@@ -1,0 +1,9 @@
+{
+  "id": "file-folder",
+  "category": "general",
+  "translations": {
+    "pt": "Pasta de arquivos",
+    "en": "File folder",
+    "es": "Carpeta de archivos"
+  }
+}

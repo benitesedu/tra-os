@@ -1,0 +1,9 @@
+{
+  "id": "beer-mug",
+  "category": "general",
+  "translations": {
+    "pt": "Cerveja",
+    "en": "Beer mug",
+    "es": "Jarra de cerveza"
+  }
+}

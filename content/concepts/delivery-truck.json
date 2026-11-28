@@ -1,0 +1,9 @@
+{
+  "id": "delivery-truck",
+  "category": "general",
+  "translations": {
+    "pt": "Caminhão de entrega",
+    "en": "Delivery truck",
+    "es": "Camión de reparto"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "police-car",
+  "category": "general",
+  "translations": {
+    "pt": "Viatura policial",
+    "en": "Police car",
+    "es": "Coche de policía"
+  }
+}

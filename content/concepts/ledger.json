@@ -1,0 +1,9 @@
+{
+  "id": "ledger",
+  "category": "general",
+  "translations": {
+    "pt": "Livro contábil",
+    "en": "Ledger",
+    "es": "Libro de contabilidad"
+  }
+}

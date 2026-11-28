@@ -1,0 +1,9 @@
+{
+  "id": "hospital",
+  "category": "general",
+  "translations": {
+    "pt": "Hospital",
+    "en": "Hospital",
+    "es": "Hospital"
+  }
+}

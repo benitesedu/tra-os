@@ -1,0 +1,9 @@
+{
+  "id": "automobile",
+  "category": "general",
+  "translations": {
+    "pt": "Carro",
+    "en": "Automobile",
+    "es": "Coche"
+  }
+}

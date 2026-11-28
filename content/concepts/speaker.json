@@ -1,0 +1,9 @@
+{
+  "id": "speaker",
+  "category": "general",
+  "translations": {
+    "pt": "Alto-falante com volume baixo",
+    "en": "Speaker",
+    "es": "Altavoz a volumen bajo"
+  }
+}

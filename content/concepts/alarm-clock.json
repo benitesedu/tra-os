@@ -1,0 +1,9 @@
+{
+  "id": "alarm-clock",
+  "category": "general",
+  "translations": {
+    "pt": "Despertador",
+    "en": "Alarm clock",
+    "es": "Reloj despertador"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "bus-stop",
+  "category": "general",
+  "translations": {
+    "pt": "Ponto de ônibus",
+    "en": "Bus stop",
+    "es": "Parada de autobús"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "taxi",
+  "category": "general",
+  "translations": {
+    "pt": "Táxi",
+    "en": "Taxi",
+    "es": "Taxi"
+  }
+}

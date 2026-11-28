@@ -1,0 +1,9 @@
+{
+  "id": "horse",
+  "category": "general",
+  "translations": {
+    "pt": "Cavalo",
+    "en": "Horse",
+    "es": "Caballo"
+  }
+}

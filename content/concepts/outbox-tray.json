@@ -1,0 +1,9 @@
+{
+  "id": "outbox-tray",
+  "category": "general",
+  "translations": {
+    "pt": "Bandeja de saída",
+    "en": "Outbox tray",
+    "es": "Bandeja de salida"
+  }
+}
