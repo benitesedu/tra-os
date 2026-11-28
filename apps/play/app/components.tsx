@@ -74,8 +74,8 @@ export function WeeklyProgressCalendar({ days, range, completed, total, labels }
   return <section className="weekly-card"><div className="section-heading"><div><h2>{labels.title}</h2><small>{range}</small></div><CalendarDays size={18} /></div><div className="week-days">{days.map((day) => { const Icon = statusIcon[day.status]; return <div className={`week-day ${day.status} ${day.current ? 'current' : ''}`} key={day.date} aria-label={`${day.weekday} ${day.number}: ${labels[day.status]}`}><span>{day.weekday}</span><strong>{day.number}</strong><Icon size={13} /></div>; })}</div><div className="week-summary"><span>{completed} / {total} {labels.completed}</span><span>{Math.round((completed / Math.max(total, 1)) * 100)}%</span></div><div className="week-progress"><span style={{ width: `${(completed / Math.max(total, 1)) * 100}%` }} /></div></section>;
 }
 
-export function DailyChallengeCard({ actionLabel, onPlay, accountPrompt, accountLabel, onCreateAccount }: { actionLabel: string; onPlay: () => void; accountPrompt?: string; accountLabel?: string; onCreateAccount?: () => void }) {
-  return <section className="daily-card daily-card-compact"><button className="primary-button" onClick={onPlay}>{actionLabel}<ArrowRight size={18} strokeWidth={1.8} /></button>{accountPrompt && accountLabel && onCreateAccount && <div className="daily-account-prompt"><span>{accountPrompt}</span><button onClick={onCreateAccount}>{accountLabel}</button></div>}</section>;
+export function DailyChallengeCard({ actionLabel, onPlay, guestPlayLabel, onGuestPlay }: { actionLabel: string; onPlay: () => void; guestPlayLabel?: string; onGuestPlay?: () => void }) {
+  return <section className="daily-card daily-card-compact"><button className="primary-button" onClick={onPlay}>{actionLabel}<ArrowRight size={18} strokeWidth={1.8} /></button>{guestPlayLabel && onGuestPlay && <button className="daily-guest-link" onClick={onGuestPlay}>{guestPlayLabel}</button>}</section>;
 }
 
 export function PlayerStats({ stats, labels }: { stats: { accuracy: number; points: number; streak: number }; labels: { accuracy: string; points: string; streak: string } }) {

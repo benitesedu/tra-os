@@ -8,4 +8,6 @@ As migrations em `supabase/migrations` definem conteúdo privado, perfis, autent
 
 `analytics_sessions` registra acessos anônimos ou autenticados. `analytics_events` é a tabela geral de eventos para todos os jogos: telas, início/abandono, tentativas, solicitações de traços/dicas, resultados e novos eventos de jogos futuros.
 
+`content_availability` controla a publicação de cada conceito por jogo. A ausência de uma linha significa `enabled = true`, portanto todo o catálogo começa ativo; o Admin grava apenas as alterações feitas na galeria. O desafio consulta essa tabela antes de escolher o conceito do dia.
+
 Use `game_key` para separar jogos, `event_name` em formato `objeto.acao`, `screen_key` para telas e `event_data` somente para dados não sensíveis específicos do evento. Os eventos devem ser enviados pelo servidor com `request_id` para permitir idempotência/diagnóstico. Não registrar respostas, senhas, tokens, IP bruto ou texto livre vindo do usuário. As tabelas não aceitam acesso de `anon` ou `authenticated`.
