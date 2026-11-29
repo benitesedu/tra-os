@@ -8,14 +8,14 @@ import '@fontsource/inter/600.css';
 import '@fontsource/inter/700.css';
 
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://gametraits.vercel.app').replace(/\/$/, '');
-const ogImage = `${siteUrl}/og-image.png`;
+const ogImage = `${siteUrl}/kurio/og-image.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Traços — O desafio diário dos traços',
-  description: 'Observe. Imagine. Descubra. Você consegue desvendar o desenho de hoje?',
+  title: 'Kurio — Jogue. Descubra. Aprenda.',
+  description: 'Jogos diários para jogar, descobrir e aprender.',
   icons: {
-    icon: '/logo.svg',
+    icon: '/kurio/favicon.svg',
   },
   alternates: {
     languages: {
@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Traços — O desafio diário dos traços',
-    description: 'Observe. Imagine. Descubra. Você consegue desvendar o desenho de hoje?',
+    title: 'Kurio — Jogue. Descubra. Aprenda.',
+    description: 'Jogos diários para jogar, descobrir e aprender.',
     url: siteUrl,
-    siteName: 'TRAÇOS',
+    siteName: 'KURIO',
     locale: 'pt_BR',
     alternateLocale: ['en_US', 'es_ES'],
     type: 'website',
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Traços — O desafio diário dos traços',
-    description: 'Observe. Imagine. Descubra. Você consegue desvendar o desenho de hoje?',
+    title: 'Kurio — Jogue. Descubra. Aprenda.',
+    description: 'Jogos diários para jogar, descobrir e aprender.',
     images: [ogImage],
   },
 };

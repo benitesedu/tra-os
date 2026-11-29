@@ -2,7 +2,7 @@
   "id": "incoming-envelope",
   "category": "general",
   "translations": {
-    "pt": "Envelope chegando",
+    "pt": "Envelope",
     "en": "Incoming envelope",
     "es": "Sobre entrante"
   }

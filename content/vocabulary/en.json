@@ -1,0 +1,6937 @@
+[
+  {
+    "id": "word-account",
+    "word": "account",
+    "normalized": "ACCOUNT",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "conta",
+      "en": "account",
+      "es": "cuenta",
+      "fr": "compte"
+    },
+    "definitions": {
+      "pt-BR": "Registro de operações financeiras.",
+      "en": "Record of financial transactions.",
+      "es": "Registro de operaciones financieras.",
+      "fr": "Registre d'opérations financières."
+    }
+  },
+  {
+    "id": "word-active",
+    "word": "active",
+    "normalized": "ACTIVE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "ativo",
+      "en": "active",
+      "es": "activo",
+      "fr": "actif"
+    },
+    "definitions": {
+      "pt-BR": "Que está em atividade.",
+      "en": "Engaged in activity.",
+      "es": "Que está en actividad.",
+      "fr": "Qui est en activité."
+    }
+  },
+  {
+    "id": "word-actress",
+    "word": "actress",
+    "normalized": "ACTRESS",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "atriz",
+      "en": "actress",
+      "es": "actriz",
+      "fr": "actrice"
+    },
+    "definitions": {
+      "pt-BR": "Mulher que interpreta personagens.",
+      "en": "Woman who portrays characters.",
+      "es": "Mujer que interpreta personajes.",
+      "fr": "Femme qui interprète des personnages."
+    }
+  },
+  {
+    "id": "word-adore",
+    "word": "adore",
+    "normalized": "ADORE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "adorar",
+      "en": "adore",
+      "es": "adorar",
+      "fr": "adorer"
+    },
+    "definitions": {
+      "pt-BR": "Gostar intensamente de alguém ou algo.",
+      "en": "Love someone or something intensely.",
+      "es": "Querer intensamente a alguien o algo.",
+      "fr": "Aimer intensément quelqu'un ou quelque chose."
+    }
+  },
+  {
+    "id": "word-adult",
+    "word": "adult",
+    "normalized": "ADULT",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "adulto",
+      "en": "adult",
+      "es": "adulto",
+      "fr": "adulte"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que atingiu a idade adulta.",
+      "en": "Person who has reached adulthood.",
+      "es": "Persona que ha alcanzado la edad adulta.",
+      "fr": "Personne ayant atteint l'âge adulte."
+    }
+  },
+  {
+    "id": "word-advance",
+    "word": "advance",
+    "normalized": "ADVANCE",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "avanço",
+      "en": "advance",
+      "es": "avance",
+      "fr": "avancée"
+    },
+    "definitions": {
+      "pt-BR": "Movimento em direção a uma meta.",
+      "en": "Movement toward a goal.",
+      "es": "Movimiento hacia una meta.",
+      "fr": "Mouvement vers un objectif."
+    }
+  },
+  {
+    "id": "word-alarm",
+    "word": "alarm",
+    "normalized": "ALARM",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "alarme",
+      "en": "alarm",
+      "es": "alarma",
+      "fr": "alarme"
+    },
+    "definitions": {
+      "pt-BR": "Sinal ou aparelho que alerta.",
+      "en": "Signal or device that warns.",
+      "es": "Señal o aparato que alerta.",
+      "fr": "Signal ou appareil qui avertit."
+    }
+  },
+  {
+    "id": "word-anchor",
+    "word": "anchor",
+    "normalized": "ANCHOR",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "âncora",
+      "en": "anchor",
+      "es": "ancla",
+      "fr": "ancre"
+    },
+    "definitions": {
+      "pt-BR": "Peça que mantém embarcação parada.",
+      "en": "Device that holds a vessel in place.",
+      "es": "Pieza que mantiene una embarcación inmóvil.",
+      "fr": "Dispositif maintenant un bateau en place."
+    }
+  },
+  {
+    "id": "word-ancient",
+    "word": "ancient",
+    "normalized": "ANCIENT",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "antigo",
+      "en": "ancient",
+      "es": "antiguo",
+      "fr": "ancien"
+    },
+    "definitions": {
+      "pt-BR": "Que pertence a um passado distante.",
+      "en": "Belonging to the distant past.",
+      "es": "Que pertenece a un pasado lejano.",
+      "fr": "Qui appartient à un passé lointain."
+    }
+  },
+  {
+    "id": "word-anger",
+    "word": "anger",
+    "normalized": "ANGER",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "raiva",
+      "en": "anger",
+      "es": "rabia",
+      "fr": "colère"
+    },
+    "definitions": {
+      "pt-BR": "Sentimento de irritação intensa.",
+      "en": "Feeling of intense irritation.",
+      "es": "Sentimiento de irritación intensa.",
+      "fr": "Sentiment de forte irritation."
+    }
+  },
+  {
+    "id": "word-angry",
+    "word": "angry",
+    "normalized": "ANGRY",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "bravo",
+      "en": "angry",
+      "es": "enojado",
+      "fr": "fâché"
+    },
+    "definitions": {
+      "pt-BR": "Que sente forte irritação.",
+      "en": "Feeling strong irritation.",
+      "es": "Que siente fuerte irritación.",
+      "fr": "Qui éprouve une forte irritation."
+    }
+  },
+  {
+    "id": "word-animal",
+    "word": "animal",
+    "normalized": "ANIMAL",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "animal",
+      "en": "animal",
+      "es": "animal",
+      "fr": "animal"
+    },
+    "definitions": {
+      "pt-BR": "Ser vivo multicelular que se alimenta de matéria orgânica.",
+      "en": "Multicellular living organism feeding on organic matter.",
+      "es": "Ser vivo multicelular que se alimenta de materia orgánica.",
+      "fr": "Être vivant multicellulaire se nourrissant de matière organique."
+    }
+  },
+  {
+    "id": "word-antenna",
+    "word": "antenna",
+    "normalized": "ANTENNA",
+    "length": 7,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "antena",
+      "en": "antenna",
+      "es": "antena",
+      "fr": "antenne"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que recebe ou transmite ondas.",
+      "en": "Device receiving or transmitting waves.",
+      "es": "Dispositivo que recibe o transmite ondas.",
+      "fr": "Dispositif recevant ou émettant des ondes."
+    }
+  },
+  {
+    "id": "word-anxious",
+    "word": "anxious",
+    "normalized": "ANXIOUS",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "ansioso",
+      "en": "anxious",
+      "es": "ansioso",
+      "fr": "anxieux"
+    },
+    "definitions": {
+      "pt-BR": "Que sente preocupação ou inquietação.",
+      "en": "Feeling worry or unease.",
+      "es": "Que siente preocupación o inquietud.",
+      "fr": "Qui éprouve de l'inquiétude."
+    }
+  },
+  {
+    "id": "word-arrive",
+    "word": "arrive",
+    "normalized": "ARRIVE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "chegar",
+      "en": "arrive",
+      "es": "llegar",
+      "fr": "arriver"
+    },
+    "definitions": {
+      "pt-BR": "Alcançar um destino.",
+      "en": "Reach a destination.",
+      "es": "Alcanzar un destino.",
+      "fr": "Atteindre une destination."
+    }
+  },
+  {
+    "id": "word-artery",
+    "word": "artery",
+    "normalized": "ARTERY",
+    "length": 6,
+    "category": "body",
+    "translations": {
+      "pt-BR": "artéria",
+      "en": "artery",
+      "es": "arteria",
+      "fr": "artère"
+    },
+    "definitions": {
+      "pt-BR": "Vaso que leva sangue para fora do coração.",
+      "en": "Vessel carrying blood away from the heart.",
+      "es": "Vaso que lleva sangre desde el corazón.",
+      "fr": "Vaisseau transportant le sang hors du cœur."
+    }
+  },
+  {
+    "id": "word-artist",
+    "word": "artist",
+    "normalized": "ARTIST",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "artista",
+      "en": "artist",
+      "es": "artista",
+      "fr": "artiste"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que pratica uma arte.",
+      "en": "Person who practices an art.",
+      "es": "Persona que practica un arte.",
+      "fr": "Personne qui pratique un art."
+    }
+  },
+  {
+    "id": "word-athlete",
+    "word": "athlete",
+    "normalized": "ATHLETE",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "atleta",
+      "en": "athlete",
+      "es": "atleta",
+      "fr": "athlète"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que pratica esporte.",
+      "en": "Person who practices sport.",
+      "es": "Persona que practica deporte.",
+      "fr": "Personne qui pratique un sport."
+    }
+  },
+  {
+    "id": "word-attic",
+    "word": "attic",
+    "normalized": "ATTIC",
+    "length": 5,
+    "category": "places",
+    "translations": {
+      "pt-BR": "sótão",
+      "en": "attic",
+      "es": "ático",
+      "fr": "grenier"
+    },
+    "definitions": {
+      "pt-BR": "Espaço situado sob o telhado.",
+      "en": "Space located beneath a roof.",
+      "es": "Espacio situado bajo el tejado.",
+      "fr": "Espace situé sous le toit."
+    }
+  },
+  {
+    "id": "word-author",
+    "word": "author",
+    "normalized": "AUTHOR",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "autor",
+      "en": "author",
+      "es": "autor",
+      "fr": "auteur"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que cria uma obra.",
+      "en": "Person who creates a work.",
+      "es": "Persona que crea una obra.",
+      "fr": "Personne qui crée une œuvre."
+    }
+  },
+  {
+    "id": "word-autumn",
+    "word": "autumn",
+    "normalized": "AUTUMN",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "outono",
+      "en": "autumn",
+      "es": "otoño",
+      "fr": "automne"
+    },
+    "definitions": {
+      "pt-BR": "Estação entre verão e inverno.",
+      "en": "Season between summer and winter.",
+      "es": "Estación entre verano e invierno.",
+      "fr": "Saison entre l'été et l'hiver."
+    }
+  },
+  {
+    "id": "word-avenue",
+    "word": "avenue",
+    "normalized": "AVENUE",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "avenida",
+      "en": "avenue",
+      "es": "avenida",
+      "fr": "avenue"
+    },
+    "definitions": {
+      "pt-BR": "Via urbana geralmente larga.",
+      "en": "Usually wide urban road.",
+      "es": "Vía urbana generalmente ancha.",
+      "fr": "Voie urbaine généralement large."
+    }
+  },
+  {
+    "id": "word-bacon",
+    "word": "bacon",
+    "normalized": "BACON",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "bacon",
+      "en": "bacon",
+      "es": "tocino",
+      "fr": "bacon"
+    },
+    "definitions": {
+      "pt-BR": "Carne suína curada geralmente da barriga.",
+      "en": "Cured pork usually from the belly.",
+      "es": "Carne de cerdo curada generalmente del vientre.",
+      "fr": "Viande de porc salée généralement issue du ventre."
+    }
+  },
+  {
+    "id": "word-balance",
+    "word": "balance",
+    "normalized": "BALANCE",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "saldo",
+      "en": "balance",
+      "es": "saldo",
+      "fr": "solde"
+    },
+    "definitions": {
+      "pt-BR": "Valor restante em uma conta.",
+      "en": "Amount remaining in an account.",
+      "es": "Importe restante en una cuenta.",
+      "fr": "Montant restant sur un compte."
+    }
+  },
+  {
+    "id": "word-balcony",
+    "word": "balcony",
+    "normalized": "BALCONY",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "varanda",
+      "en": "balcony",
+      "es": "balcón",
+      "fr": "balcon"
+    },
+    "definitions": {
+      "pt-BR": "Plataforma externa ligada a um edifício.",
+      "en": "Outdoor platform attached to a building.",
+      "es": "Plataforma exterior unida a un edificio.",
+      "fr": "Plateforme extérieure reliée à un bâtiment."
+    }
+  },
+  {
+    "id": "word-balloon",
+    "word": "balloon",
+    "normalized": "BALLOON",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "balão",
+      "en": "balloon",
+      "es": "globo",
+      "fr": "ballon"
+    },
+    "definitions": {
+      "pt-BR": "Invólucro inflado com gás.",
+      "en": "Envelope inflated with gas.",
+      "es": "Envoltura inflada con gas.",
+      "fr": "Enveloppe gonflée de gaz."
+    }
+  },
+  {
+    "id": "word-bamboo",
+    "word": "bamboo",
+    "normalized": "BAMBOO",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "bambu",
+      "en": "bamboo",
+      "es": "bambú",
+      "fr": "bambou"
+    },
+    "definitions": {
+      "pt-BR": "Planta de caules longos e articulados.",
+      "en": "Plant with long jointed stems.",
+      "es": "Planta de tallos largos y articulados.",
+      "fr": "Plante aux longues tiges articulées."
+    }
+  },
+  {
+    "id": "word-banana",
+    "word": "banana",
+    "normalized": "BANANA",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "banana",
+      "en": "banana",
+      "es": "banana",
+      "fr": "banane"
+    },
+    "definitions": {
+      "pt-BR": "Fruta alongada de polpa macia.",
+      "en": "Elongated fruit with soft flesh.",
+      "es": "Fruta alargada de pulpa blanda.",
+      "fr": "Fruit allongé à chair tendre."
+    }
+  },
+  {
+    "id": "word-basket",
+    "word": "basket",
+    "normalized": "BASKET",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "cesto",
+      "en": "basket",
+      "es": "cesta",
+      "fr": "panier"
+    },
+    "definitions": {
+      "pt-BR": "Recipiente usado para transportar objetos.",
+      "en": "Container used to carry objects.",
+      "es": "Recipiente para transportar objetos.",
+      "fr": "Récipient servant à transporter des objets."
+    }
+  },
+  {
+    "id": "word-beach",
+    "word": "beach",
+    "normalized": "BEACH",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "praia",
+      "en": "beach",
+      "es": "playa",
+      "fr": "plage"
+    },
+    "definitions": {
+      "pt-BR": "Faixa de areia ou pedras junto à água.",
+      "en": "Strip of sand or stones beside water.",
+      "es": "Franja de arena o piedras junto al agua.",
+      "fr": "Bande de sable ou de pierres au bord de l'eau."
+    }
+  },
+  {
+    "id": "word-beard",
+    "word": "beard",
+    "normalized": "BEARD",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "barba",
+      "en": "beard",
+      "es": "barba",
+      "fr": "barbe"
+    },
+    "definitions": {
+      "pt-BR": "Pelos que crescem na parte inferior do rosto.",
+      "en": "Hair growing on the lower face.",
+      "es": "Pelo que crece en la parte inferior del rostro.",
+      "fr": "Poils poussant sur le bas du visage."
+    }
+  },
+  {
+    "id": "word-beaver",
+    "word": "beaver",
+    "normalized": "BEAVER",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "castor",
+      "en": "beaver",
+      "es": "castor",
+      "fr": "castor"
+    },
+    "definitions": {
+      "pt-BR": "Roedor que constrói barragens.",
+      "en": "Rodent that builds dams.",
+      "es": "Roedor que construye diques.",
+      "fr": "Rongeur qui construit des barrages."
+    }
+  },
+  {
+    "id": "word-belly",
+    "word": "belly",
+    "normalized": "BELLY",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "barriga",
+      "en": "belly",
+      "es": "barriga",
+      "fr": "ventre"
+    },
+    "definitions": {
+      "pt-BR": "Região anterior do abdômen.",
+      "en": "Front region of the abdomen.",
+      "es": "Región anterior del abdomen.",
+      "fr": "Région antérieure de l'abdomen."
+    }
+  },
+  {
+    "id": "word-blame",
+    "word": "blame",
+    "normalized": "BLAME",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "culpar",
+      "en": "blame",
+      "es": "culpar",
+      "fr": "blâmer"
+    },
+    "definitions": {
+      "pt-BR": "Atribuir responsabilidade por uma falha.",
+      "en": "Assign responsibility for a fault.",
+      "es": "Atribuir responsabilidad por una falta.",
+      "fr": "Attribuer la responsabilité d'une faute."
+    }
+  },
+  {
+    "id": "word-blouse",
+    "word": "blouse",
+    "normalized": "BLOUSE",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "blusa",
+      "en": "blouse",
+      "es": "blusa",
+      "fr": "blouse"
+    },
+    "definitions": {
+      "pt-BR": "Peça de roupa leve para o tronco.",
+      "en": "Light upper-body garment.",
+      "es": "Prenda ligera para el torso.",
+      "fr": "Vêtement léger pour le haut du corps."
+    }
+  },
+  {
+    "id": "word-board",
+    "word": "board",
+    "normalized": "BOARD",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "prancha",
+      "en": "board",
+      "es": "tabla",
+      "fr": "planche"
+    },
+    "definitions": {
+      "pt-BR": "Peça plana usada como suporte.",
+      "en": "Flat piece used as a support.",
+      "es": "Pieza plana usada como soporte.",
+      "fr": "Pièce plate utilisée comme support."
+    }
+  },
+  {
+    "id": "word-bottle",
+    "word": "bottle",
+    "normalized": "BOTTLE",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "frasco",
+      "en": "bottle",
+      "es": "frasco",
+      "fr": "flacon"
+    },
+    "definitions": {
+      "pt-BR": "Recipiente de gargalo estreito.",
+      "en": "Container with a narrow neck.",
+      "es": "Recipiente de cuello estrecho.",
+      "fr": "Récipient à col étroit."
+    }
+  },
+  {
+    "id": "word-brain",
+    "word": "brain",
+    "normalized": "BRAIN",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "cérebro",
+      "en": "brain",
+      "es": "cerebro",
+      "fr": "cerveau"
+    },
+    "definitions": {
+      "pt-BR": "Órgão central do sistema nervoso.",
+      "en": "Central organ of the nervous system.",
+      "es": "Órgano central del sistema nervioso.",
+      "fr": "Organe central du système nerveux."
+    }
+  },
+  {
+    "id": "word-brake",
+    "word": "brake",
+    "normalized": "BRAKE",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "freio",
+      "en": "brake",
+      "es": "freno",
+      "fr": "frein"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que reduz a velocidade.",
+      "en": "Device that reduces speed.",
+      "es": "Dispositivo que reduce la velocidad.",
+      "fr": "Dispositif qui réduit la vitesse."
+    }
+  },
+  {
+    "id": "word-break",
+    "word": "break",
+    "normalized": "BREAK",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "quebrar",
+      "en": "break",
+      "es": "romper",
+      "fr": "casser"
+    },
+    "definitions": {
+      "pt-BR": "Separar algo em partes por força.",
+      "en": "Separate something into pieces by force.",
+      "es": "Separar algo en partes por la fuerza.",
+      "fr": "Séparer quelque chose en morceaux par la force."
+    }
+  },
+  {
+    "id": "word-breeze",
+    "word": "breeze",
+    "normalized": "BREEZE",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "brisa",
+      "en": "breeze",
+      "es": "brisa",
+      "fr": "brise"
+    },
+    "definitions": {
+      "pt-BR": "Vento leve.",
+      "en": "Light wind.",
+      "es": "Viento suave.",
+      "fr": "Vent léger."
+    }
+  },
+  {
+    "id": "word-bride",
+    "word": "bride",
+    "normalized": "BRIDE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "noiva",
+      "en": "bride",
+      "es": "novia",
+      "fr": "mariée"
+    },
+    "definitions": {
+      "pt-BR": "Mulher que vai se casar ou acaba de casar.",
+      "en": "Woman about to marry or newly married.",
+      "es": "Mujer que va a casarse o acaba de casarse.",
+      "fr": "Femme sur le point de se marier ou récemment mariée."
+    }
+  },
+  {
+    "id": "word-brother",
+    "word": "brother",
+    "normalized": "BROTHER",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "irmão",
+      "en": "brother",
+      "es": "hermano",
+      "fr": "frère"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa do sexo masculino com pais em comum.",
+      "en": "Male sibling sharing one or both parents.",
+      "es": "Hermano varón con uno o ambos padres en común.",
+      "fr": "Frère ayant un ou deux parents en commun."
+    }
+  },
+  {
+    "id": "word-brush",
+    "word": "brush",
+    "normalized": "BRUSH",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "escova",
+      "en": "brush",
+      "es": "cepillo",
+      "fr": "brosse"
+    },
+    "definitions": {
+      "pt-BR": "Utensílio com cerdas.",
+      "en": "Tool with bristles.",
+      "es": "Utensilio con cerdas.",
+      "fr": "Ustensile muni de poils."
+    }
+  },
+  {
+    "id": "word-buffalo",
+    "word": "buffalo",
+    "normalized": "BUFFALO",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "búfalo",
+      "en": "buffalo",
+      "es": "búfalo",
+      "fr": "buffle"
+    },
+    "definitions": {
+      "pt-BR": "Grande bovino de chifres.",
+      "en": "Large horned bovine.",
+      "es": "Gran bovino con cuernos.",
+      "fr": "Grand bovidé à cornes."
+    }
+  },
+  {
+    "id": "word-button",
+    "word": "button",
+    "normalized": "BUTTON",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "botão",
+      "en": "button",
+      "es": "botón",
+      "fr": "bouton"
+    },
+    "definitions": {
+      "pt-BR": "Peça usada para fechar roupas.",
+      "en": "Piece used to fasten clothes.",
+      "es": "Pieza para abrochar ropa.",
+      "fr": "Pièce servant à fermer un vêtement."
+    }
+  },
+  {
+    "id": "word-cabin",
+    "word": "cabin",
+    "normalized": "CABIN",
+    "length": 5,
+    "category": "places",
+    "translations": {
+      "pt-BR": "cabana",
+      "en": "cabin",
+      "es": "cabaña",
+      "fr": "cabane"
+    },
+    "definitions": {
+      "pt-BR": "Pequena construção simples.",
+      "en": "Small simple dwelling.",
+      "es": "Pequeña construcción sencilla.",
+      "fr": "Petite habitation simple."
+    }
+  },
+  {
+    "id": "word-cactus",
+    "word": "cactus",
+    "normalized": "CACTUS",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "cacto",
+      "en": "cactus",
+      "es": "cactus",
+      "fr": "cactus"
+    },
+    "definitions": {
+      "pt-BR": "Planta adaptada a ambientes secos.",
+      "en": "Plant adapted to dry environments.",
+      "es": "Planta adaptada a ambientes secos.",
+      "fr": "Plante adaptée aux milieux secs."
+    }
+  },
+  {
+    "id": "word-camel",
+    "word": "camel",
+    "normalized": "CAMEL",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "camelo",
+      "en": "camel",
+      "es": "camello",
+      "fr": "chameau"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero com corcovas.",
+      "en": "Mammal with humps.",
+      "es": "Mamífero con jorobas.",
+      "fr": "Mammifère à bosses."
+    }
+  },
+  {
+    "id": "word-camera",
+    "word": "camera",
+    "normalized": "CAMERA",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "câmera",
+      "en": "camera",
+      "es": "cámara",
+      "fr": "caméra"
+    },
+    "definitions": {
+      "pt-BR": "Aparelho que registra imagens.",
+      "en": "Device that captures images.",
+      "es": "Aparato que capta imágenes.",
+      "fr": "Appareil qui capture des images."
+    }
+  },
+  {
+    "id": "word-canary",
+    "word": "canary",
+    "normalized": "CANARY",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "canário",
+      "en": "canary",
+      "es": "canario",
+      "fr": "canari"
+    },
+    "definitions": {
+      "pt-BR": "Pequena ave conhecida pelo canto.",
+      "en": "Small bird known for its song.",
+      "es": "Ave pequeña conocida por su canto.",
+      "fr": "Petit oiseau connu pour son chant."
+    }
+  },
+  {
+    "id": "word-canoe",
+    "word": "canoe",
+    "normalized": "CANOE",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "canoa",
+      "en": "canoe",
+      "es": "canoa",
+      "fr": "canoë"
+    },
+    "definitions": {
+      "pt-BR": "Embarcação estreita movida a remo.",
+      "en": "Narrow boat propelled by paddles.",
+      "es": "Embarcación estrecha impulsada con remos.",
+      "fr": "Embarcation étroite propulsée à la pagaie."
+    }
+  },
+  {
+    "id": "word-canyon",
+    "word": "canyon",
+    "normalized": "CANYON",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "cânion",
+      "en": "canyon",
+      "es": "cañón",
+      "fr": "canyon"
+    },
+    "definitions": {
+      "pt-BR": "Vale profundo de encostas íngremes.",
+      "en": "Deep valley with steep sides.",
+      "es": "Valle profundo de laderas escarpadas.",
+      "fr": "Vallée profonde aux parois abruptes."
+    }
+  },
+  {
+    "id": "word-capable",
+    "word": "capable",
+    "normalized": "CAPABLE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "capaz",
+      "en": "capable",
+      "es": "capaz",
+      "fr": "capable"
+    },
+    "definitions": {
+      "pt-BR": "Que possui condições de realizar algo.",
+      "en": "Having the ability to do something.",
+      "es": "Que tiene capacidad para realizar algo.",
+      "fr": "Qui possède la capacité de faire quelque chose."
+    }
+  },
+  {
+    "id": "word-cause",
+    "word": "cause",
+    "normalized": "CAUSE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "causa",
+      "en": "cause",
+      "es": "causa",
+      "fr": "cause"
+    },
+    "definitions": {
+      "pt-BR": "Aquilo que produz um resultado.",
+      "en": "Something that produces an outcome.",
+      "es": "Aquello que produce un resultado.",
+      "fr": "Ce qui produit un résultat."
+    }
+  },
+  {
+    "id": "word-central",
+    "word": "central",
+    "normalized": "CENTRAL",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "central",
+      "en": "central",
+      "es": "central",
+      "fr": "central"
+    },
+    "definitions": {
+      "pt-BR": "Situado no centro.",
+      "en": "Located at the center.",
+      "es": "Situado en el centro.",
+      "fr": "Situé au centre."
+    }
+  },
+  {
+    "id": "word-change",
+    "word": "change",
+    "normalized": "CHANGE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "mudar",
+      "en": "change",
+      "es": "cambiar",
+      "fr": "changer"
+    },
+    "definitions": {
+      "pt-BR": "Tornar algo diferente.",
+      "en": "Make something different.",
+      "es": "Hacer que algo sea diferente.",
+      "fr": "Rendre quelque chose différent."
+    }
+  },
+  {
+    "id": "word-cheese",
+    "word": "cheese",
+    "normalized": "CHEESE",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "queijo",
+      "en": "cheese",
+      "es": "queso",
+      "fr": "fromage"
+    },
+    "definitions": {
+      "pt-BR": "Alimento produzido pela coagulação do leite.",
+      "en": "Food made by coagulating milk.",
+      "es": "Alimento obtenido al coagular leche.",
+      "fr": "Aliment obtenu par coagulation du lait."
+    }
+  },
+  {
+    "id": "word-cherry",
+    "word": "cherry",
+    "normalized": "CHERRY",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "cereja",
+      "en": "cherry",
+      "es": "cereza",
+      "fr": "cerise"
+    },
+    "definitions": {
+      "pt-BR": "Pequena fruta com caroço.",
+      "en": "Small fruit with a stone.",
+      "es": "Fruta pequeña con hueso.",
+      "fr": "Petit fruit à noyau."
+    }
+  },
+  {
+    "id": "word-chess",
+    "word": "chess",
+    "normalized": "CHESS",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "xadrez",
+      "en": "chess",
+      "es": "ajedrez",
+      "fr": "échecs"
+    },
+    "definitions": {
+      "pt-BR": "Jogo de estratégia em tabuleiro de 64 casas.",
+      "en": "Strategy game on a 64-square board.",
+      "es": "Juego de estrategia en tablero de 64 casillas.",
+      "fr": "Jeu de stratégie sur un plateau de 64 cases."
+    }
+  },
+  {
+    "id": "word-chicken",
+    "word": "chicken",
+    "normalized": "CHICKEN",
+    "length": 7,
+    "category": "food",
+    "translations": {
+      "pt-BR": "frango",
+      "en": "chicken",
+      "es": "pollo",
+      "fr": "poulet"
+    },
+    "definitions": {
+      "pt-BR": "Carne de ave doméstica.",
+      "en": "Meat from a domestic fowl.",
+      "es": "Carne de ave doméstica.",
+      "fr": "Viande de volaille domestique."
+    }
+  },
+  {
+    "id": "word-chord",
+    "word": "chord",
+    "normalized": "CHORD",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "acorde",
+      "en": "chord",
+      "es": "acorde",
+      "fr": "accord"
+    },
+    "definitions": {
+      "pt-BR": "Conjunto de notas tocadas simultaneamente.",
+      "en": "Group of notes played simultaneously.",
+      "es": "Conjunto de notas tocadas simultáneamente.",
+      "fr": "Ensemble de notes jouées simultanément."
+    }
+  },
+  {
+    "id": "word-church",
+    "word": "church",
+    "normalized": "CHURCH",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "igreja",
+      "en": "church",
+      "es": "iglesia",
+      "fr": "église"
+    },
+    "definitions": {
+      "pt-BR": "Edifício de culto cristão.",
+      "en": "Building for Christian worship.",
+      "es": "Edificio de culto cristiano.",
+      "fr": "Édifice destiné au culte chrétien."
+    }
+  },
+  {
+    "id": "word-circus",
+    "word": "circus",
+    "normalized": "CIRCUS",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "circo",
+      "en": "circus",
+      "es": "circo",
+      "fr": "cirque"
+    },
+    "definitions": {
+      "pt-BR": "Espetáculo com atrações acrobáticas.",
+      "en": "Show featuring acrobatic acts.",
+      "es": "Espectáculo con números acrobáticos.",
+      "fr": "Spectacle comportant des numéros acrobatiques."
+    }
+  },
+  {
+    "id": "word-clean",
+    "word": "clean",
+    "normalized": "CLEAN",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "limpo",
+      "en": "clean",
+      "es": "limpio",
+      "fr": "propre"
+    },
+    "definitions": {
+      "pt-BR": "Livre de sujeira.",
+      "en": "Free from dirt.",
+      "es": "Libre de suciedad.",
+      "fr": "Exempt de saleté."
+    }
+  },
+  {
+    "id": "word-clear",
+    "word": "clear",
+    "normalized": "CLEAR",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "claro",
+      "en": "clear",
+      "es": "claro",
+      "fr": "clair"
+    },
+    "definitions": {
+      "pt-BR": "Fácil de compreender ou perceber.",
+      "en": "Easy to understand or perceive.",
+      "es": "Fácil de comprender o percibir.",
+      "fr": "Facile à comprendre ou à percevoir."
+    }
+  },
+  {
+    "id": "word-clever",
+    "word": "clever",
+    "normalized": "CLEVER",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "esperto",
+      "en": "clever",
+      "es": "listo",
+      "fr": "malin"
+    },
+    "definitions": {
+      "pt-BR": "Que demonstra rapidez de raciocínio.",
+      "en": "Showing quick understanding.",
+      "es": "Que demuestra rapidez de razonamiento.",
+      "fr": "Qui manifeste de la vivacité d'esprit."
+    }
+  },
+  {
+    "id": "word-client",
+    "word": "client",
+    "normalized": "CLIENT",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "cliente",
+      "en": "client",
+      "es": "cliente",
+      "fr": "client"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que utiliza um serviço.",
+      "en": "Person who uses a service.",
+      "es": "Persona que utiliza un servicio.",
+      "fr": "Personne qui utilise un service."
+    }
+  },
+  {
+    "id": "word-climate",
+    "word": "climate",
+    "normalized": "CLIMATE",
+    "length": 7,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "clima",
+      "en": "climate",
+      "es": "clima",
+      "fr": "climat"
+    },
+    "definitions": {
+      "pt-BR": "Condições atmosféricas típicas de uma região.",
+      "en": "Typical atmospheric conditions of a region.",
+      "es": "Condiciones atmosféricas típicas de una región.",
+      "fr": "Conditions atmosphériques habituelles d'une région."
+    }
+  },
+  {
+    "id": "word-climb",
+    "word": "climb",
+    "normalized": "CLIMB",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "subir",
+      "en": "climb",
+      "es": "subir",
+      "fr": "monter"
+    },
+    "definitions": {
+      "pt-BR": "Mover-se para um ponto mais alto.",
+      "en": "Move to a higher point.",
+      "es": "Moverse hacia un punto más alto.",
+      "fr": "Se déplacer vers un point plus élevé."
+    }
+  },
+  {
+    "id": "word-close",
+    "word": "close",
+    "normalized": "CLOSE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "fechar",
+      "en": "close",
+      "es": "cerrar",
+      "fr": "fermer"
+    },
+    "definitions": {
+      "pt-BR": "Impedir a passagem por uma abertura.",
+      "en": "Shut an opening to prevent passage.",
+      "es": "Cerrar una abertura para impedir el paso.",
+      "fr": "Fermer une ouverture pour empêcher le passage."
+    }
+  },
+  {
+    "id": "word-closed",
+    "word": "closed",
+    "normalized": "CLOSED",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "fechado",
+      "en": "closed",
+      "es": "cerrado",
+      "fr": "fermé"
+    },
+    "definitions": {
+      "pt-BR": "Que impede acesso por uma abertura.",
+      "en": "Shut so access is blocked.",
+      "es": "Que impide el acceso por una abertura.",
+      "fr": "Qui empêche l'accès par une ouverture."
+    }
+  },
+  {
+    "id": "word-cocoa",
+    "word": "cocoa",
+    "normalized": "COCOA",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "cacau",
+      "en": "cocoa",
+      "es": "cacao",
+      "fr": "cacao"
+    },
+    "definitions": {
+      "pt-BR": "Produto das sementes usadas para fazer chocolate.",
+      "en": "Product of seeds used to make chocolate.",
+      "es": "Producto de semillas usadas para hacer chocolate.",
+      "fr": "Produit des graines servant à faire du chocolat."
+    }
+  },
+  {
+    "id": "word-column",
+    "word": "column",
+    "normalized": "COLUMN",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "coluna",
+      "en": "column",
+      "es": "columna",
+      "fr": "colonne"
+    },
+    "definitions": {
+      "pt-BR": "Suporte vertical geralmente alongado.",
+      "en": "Usually elongated vertical support.",
+      "es": "Soporte vertical generalmente alargado.",
+      "fr": "Support vertical généralement allongé."
+    }
+  },
+  {
+    "id": "word-comet",
+    "word": "comet",
+    "normalized": "COMET",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "cometa",
+      "en": "comet",
+      "es": "cometa",
+      "fr": "comète"
+    },
+    "definitions": {
+      "pt-BR": "Corpo celeste de gelo e poeira.",
+      "en": "Celestial body of ice and dust.",
+      "es": "Cuerpo celeste de hielo y polvo.",
+      "fr": "Corps céleste de glace et de poussière."
+    }
+  },
+  {
+    "id": "word-common",
+    "word": "common",
+    "normalized": "COMMON",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "comum",
+      "en": "common",
+      "es": "común",
+      "fr": "commun"
+    },
+    "definitions": {
+      "pt-BR": "Que ocorre com frequência.",
+      "en": "Occurring frequently.",
+      "es": "Que ocurre con frecuencia.",
+      "fr": "Qui se produit fréquemment."
+    }
+  },
+  {
+    "id": "word-company",
+    "word": "company",
+    "normalized": "COMPANY",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "empresa",
+      "en": "company",
+      "es": "empresa",
+      "fr": "société"
+    },
+    "definitions": {
+      "pt-BR": "Organização que exerce atividade econômica.",
+      "en": "Organization conducting business.",
+      "es": "Organización que realiza actividad económica.",
+      "fr": "Organisation exerçant une activité économique."
+    }
+  },
+  {
+    "id": "word-console",
+    "word": "console",
+    "normalized": "CONSOLE",
+    "length": 7,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "console",
+      "en": "console",
+      "es": "consola",
+      "fr": "console"
+    },
+    "definitions": {
+      "pt-BR": "Aparelho dedicado a jogos eletrônicos.",
+      "en": "Device designed for video games.",
+      "es": "Aparato destinado a videojuegos.",
+      "fr": "Appareil destiné aux jeux vidéo."
+    }
+  },
+  {
+    "id": "word-coral",
+    "word": "coral",
+    "normalized": "CORAL",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "coral",
+      "en": "coral",
+      "es": "coral",
+      "fr": "corail"
+    },
+    "definitions": {
+      "pt-BR": "Organismo marinho que pode formar recifes.",
+      "en": "Marine organism that can form reefs.",
+      "es": "Organismo marino que puede formar arrecifes.",
+      "fr": "Organisme marin pouvant former des récifs."
+    }
+  },
+  {
+    "id": "word-cosmos",
+    "word": "cosmos",
+    "normalized": "COSMOS",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "cosmos",
+      "en": "cosmos",
+      "es": "cosmos",
+      "fr": "cosmos"
+    },
+    "definitions": {
+      "pt-BR": "Universo considerado como um todo.",
+      "en": "Universe considered as a whole.",
+      "es": "Universo considerado como un todo.",
+      "fr": "Univers considéré dans son ensemble."
+    }
+  },
+  {
+    "id": "word-cotton",
+    "word": "cotton",
+    "normalized": "COTTON",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "algodão",
+      "en": "cotton",
+      "es": "algodón",
+      "fr": "coton"
+    },
+    "definitions": {
+      "pt-BR": "Fibra vegetal usada em tecidos.",
+      "en": "Plant fiber used in textiles.",
+      "es": "Fibra vegetal usada en tejidos.",
+      "fr": "Fibre végétale utilisée dans les textiles."
+    }
+  },
+  {
+    "id": "word-count",
+    "word": "count",
+    "normalized": "COUNT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "contar",
+      "en": "count",
+      "es": "contar",
+      "fr": "compter"
+    },
+    "definitions": {
+      "pt-BR": "Determinar a quantidade de elementos.",
+      "en": "Determine the number of items.",
+      "es": "Determinar la cantidad de elementos.",
+      "fr": "Déterminer le nombre d'éléments."
+    }
+  },
+  {
+    "id": "word-courage",
+    "word": "courage",
+    "normalized": "COURAGE",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "coragem",
+      "en": "courage",
+      "es": "valor",
+      "fr": "courage"
+    },
+    "definitions": {
+      "pt-BR": "Disposição para enfrentar medo ou dificuldade.",
+      "en": "Willingness to face fear or difficulty.",
+      "es": "Disposición a afrontar miedo o dificultad.",
+      "fr": "Disposition à affronter la peur ou la difficulté."
+    }
+  },
+  {
+    "id": "word-cousin",
+    "word": "cousin",
+    "normalized": "COUSIN",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "primo",
+      "en": "cousin",
+      "es": "primo",
+      "fr": "cousin"
+    },
+    "definitions": {
+      "pt-BR": "Filho de um tio ou tia.",
+      "en": "Child of an aunt or uncle.",
+      "es": "Hijo de un tío o una tía.",
+      "fr": "Enfant d'un oncle ou d'une tante."
+    }
+  },
+  {
+    "id": "word-crater",
+    "word": "crater",
+    "normalized": "CRATER",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "cratera",
+      "en": "crater",
+      "es": "cráter",
+      "fr": "cratère"
+    },
+    "definitions": {
+      "pt-BR": "Depressão geralmente circular.",
+      "en": "Usually circular depression.",
+      "es": "Depresión generalmente circular.",
+      "fr": "Dépression généralement circulaire."
+    }
+  },
+  {
+    "id": "word-cream",
+    "word": "cream",
+    "normalized": "CREAM",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "creme",
+      "en": "cream",
+      "es": "crema",
+      "fr": "crème"
+    },
+    "definitions": {
+      "pt-BR": "Parte gordurosa do leite.",
+      "en": "Fat-rich portion of milk.",
+      "es": "Parte grasa de la leche.",
+      "fr": "Partie grasse du lait."
+    }
+  },
+  {
+    "id": "word-create",
+    "word": "create",
+    "normalized": "CREATE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "criar",
+      "en": "create",
+      "es": "crear",
+      "fr": "créer"
+    },
+    "definitions": {
+      "pt-BR": "Produzir algo novo.",
+      "en": "Bring something new into existence.",
+      "es": "Producir algo nuevo.",
+      "fr": "Produire quelque chose de nouveau."
+    }
+  },
+  {
+    "id": "word-credit",
+    "word": "credit",
+    "normalized": "CREDIT",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "crédito",
+      "en": "credit",
+      "es": "crédito",
+      "fr": "crédit"
+    },
+    "definitions": {
+      "pt-BR": "Valor disponibilizado para pagamento posterior.",
+      "en": "Funds made available for later repayment.",
+      "es": "Fondos disponibles para pago posterior.",
+      "fr": "Fonds mis à disposition pour remboursement ultérieur."
+    }
+  },
+  {
+    "id": "word-curious",
+    "word": "curious",
+    "normalized": "CURIOUS",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "curioso",
+      "en": "curious",
+      "es": "curioso",
+      "fr": "curieux"
+    },
+    "definitions": {
+      "pt-BR": "Que deseja descobrir ou conhecer algo.",
+      "en": "Eager to discover or learn something.",
+      "es": "Que desea descubrir o conocer algo.",
+      "fr": "Qui souhaite découvrir ou connaître quelque chose."
+    }
+  },
+  {
+    "id": "word-current",
+    "word": "current",
+    "normalized": "CURRENT",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "atual",
+      "en": "current",
+      "es": "actual",
+      "fr": "actuel"
+    },
+    "definitions": {
+      "pt-BR": "Que pertence ao momento presente.",
+      "en": "Belonging to the present time.",
+      "es": "Que pertenece al momento presente.",
+      "fr": "Qui appartient au moment présent."
+    }
+  },
+  {
+    "id": "word-curtain",
+    "word": "curtain",
+    "normalized": "CURTAIN",
+    "length": 7,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "cortina",
+      "en": "curtain",
+      "es": "cortina",
+      "fr": "rideau"
+    },
+    "definitions": {
+      "pt-BR": "Tecido que cobre uma abertura.",
+      "en": "Fabric covering an opening.",
+      "es": "Tela que cubre una abertura.",
+      "fr": "Tissu couvrant une ouverture."
+    }
+  },
+  {
+    "id": "word-curved",
+    "word": "curved",
+    "normalized": "CURVED",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "curvo",
+      "en": "curved",
+      "es": "curvo",
+      "fr": "courbé"
+    },
+    "definitions": {
+      "pt-BR": "Que apresenta uma curvatura.",
+      "en": "Having a bend or curve.",
+      "es": "Que presenta una curvatura.",
+      "fr": "Qui présente une courbure."
+    }
+  },
+  {
+    "id": "word-cyclone",
+    "word": "cyclone",
+    "normalized": "CYCLONE",
+    "length": 7,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "ciclone",
+      "en": "cyclone",
+      "es": "ciclón",
+      "fr": "cyclone"
+    },
+    "definitions": {
+      "pt-BR": "Sistema de ventos girando em torno de baixa pressão.",
+      "en": "Wind system rotating around low pressure.",
+      "es": "Sistema de vientos que gira alrededor de baja presión.",
+      "fr": "Système de vents tournant autour d'une basse pression."
+    }
+  },
+  {
+    "id": "word-dance",
+    "word": "dance",
+    "normalized": "DANCE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "dançar",
+      "en": "dance",
+      "es": "bailar",
+      "fr": "danser"
+    },
+    "definitions": {
+      "pt-BR": "Mover o corpo seguindo um ritmo.",
+      "en": "Move the body to a rhythm.",
+      "es": "Mover el cuerpo siguiendo un ritmo.",
+      "fr": "Bouger le corps en suivant un rythme."
+    }
+  },
+  {
+    "id": "word-danger",
+    "word": "danger",
+    "normalized": "DANGER",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "perigo",
+      "en": "danger",
+      "es": "peligro",
+      "fr": "danger"
+    },
+    "definitions": {
+      "pt-BR": "Situação que pode causar dano.",
+      "en": "Situation that may cause harm.",
+      "es": "Situación que puede causar daño.",
+      "fr": "Situation pouvant causer un dommage."
+    }
+  },
+  {
+    "id": "word-decide",
+    "word": "decide",
+    "normalized": "DECIDE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "decidir",
+      "en": "decide",
+      "es": "decidir",
+      "fr": "décider"
+    },
+    "definitions": {
+      "pt-BR": "Escolher entre possibilidades.",
+      "en": "Choose between possibilities.",
+      "es": "Elegir entre posibilidades.",
+      "fr": "Choisir entre plusieurs possibilités."
+    }
+  },
+  {
+    "id": "word-defeat",
+    "word": "defeat",
+    "normalized": "DEFEAT",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "derrota",
+      "en": "defeat",
+      "es": "derrota",
+      "fr": "défaite"
+    },
+    "definitions": {
+      "pt-BR": "Resultado de perder uma disputa.",
+      "en": "Outcome of losing a contest.",
+      "es": "Resultado de perder una disputa.",
+      "fr": "Résultat d'une compétition perdue."
+    }
+  },
+  {
+    "id": "word-depart",
+    "word": "depart",
+    "normalized": "DEPART",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "partir",
+      "en": "depart",
+      "es": "partir",
+      "fr": "partir"
+    },
+    "definitions": {
+      "pt-BR": "Sair de um lugar para outro.",
+      "en": "Leave a place for another.",
+      "es": "Salir de un lugar hacia otro.",
+      "fr": "Quitter un lieu pour un autre."
+    }
+  },
+  {
+    "id": "word-desire",
+    "word": "desire",
+    "normalized": "DESIRE",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "desejo",
+      "en": "desire",
+      "es": "deseo",
+      "fr": "désir"
+    },
+    "definitions": {
+      "pt-BR": "Vontade de obter ou realizar algo.",
+      "en": "Wish to obtain or do something.",
+      "es": "Ganas de obtener o realizar algo.",
+      "fr": "Envie d'obtenir ou de faire quelque chose."
+    }
+  },
+  {
+    "id": "word-diverse",
+    "word": "diverse",
+    "normalized": "DIVERSE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "diverso",
+      "en": "diverse",
+      "es": "diverso",
+      "fr": "divers"
+    },
+    "definitions": {
+      "pt-BR": "Que apresenta variedade.",
+      "en": "Showing variety.",
+      "es": "Que presenta variedad.",
+      "fr": "Qui présente de la variété."
+    }
+  },
+  {
+    "id": "word-divide",
+    "word": "divide",
+    "normalized": "DIVIDE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "dividir",
+      "en": "divide",
+      "es": "dividir",
+      "fr": "diviser"
+    },
+    "definitions": {
+      "pt-BR": "Separar em partes.",
+      "en": "Separate into parts.",
+      "es": "Separar en partes.",
+      "fr": "Séparer en parties."
+    }
+  },
+  {
+    "id": "word-domino",
+    "word": "domino",
+    "normalized": "DOMINO",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "dominó",
+      "en": "domino",
+      "es": "dominó",
+      "fr": "domino"
+    },
+    "definitions": {
+      "pt-BR": "Jogo com peças marcadas por pontos.",
+      "en": "Game using tiles marked with dots.",
+      "es": "Juego con fichas marcadas con puntos.",
+      "fr": "Jeu utilisant des pièces marquées de points."
+    }
+  },
+  {
+    "id": "word-double",
+    "word": "double",
+    "normalized": "DOUBLE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "duplo",
+      "en": "double",
+      "es": "doble",
+      "fr": "double"
+    },
+    "definitions": {
+      "pt-BR": "Que corresponde a duas vezes uma quantidade.",
+      "en": "Equal to twice an amount.",
+      "es": "Que equivale a dos veces una cantidad.",
+      "fr": "Qui équivaut à deux fois une quantité."
+    }
+  },
+  {
+    "id": "word-dream",
+    "word": "dream",
+    "normalized": "DREAM",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "sonhar",
+      "en": "dream",
+      "es": "soñar",
+      "fr": "rêver"
+    },
+    "definitions": {
+      "pt-BR": "Ter imagens mentais durante o sono.",
+      "en": "Experience mental images during sleep.",
+      "es": "Tener imágenes mentales durante el sueño.",
+      "fr": "Avoir des images mentales pendant le sommeil."
+    }
+  },
+  {
+    "id": "word-drink",
+    "word": "drink",
+    "normalized": "DRINK",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "beber",
+      "en": "drink",
+      "es": "beber",
+      "fr": "boire"
+    },
+    "definitions": {
+      "pt-BR": "Ingerir um líquido.",
+      "en": "Swallow a liquid.",
+      "es": "Ingerir un líquido.",
+      "fr": "Avaler un liquide."
+    }
+  },
+  {
+    "id": "word-eagle",
+    "word": "eagle",
+    "normalized": "EAGLE",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "águia",
+      "en": "eagle",
+      "es": "águila",
+      "fr": "aigle"
+    },
+    "definitions": {
+      "pt-BR": "Ave de rapina de grande porte.",
+      "en": "Large bird of prey.",
+      "es": "Ave rapaz de gran tamaño.",
+      "fr": "Grand oiseau de proie."
+    }
+  },
+  {
+    "id": "word-earth",
+    "word": "earth",
+    "normalized": "EARTH",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "terra",
+      "en": "earth",
+      "es": "tierra",
+      "fr": "terre"
+    },
+    "definitions": {
+      "pt-BR": "Solo ou material que cobre o terreno.",
+      "en": "Soil or material covering the ground.",
+      "es": "Suelo o material que cubre el terreno.",
+      "fr": "Sol ou matière recouvrant le terrain."
+    }
+  },
+  {
+    "id": "word-eclipse",
+    "word": "eclipse",
+    "normalized": "ECLIPSE",
+    "length": 7,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "eclipse",
+      "en": "eclipse",
+      "es": "eclipse",
+      "fr": "éclipse"
+    },
+    "definitions": {
+      "pt-BR": "Ocultação aparente de um astro.",
+      "en": "Apparent obscuring of a celestial body.",
+      "es": "Ocultación aparente de un astro.",
+      "fr": "Occultation apparente d'un astre."
+    }
+  },
+  {
+    "id": "word-effect",
+    "word": "effect",
+    "normalized": "EFFECT",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "efeito",
+      "en": "effect",
+      "es": "efecto",
+      "fr": "effet"
+    },
+    "definitions": {
+      "pt-BR": "Resultado produzido por uma causa.",
+      "en": "Result produced by a cause.",
+      "es": "Resultado producido por una causa.",
+      "fr": "Résultat produit par une cause."
+    }
+  },
+  {
+    "id": "word-energy",
+    "word": "energy",
+    "normalized": "ENERGY",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "energia",
+      "en": "energy",
+      "es": "energía",
+      "fr": "énergie"
+    },
+    "definitions": {
+      "pt-BR": "Capacidade de realizar trabalho.",
+      "en": "Capacity to do work.",
+      "es": "Capacidad de realizar trabajo.",
+      "fr": "Capacité de produire un travail."
+    }
+  },
+  {
+    "id": "word-engine",
+    "word": "engine",
+    "normalized": "ENGINE",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "motor",
+      "en": "engine",
+      "es": "motor",
+      "fr": "moteur"
+    },
+    "definitions": {
+      "pt-BR": "Máquina que produz movimento.",
+      "en": "Machine that produces motion.",
+      "es": "Máquina que produce movimiento.",
+      "fr": "Machine qui produit un mouvement."
+    }
+  },
+  {
+    "id": "word-enter",
+    "word": "enter",
+    "normalized": "ENTER",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "entrar",
+      "en": "enter",
+      "es": "entrar",
+      "fr": "entrer"
+    },
+    "definitions": {
+      "pt-BR": "Passar de fora para dentro.",
+      "en": "Go from outside to inside.",
+      "es": "Pasar de fuera hacia dentro.",
+      "fr": "Passer de l'extérieur à l'intérieur."
+    }
+  },
+  {
+    "id": "word-erase",
+    "word": "erase",
+    "normalized": "ERASE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "apagar",
+      "en": "erase",
+      "es": "borrar",
+      "fr": "effacer"
+    },
+    "definitions": {
+      "pt-BR": "Remover uma marca ou informação.",
+      "en": "Remove a mark or information.",
+      "es": "Eliminar una marca o información.",
+      "fr": "Supprimer une marque ou une information."
+    }
+  },
+  {
+    "id": "word-exact",
+    "word": "exact",
+    "normalized": "EXACT",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "exato",
+      "en": "exact",
+      "es": "exacto",
+      "fr": "exact"
+    },
+    "definitions": {
+      "pt-BR": "Que corresponde precisamente ao esperado.",
+      "en": "Matching precisely what is expected.",
+      "es": "Que corresponde precisamente a lo esperado.",
+      "fr": "Qui correspond précisément à ce qui est attendu."
+    }
+  },
+  {
+    "id": "word-exist",
+    "word": "exist",
+    "normalized": "EXIST",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "existir",
+      "en": "exist",
+      "es": "existir",
+      "fr": "exister"
+    },
+    "definitions": {
+      "pt-BR": "Ter realidade ou presença.",
+      "en": "Have reality or presence.",
+      "es": "Tener realidad o presencia.",
+      "fr": "Avoir une réalité ou une présence."
+    }
+  },
+  {
+    "id": "word-fable",
+    "word": "fable",
+    "normalized": "FABLE",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "fábula",
+      "en": "fable",
+      "es": "fábula",
+      "fr": "fable"
+    },
+    "definitions": {
+      "pt-BR": "Narrativa curta geralmente com ensinamento moral.",
+      "en": "Short story usually with a moral lesson.",
+      "es": "Relato breve generalmente con enseñanza moral.",
+      "fr": "Court récit généralement porteur d'une morale."
+    }
+  },
+  {
+    "id": "word-fabric",
+    "word": "fabric",
+    "normalized": "FABRIC",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "tecido",
+      "en": "fabric",
+      "es": "tejido",
+      "fr": "tissu"
+    },
+    "definitions": {
+      "pt-BR": "Material feito de fibras entrelaçadas.",
+      "en": "Material made from interlaced fibers.",
+      "es": "Material de fibras entrelazadas.",
+      "fr": "Matière faite de fibres entrelacées."
+    }
+  },
+  {
+    "id": "word-factory",
+    "word": "factory",
+    "normalized": "FACTORY",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "fábrica",
+      "en": "factory",
+      "es": "fábrica",
+      "fr": "usine"
+    },
+    "definitions": {
+      "pt-BR": "Local de fabricação de produtos.",
+      "en": "Place where goods are manufactured.",
+      "es": "Lugar donde se fabrican productos.",
+      "fr": "Lieu de fabrication de produits."
+    }
+  },
+  {
+    "id": "word-falcon",
+    "word": "falcon",
+    "normalized": "FALCON",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "falcão",
+      "en": "falcon",
+      "es": "halcón",
+      "fr": "faucon"
+    },
+    "definitions": {
+      "pt-BR": "Ave de rapina de voo veloz.",
+      "en": "Fast-flying bird of prey.",
+      "es": "Ave rapaz de vuelo veloz.",
+      "fr": "Rapace au vol rapide."
+    }
+  },
+  {
+    "id": "word-family",
+    "word": "family",
+    "normalized": "FAMILY",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "família",
+      "en": "family",
+      "es": "familia",
+      "fr": "famille"
+    },
+    "definitions": {
+      "pt-BR": "Grupo unido por parentesco ou vínculos familiares.",
+      "en": "Group linked by kinship or family bonds.",
+      "es": "Grupo unido por parentesco o vínculos familiares.",
+      "fr": "Groupe uni par la parenté ou des liens familiaux."
+    }
+  },
+  {
+    "id": "word-fence",
+    "word": "fence",
+    "normalized": "FENCE",
+    "length": 5,
+    "category": "places",
+    "translations": {
+      "pt-BR": "cerca",
+      "en": "fence",
+      "es": "cerca",
+      "fr": "clôture"
+    },
+    "definitions": {
+      "pt-BR": "Barreira que delimita uma área.",
+      "en": "Barrier enclosing an area.",
+      "es": "Barrera que delimita una zona.",
+      "fr": "Barrière délimitant un espace."
+    }
+  },
+  {
+    "id": "word-fertile",
+    "word": "fertile",
+    "normalized": "FERTILE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "fértil",
+      "en": "fertile",
+      "es": "fértil",
+      "fr": "fertile"
+    },
+    "definitions": {
+      "pt-BR": "Capaz de produzir vida ou vegetação.",
+      "en": "Capable of producing life or vegetation.",
+      "es": "Capaz de producir vida o vegetación.",
+      "fr": "Capable de produire de la vie ou de la végétation."
+    }
+  },
+  {
+    "id": "word-fight",
+    "word": "fight",
+    "normalized": "FIGHT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "lutar",
+      "en": "fight",
+      "es": "luchar",
+      "fr": "lutter"
+    },
+    "definitions": {
+      "pt-BR": "Enfrentar um adversário ou dificuldade.",
+      "en": "Struggle against an opponent or difficulty.",
+      "es": "Enfrentarse a un adversario o dificultad.",
+      "fr": "Lutter contre un adversaire ou une difficulté."
+    }
+  },
+  {
+    "id": "word-filter",
+    "word": "filter",
+    "normalized": "FILTER",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "filtro",
+      "en": "filter",
+      "es": "filtro",
+      "fr": "filtre"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que separa impurezas.",
+      "en": "Device that separates impurities.",
+      "es": "Dispositivo que separa impurezas.",
+      "fr": "Dispositif qui sépare les impuretés."
+    }
+  },
+  {
+    "id": "word-flame",
+    "word": "flame",
+    "normalized": "FLAME",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "chama",
+      "en": "flame",
+      "es": "llama",
+      "fr": "flamme"
+    },
+    "definitions": {
+      "pt-BR": "Parte luminosa de uma combustão.",
+      "en": "Luminous part of combustion.",
+      "es": "Parte luminosa de una combustión.",
+      "fr": "Partie lumineuse d'une combustion."
+    }
+  },
+  {
+    "id": "word-flour",
+    "word": "flour",
+    "normalized": "FLOUR",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "farinha",
+      "en": "flour",
+      "es": "harina",
+      "fr": "farine"
+    },
+    "definitions": {
+      "pt-BR": "Pó obtido pela moagem de alimentos.",
+      "en": "Powder made by grinding food.",
+      "es": "Polvo obtenido al moler alimentos.",
+      "fr": "Poudre obtenue par broyage d'aliments."
+    }
+  },
+  {
+    "id": "word-flute",
+    "word": "flute",
+    "normalized": "FLUTE",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "flauta",
+      "en": "flute",
+      "es": "flauta",
+      "fr": "flûte"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento musical de sopro.",
+      "en": "Wind musical instrument.",
+      "es": "Instrumento musical de viento.",
+      "fr": "Instrument de musique à vent."
+    }
+  },
+  {
+    "id": "word-folder",
+    "word": "folder",
+    "normalized": "FOLDER",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "pasta",
+      "en": "folder",
+      "es": "carpeta",
+      "fr": "dossier"
+    },
+    "definitions": {
+      "pt-BR": "Objeto para guardar documentos.",
+      "en": "Holder for storing documents.",
+      "es": "Objeto para guardar documentos.",
+      "fr": "Support pour ranger des documents."
+    }
+  },
+  {
+    "id": "word-follow",
+    "word": "follow",
+    "normalized": "FOLLOW",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "seguir",
+      "en": "follow",
+      "es": "seguir",
+      "fr": "suivre"
+    },
+    "definitions": {
+      "pt-BR": "Ir atrás de alguém ou algo.",
+      "en": "Go after someone or something.",
+      "es": "Ir detrás de alguien o algo.",
+      "fr": "Aller derrière quelqu'un ou quelque chose."
+    }
+  },
+  {
+    "id": "word-formal",
+    "word": "formal",
+    "normalized": "FORMAL",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "formal",
+      "en": "formal",
+      "es": "formal",
+      "fr": "formel"
+    },
+    "definitions": {
+      "pt-BR": "Que segue convenções estabelecidas.",
+      "en": "Following established conventions.",
+      "es": "Que sigue convenciones establecidas.",
+      "fr": "Qui suit des conventions établies."
+    }
+  },
+  {
+    "id": "word-fragile",
+    "word": "fragile",
+    "normalized": "FRAGILE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "frágil",
+      "en": "fragile",
+      "es": "frágil",
+      "fr": "fragile"
+    },
+    "definitions": {
+      "pt-BR": "Que pode quebrar facilmente.",
+      "en": "Easily broken.",
+      "es": "Que puede romperse fácilmente.",
+      "fr": "Qui peut se briser facilement."
+    }
+  },
+  {
+    "id": "word-fresh",
+    "word": "fresh",
+    "normalized": "FRESH",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "fresco",
+      "en": "fresh",
+      "es": "fresco",
+      "fr": "frais"
+    },
+    "definitions": {
+      "pt-BR": "Recente ou bem conservado.",
+      "en": "Recently produced or well preserved.",
+      "es": "Reciente o bien conservado.",
+      "fr": "Récent ou bien conservé."
+    }
+  },
+  {
+    "id": "word-future",
+    "word": "future",
+    "normalized": "FUTURE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "futuro",
+      "en": "future",
+      "es": "futuro",
+      "fr": "futur"
+    },
+    "definitions": {
+      "pt-BR": "Que ainda está por acontecer.",
+      "en": "Yet to happen.",
+      "es": "Que todavía está por ocurrir.",
+      "fr": "Qui reste à venir."
+    }
+  },
+  {
+    "id": "word-galaxy",
+    "word": "galaxy",
+    "normalized": "GALAXY",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "galáxia",
+      "en": "galaxy",
+      "es": "galaxia",
+      "fr": "galaxie"
+    },
+    "definitions": {
+      "pt-BR": "Conjunto de estrelas gás e poeira.",
+      "en": "Collection of stars gas and dust.",
+      "es": "Conjunto de estrellas gas y polvo.",
+      "fr": "Ensemble d'étoiles de gaz et de poussière."
+    }
+  },
+  {
+    "id": "word-garage",
+    "word": "garage",
+    "normalized": "GARAGE",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "garagem",
+      "en": "garage",
+      "es": "garaje",
+      "fr": "garage"
+    },
+    "definitions": {
+      "pt-BR": "Local destinado a guardar veículos.",
+      "en": "Place for storing vehicles.",
+      "es": "Lugar destinado a guardar vehículos.",
+      "fr": "Lieu destiné à abriter des véhicules."
+    }
+  },
+  {
+    "id": "word-garden",
+    "word": "garden",
+    "normalized": "GARDEN",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "jardim",
+      "en": "garden",
+      "es": "jardín",
+      "fr": "jardin"
+    },
+    "definitions": {
+      "pt-BR": "Área cultivada com plantas.",
+      "en": "Area cultivated with plants.",
+      "es": "Zona cultivada con plantas.",
+      "fr": "Espace cultivé avec des plantes."
+    }
+  },
+  {
+    "id": "word-gaseous",
+    "word": "gaseous",
+    "normalized": "GASEOUS",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "gasoso",
+      "en": "gaseous",
+      "es": "gaseoso",
+      "fr": "gazeux"
+    },
+    "definitions": {
+      "pt-BR": "Que se encontra no estado de gás.",
+      "en": "Existing in the state of a gas.",
+      "es": "Que se encuentra en estado gaseoso.",
+      "fr": "Qui se trouve à l'état de gaz."
+    }
+  },
+  {
+    "id": "word-giraffe",
+    "word": "giraffe",
+    "normalized": "GIRAFFE",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "girafa",
+      "en": "giraffe",
+      "es": "jirafa",
+      "fr": "girafe"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero de pescoço muito longo.",
+      "en": "Mammal with a very long neck.",
+      "es": "Mamífero de cuello muy largo.",
+      "fr": "Mammifère au très long cou."
+    }
+  },
+  {
+    "id": "word-global",
+    "word": "global",
+    "normalized": "GLOBAL",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "global",
+      "en": "global",
+      "es": "global",
+      "fr": "mondial"
+    },
+    "definitions": {
+      "pt-BR": "Que abrange o mundo inteiro.",
+      "en": "Encompassing the entire world.",
+      "es": "Que abarca el mundo entero.",
+      "fr": "Qui concerne le monde entier."
+    }
+  },
+  {
+    "id": "word-gorilla",
+    "word": "gorilla",
+    "normalized": "GORILLA",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "gorila",
+      "en": "gorilla",
+      "es": "gorila",
+      "fr": "gorille"
+    },
+    "definitions": {
+      "pt-BR": "Grande primata africano.",
+      "en": "Large African ape.",
+      "es": "Gran primate africano.",
+      "fr": "Grand primate africain."
+    }
+  },
+  {
+    "id": "word-grass",
+    "word": "grass",
+    "normalized": "GRASS",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "grama",
+      "en": "grass",
+      "es": "césped",
+      "fr": "herbe"
+    },
+    "definitions": {
+      "pt-BR": "Planta de folhas estreitas que cobre o solo.",
+      "en": "Narrow-leaved plant covering the ground.",
+      "es": "Planta de hojas estrechas que cubre el suelo.",
+      "fr": "Plante à feuilles étroites couvrant le sol."
+    }
+  },
+  {
+    "id": "word-group",
+    "word": "group",
+    "normalized": "GROUP",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "grupo",
+      "en": "group",
+      "es": "grupo",
+      "fr": "groupe"
+    },
+    "definitions": {
+      "pt-BR": "Conjunto de pessoas ou elementos.",
+      "en": "Collection of people or elements.",
+      "es": "Conjunto de personas o elementos.",
+      "fr": "Ensemble de personnes ou d'éléments."
+    }
+  },
+  {
+    "id": "word-guava",
+    "word": "guava",
+    "normalized": "GUAVA",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "goiaba",
+      "en": "guava",
+      "es": "guayaba",
+      "fr": "goyave"
+    },
+    "definitions": {
+      "pt-BR": "Fruta tropical aromática com muitas sementes.",
+      "en": "Fragrant tropical fruit with many seeds.",
+      "es": "Fruta tropical aromática con muchas semillas.",
+      "fr": "Fruit tropical parfumé à nombreuses graines."
+    }
+  },
+  {
+    "id": "word-hamster",
+    "word": "hamster",
+    "normalized": "HAMSTER",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "hamster",
+      "en": "hamster",
+      "es": "hámster",
+      "fr": "hamster"
+    },
+    "definitions": {
+      "pt-BR": "Pequeno roedor com bolsas nas bochechas.",
+      "en": "Small rodent with cheek pouches.",
+      "es": "Pequeño roedor con bolsas en las mejillas.",
+      "fr": "Petit rongeur aux abajoues."
+    }
+  },
+  {
+    "id": "word-hanger",
+    "word": "hanger",
+    "normalized": "HANGER",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "cabide",
+      "en": "hanger",
+      "es": "percha",
+      "fr": "cintre"
+    },
+    "definitions": {
+      "pt-BR": "Suporte para pendurar roupas.",
+      "en": "Support for hanging clothes.",
+      "es": "Soporte para colgar ropa.",
+      "fr": "Support pour suspendre des vêtements."
+    }
+  },
+  {
+    "id": "word-happy",
+    "word": "happy",
+    "normalized": "HAPPY",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "feliz",
+      "en": "happy",
+      "es": "feliz",
+      "fr": "heureux"
+    },
+    "definitions": {
+      "pt-BR": "Que sente alegria ou satisfação.",
+      "en": "Feeling joy or satisfaction.",
+      "es": "Que siente alegría o satisfacción.",
+      "fr": "Qui éprouve de la joie ou de la satisfaction."
+    }
+  },
+  {
+    "id": "word-heavy",
+    "word": "heavy",
+    "normalized": "HEAVY",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "pesado",
+      "en": "heavy",
+      "es": "pesado",
+      "fr": "lourd"
+    },
+    "definitions": {
+      "pt-BR": "Que possui peso elevado.",
+      "en": "Having substantial weight.",
+      "es": "Que tiene mucho peso.",
+      "fr": "Qui a un poids élevé."
+    }
+  },
+  {
+    "id": "word-height",
+    "word": "height",
+    "normalized": "HEIGHT",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "altura",
+      "en": "height",
+      "es": "altura",
+      "fr": "hauteur"
+    },
+    "definitions": {
+      "pt-BR": "Distância vertical de algo.",
+      "en": "Vertical extent of something.",
+      "es": "Distancia vertical de algo.",
+      "fr": "Dimension verticale de quelque chose."
+    }
+  },
+  {
+    "id": "word-hidden",
+    "word": "hidden",
+    "normalized": "HIDDEN",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "oculto",
+      "en": "hidden",
+      "es": "oculto",
+      "fr": "caché"
+    },
+    "definitions": {
+      "pt-BR": "Que não está à vista.",
+      "en": "Not in sight.",
+      "es": "Que no está a la vista.",
+      "fr": "Qui n'est pas visible."
+    }
+  },
+  {
+    "id": "word-honest",
+    "word": "honest",
+    "normalized": "HONEST",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "honesto",
+      "en": "honest",
+      "es": "honesto",
+      "fr": "honnête"
+    },
+    "definitions": {
+      "pt-BR": "Que age com integridade.",
+      "en": "Acting with integrity.",
+      "es": "Que actúa con integridad.",
+      "fr": "Qui agit avec intégrité."
+    }
+  },
+  {
+    "id": "word-horse",
+    "word": "horse",
+    "normalized": "HORSE",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "cavalo",
+      "en": "horse",
+      "es": "caballo",
+      "fr": "cheval"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero usado para montaria.",
+      "en": "Mammal used for riding.",
+      "es": "Mamífero usado para montar.",
+      "fr": "Mammifère utilisé comme monture."
+    }
+  },
+  {
+    "id": "word-hotel",
+    "word": "hotel",
+    "normalized": "HOTEL",
+    "length": 5,
+    "category": "places",
+    "translations": {
+      "pt-BR": "hotel",
+      "en": "hotel",
+      "es": "hotel",
+      "fr": "hôtel"
+    },
+    "definitions": {
+      "pt-BR": "Estabelecimento que oferece hospedagem.",
+      "en": "Establishment providing accommodation.",
+      "es": "Establecimiento que ofrece alojamiento.",
+      "fr": "Établissement proposant un hébergement."
+    }
+  },
+  {
+    "id": "word-human",
+    "word": "human",
+    "normalized": "HUMAN",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "humano",
+      "en": "human",
+      "es": "humano",
+      "fr": "humain"
+    },
+    "definitions": {
+      "pt-BR": "Relativo à espécie humana.",
+      "en": "Relating to the human species.",
+      "es": "Relativo a la especie humana.",
+      "fr": "Relatif à l'espèce humaine."
+    }
+  },
+  {
+    "id": "word-iguana",
+    "word": "iguana",
+    "normalized": "IGUANA",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "iguana",
+      "en": "iguana",
+      "es": "iguana",
+      "fr": "iguane"
+    },
+    "definitions": {
+      "pt-BR": "Lagarto tropical geralmente herbívoro.",
+      "en": "Usually herbivorous tropical lizard.",
+      "es": "Lagarto tropical generalmente herbívoro.",
+      "fr": "Lézard tropical généralement herbivore."
+    }
+  },
+  {
+    "id": "word-income",
+    "word": "income",
+    "normalized": "INCOME",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "renda",
+      "en": "income",
+      "es": "ingreso",
+      "fr": "revenu"
+    },
+    "definitions": {
+      "pt-BR": "Dinheiro recebido em determinado período.",
+      "en": "Money received over a period.",
+      "es": "Dinero recibido durante un período.",
+      "fr": "Argent reçu pendant une période."
+    }
+  },
+  {
+    "id": "word-invoice",
+    "word": "invoice",
+    "normalized": "INVOICE",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "fatura",
+      "en": "invoice",
+      "es": "factura",
+      "fr": "facture"
+    },
+    "definitions": {
+      "pt-BR": "Documento que discrimina valores cobrados.",
+      "en": "Document listing amounts charged.",
+      "es": "Documento que detalla importes cobrados.",
+      "fr": "Document détaillant les montants facturés."
+    }
+  },
+  {
+    "id": "word-judge",
+    "word": "judge",
+    "normalized": "JUDGE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "julgar",
+      "en": "judge",
+      "es": "juzgar",
+      "fr": "juger"
+    },
+    "definitions": {
+      "pt-BR": "Formar uma avaliação ou emitir decisão.",
+      "en": "Form an assessment or issue a decision.",
+      "es": "Formar una valoración o emitir una decisión.",
+      "fr": "Former une appréciation ou rendre une décision."
+    }
+  },
+  {
+    "id": "word-karate",
+    "word": "karate",
+    "normalized": "KARATE",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "caratê",
+      "en": "karate",
+      "es": "karate",
+      "fr": "karaté"
+    },
+    "definitions": {
+      "pt-BR": "Arte marcial de origem japonesa.",
+      "en": "Martial art of Japanese origin.",
+      "es": "Arte marcial de origen japonés.",
+      "fr": "Art martial d'origine japonaise."
+    }
+  },
+  {
+    "id": "word-kitchen",
+    "word": "kitchen",
+    "normalized": "KITCHEN",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "cozinha",
+      "en": "kitchen",
+      "es": "cocina",
+      "fr": "cuisine"
+    },
+    "definitions": {
+      "pt-BR": "Cômodo destinado ao preparo de alimentos.",
+      "en": "Room used for preparing food.",
+      "es": "Habitación destinada a preparar alimentos.",
+      "fr": "Pièce destinée à préparer les repas."
+    }
+  },
+  {
+    "id": "word-koala",
+    "word": "koala",
+    "normalized": "KOALA",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "coala",
+      "en": "koala",
+      "es": "koala",
+      "fr": "koala"
+    },
+    "definitions": {
+      "pt-BR": "Marsupial australiano que come eucalipto.",
+      "en": "Australian marsupial that eats eucalyptus.",
+      "es": "Marsupial australiano que come eucalipto.",
+      "fr": "Marsupial australien mangeant de l'eucalyptus."
+    }
+  },
+  {
+    "id": "word-large",
+    "word": "large",
+    "normalized": "LARGE",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "grande",
+      "en": "large",
+      "es": "grande",
+      "fr": "grand"
+    },
+    "definitions": {
+      "pt-BR": "Que possui dimensões consideráveis.",
+      "en": "Of considerable size.",
+      "es": "De dimensiones considerables.",
+      "fr": "De dimensions importantes."
+    }
+  },
+  {
+    "id": "word-lasagna",
+    "word": "lasagna",
+    "normalized": "LASAGNA",
+    "length": 7,
+    "category": "food",
+    "translations": {
+      "pt-BR": "lasanha",
+      "en": "lasagna",
+      "es": "lasaña",
+      "fr": "lasagne"
+    },
+    "definitions": {
+      "pt-BR": "Prato de camadas de massa e recheio.",
+      "en": "Dish of layered pasta and filling.",
+      "es": "Plato de capas de pasta y relleno.",
+      "fr": "Plat de couches de pâtes et de garniture."
+    }
+  },
+  {
+    "id": "word-legend",
+    "word": "legend",
+    "normalized": "LEGEND",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "lenda",
+      "en": "legend",
+      "es": "leyenda",
+      "fr": "légende"
+    },
+    "definitions": {
+      "pt-BR": "Narrativa tradicional com elementos imaginários.",
+      "en": "Traditional story with imaginative elements.",
+      "es": "Relato tradicional con elementos imaginarios.",
+      "fr": "Récit traditionnel comportant des éléments imaginaires."
+    }
+  },
+  {
+    "id": "word-lemon",
+    "word": "lemon",
+    "normalized": "LEMON",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "limão",
+      "en": "lemon",
+      "es": "limón",
+      "fr": "citron"
+    },
+    "definitions": {
+      "pt-BR": "Fruta cítrica de sabor ácido.",
+      "en": "Sour citrus fruit.",
+      "es": "Fruta cítrica de sabor ácido.",
+      "fr": "Agrume au goût acide."
+    }
+  },
+  {
+    "id": "word-letter",
+    "word": "letter",
+    "normalized": "LETTER",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "carta",
+      "en": "letter",
+      "es": "carta",
+      "fr": "lettre"
+    },
+    "definitions": {
+      "pt-BR": "Mensagem escrita enviada a alguém.",
+      "en": "Written message sent to someone.",
+      "es": "Mensaje escrito enviado a alguien.",
+      "fr": "Message écrit envoyé à quelqu'un."
+    }
+  },
+  {
+    "id": "word-lettuce",
+    "word": "lettuce",
+    "normalized": "LETTUCE",
+    "length": 7,
+    "category": "food",
+    "translations": {
+      "pt-BR": "alface",
+      "en": "lettuce",
+      "es": "lechuga",
+      "fr": "laitue"
+    },
+    "definitions": {
+      "pt-BR": "Hortaliça de folhas usada em saladas.",
+      "en": "Leafy vegetable used in salads.",
+      "es": "Hortaliza de hojas usada en ensaladas.",
+      "fr": "Légume à feuilles utilisé en salade."
+    }
+  },
+  {
+    "id": "word-limit",
+    "word": "limit",
+    "normalized": "LIMIT",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "limite",
+      "en": "limit",
+      "es": "límite",
+      "fr": "limite"
+    },
+    "definitions": {
+      "pt-BR": "Ponto além do qual algo não vai.",
+      "en": "Point beyond which something does not go.",
+      "es": "Punto más allá del cual algo no va.",
+      "fr": "Point au-delà duquel on ne va pas."
+    }
+  },
+  {
+    "id": "word-liquid",
+    "word": "liquid",
+    "normalized": "LIQUID",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "líquido",
+      "en": "liquid",
+      "es": "líquido",
+      "fr": "liquide"
+    },
+    "definitions": {
+      "pt-BR": "Estado da matéria que flui e assume a forma do recipiente.",
+      "en": "State of matter that flows and takes the container's shape.",
+      "es": "Estado de la materia que fluye y adopta la forma del recipiente.",
+      "fr": "État de la matière qui s'écoule et épouse la forme du récipient."
+    }
+  },
+  {
+    "id": "word-lizard",
+    "word": "lizard",
+    "normalized": "LIZARD",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "lagarto",
+      "en": "lizard",
+      "es": "lagarto",
+      "fr": "lézard"
+    },
+    "definitions": {
+      "pt-BR": "Réptil geralmente de corpo alongado.",
+      "en": "Reptile usually having an elongated body.",
+      "es": "Reptil generalmente de cuerpo alargado.",
+      "fr": "Reptile généralement au corps allongé."
+    }
+  },
+  {
+    "id": "word-local",
+    "word": "local",
+    "normalized": "LOCAL",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "local",
+      "en": "local",
+      "es": "local",
+      "fr": "local"
+    },
+    "definitions": {
+      "pt-BR": "Relativo a um lugar específico.",
+      "en": "Relating to a particular place.",
+      "es": "Relativo a un lugar específico.",
+      "fr": "Relatif à un lieu précis."
+    }
+  },
+  {
+    "id": "word-logical",
+    "word": "logical",
+    "normalized": "LOGICAL",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "lógico",
+      "en": "logical",
+      "es": "lógico",
+      "fr": "logique"
+    },
+    "definitions": {
+      "pt-BR": "Que segue princípios de raciocínio coerente.",
+      "en": "Following coherent reasoning.",
+      "es": "Que sigue principios de razonamiento coherente.",
+      "fr": "Qui suit un raisonnement cohérent."
+    }
+  },
+  {
+    "id": "word-mango",
+    "word": "mango",
+    "normalized": "MANGO",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "manga",
+      "en": "mango",
+      "es": "mango",
+      "fr": "mangue"
+    },
+    "definitions": {
+      "pt-BR": "Fruta tropical de caroço grande.",
+      "en": "Tropical fruit with a large stone.",
+      "es": "Fruta tropical de hueso grande.",
+      "fr": "Fruit tropical à gros noyau."
+    }
+  },
+  {
+    "id": "word-market",
+    "word": "market",
+    "normalized": "MARKET",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "mercado",
+      "en": "market",
+      "es": "mercado",
+      "fr": "marché"
+    },
+    "definitions": {
+      "pt-BR": "Local de compra e venda de mercadorias.",
+      "en": "Place for buying and selling goods.",
+      "es": "Lugar de compra y venta de mercancías.",
+      "fr": "Lieu d'achat et de vente de marchandises."
+    }
+  },
+  {
+    "id": "word-match",
+    "word": "match",
+    "normalized": "MATCH",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "partida",
+      "en": "match",
+      "es": "partido",
+      "fr": "match"
+    },
+    "definitions": {
+      "pt-BR": "Disputa esportiva entre participantes.",
+      "en": "Sporting contest between participants.",
+      "es": "Encuentro deportivo entre participantes.",
+      "fr": "Rencontre sportive entre participants."
+    }
+  },
+  {
+    "id": "word-measure",
+    "word": "measure",
+    "normalized": "MEASURE",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "medida",
+      "en": "measure",
+      "es": "medida",
+      "fr": "mesure"
+    },
+    "definitions": {
+      "pt-BR": "Quantidade determinada por comparação com uma unidade.",
+      "en": "Quantity determined against a unit.",
+      "es": "Cantidad determinada respecto a una unidad.",
+      "fr": "Quantité déterminée par rapport à une unité."
+    }
+  },
+  {
+    "id": "word-melody",
+    "word": "melody",
+    "normalized": "MELODY",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "melodia",
+      "en": "melody",
+      "es": "melodía",
+      "fr": "mélodie"
+    },
+    "definitions": {
+      "pt-BR": "Sequência de notas musicais.",
+      "en": "Sequence of musical notes.",
+      "es": "Secuencia de notas musicales.",
+      "fr": "Suite de notes musicales."
+    }
+  },
+  {
+    "id": "word-melon",
+    "word": "melon",
+    "normalized": "MELON",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "melão",
+      "en": "melon",
+      "es": "melón",
+      "fr": "melon"
+    },
+    "definitions": {
+      "pt-BR": "Fruta de polpa suculenta e muitas sementes.",
+      "en": "Juicy fruit with many seeds.",
+      "es": "Fruta jugosa con muchas semillas.",
+      "fr": "Fruit juteux à nombreuses graines."
+    }
+  },
+  {
+    "id": "word-memory",
+    "word": "memory",
+    "normalized": "MEMORY",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "memória",
+      "en": "memory",
+      "es": "memoria",
+      "fr": "mémoire"
+    },
+    "definitions": {
+      "pt-BR": "Capacidade de conservar e recuperar informações.",
+      "en": "Ability to retain and retrieve information.",
+      "es": "Capacidad de conservar y recuperar información.",
+      "fr": "Capacité de conserver et retrouver des informations."
+    }
+  },
+  {
+    "id": "word-meteor",
+    "word": "meteor",
+    "normalized": "METEOR",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "meteoro",
+      "en": "meteor",
+      "es": "meteoro",
+      "fr": "météore"
+    },
+    "definitions": {
+      "pt-BR": "Fenômeno luminoso causado por entrada de material na atmosfera.",
+      "en": "Light phenomenon caused by material entering the atmosphere.",
+      "es": "Fenómeno luminoso causado por material que entra en la atmósfera.",
+      "fr": "Phénomène lumineux causé par l'entrée de matière dans l'atmosphère."
+    }
+  },
+  {
+    "id": "word-method",
+    "word": "method",
+    "normalized": "METHOD",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "método",
+      "en": "method",
+      "es": "método",
+      "fr": "méthode"
+    },
+    "definitions": {
+      "pt-BR": "Modo organizado de realizar algo.",
+      "en": "Organized way of doing something.",
+      "es": "Modo organizado de hacer algo.",
+      "fr": "Manière organisée de faire quelque chose."
+    }
+  },
+  {
+    "id": "word-minute",
+    "word": "minute",
+    "normalized": "MINUTE",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "minuto",
+      "en": "minute",
+      "es": "minuto",
+      "fr": "minute"
+    },
+    "definitions": {
+      "pt-BR": "Unidade de tempo de sessenta segundos.",
+      "en": "Unit of time of sixty seconds.",
+      "es": "Unidad de tiempo de sesenta segundos.",
+      "fr": "Unité de temps de soixante secondes."
+    }
+  },
+  {
+    "id": "word-mirror",
+    "word": "mirror",
+    "normalized": "MIRROR",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "espelho",
+      "en": "mirror",
+      "es": "espejo",
+      "fr": "miroir"
+    },
+    "definitions": {
+      "pt-BR": "Superfície que reflete imagens.",
+      "en": "Surface that reflects images.",
+      "es": "Superficie que refleja imágenes.",
+      "fr": "Surface qui reflète les images."
+    }
+  },
+  {
+    "id": "word-mobile",
+    "word": "mobile",
+    "normalized": "MOBILE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "móvel",
+      "en": "mobile",
+      "es": "móvil",
+      "fr": "mobile"
+    },
+    "definitions": {
+      "pt-BR": "Que pode ser deslocado.",
+      "en": "Able to be moved.",
+      "es": "Que puede desplazarse.",
+      "fr": "Qui peut être déplacé."
+    }
+  },
+  {
+    "id": "word-model",
+    "word": "model",
+    "normalized": "MODEL",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "modelo",
+      "en": "model",
+      "es": "modelo",
+      "fr": "modèle"
+    },
+    "definitions": {
+      "pt-BR": "Representação usada como referência.",
+      "en": "Representation used as a reference.",
+      "es": "Representación usada como referencia.",
+      "fr": "Représentation servant de référence."
+    }
+  },
+  {
+    "id": "word-modem",
+    "word": "modem",
+    "normalized": "MODEM",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "modem",
+      "en": "modem",
+      "es": "módem",
+      "fr": "modem"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que converte sinais de comunicação.",
+      "en": "Device converting communication signals.",
+      "es": "Dispositivo que convierte señales de comunicación.",
+      "fr": "Dispositif convertissant des signaux de communication."
+    }
+  },
+  {
+    "id": "word-modern",
+    "word": "modern",
+    "normalized": "MODERN",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "moderno",
+      "en": "modern",
+      "es": "moderno",
+      "fr": "moderne"
+    },
+    "definitions": {
+      "pt-BR": "Relativo à época recente.",
+      "en": "Relating to recent times.",
+      "es": "Relativo a la época reciente.",
+      "fr": "Relatif à une époque récente."
+    }
+  },
+  {
+    "id": "word-morning",
+    "word": "morning",
+    "normalized": "MORNING",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "manhã",
+      "en": "morning",
+      "es": "mañana",
+      "fr": "matin"
+    },
+    "definitions": {
+      "pt-BR": "Período entre o amanhecer e o meio-dia.",
+      "en": "Period between dawn and noon.",
+      "es": "Período entre el amanecer y el mediodía.",
+      "fr": "Période entre l'aube et midi."
+    }
+  },
+  {
+    "id": "word-mouse",
+    "word": "mouse",
+    "normalized": "MOUSE",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "mouse",
+      "en": "mouse",
+      "es": "ratón",
+      "fr": "souris"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que controla o cursor.",
+      "en": "Device controlling a computer pointer.",
+      "es": "Dispositivo que controla el cursor.",
+      "fr": "Dispositif commandant le pointeur informatique."
+    }
+  },
+  {
+    "id": "word-muscle",
+    "word": "muscle",
+    "normalized": "MUSCLE",
+    "length": 6,
+    "category": "body",
+    "translations": {
+      "pt-BR": "músculo",
+      "en": "muscle",
+      "es": "músculo",
+      "fr": "muscle"
+    },
+    "definitions": {
+      "pt-BR": "Tecido capaz de se contrair.",
+      "en": "Tissue capable of contracting.",
+      "es": "Tejido capaz de contraerse.",
+      "fr": "Tissu capable de se contracter."
+    }
+  },
+  {
+    "id": "word-museum",
+    "word": "museum",
+    "normalized": "MUSEUM",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "museu",
+      "en": "museum",
+      "es": "museo",
+      "fr": "musée"
+    },
+    "definitions": {
+      "pt-BR": "Instituição que conserva e exibe coleções.",
+      "en": "Institution preserving and displaying collections.",
+      "es": "Institución que conserva y exhibe colecciones.",
+      "fr": "Institution conservant et exposant des collections."
+    }
+  },
+  {
+    "id": "word-music",
+    "word": "music",
+    "normalized": "MUSIC",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "música",
+      "en": "music",
+      "es": "música",
+      "fr": "musique"
+    },
+    "definitions": {
+      "pt-BR": "Arte de organizar sons.",
+      "en": "Art of organizing sounds.",
+      "es": "Arte de organizar sonidos.",
+      "fr": "Art d'organiser les sons."
+    }
+  },
+  {
+    "id": "word-nation",
+    "word": "nation",
+    "normalized": "NATION",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "nação",
+      "en": "nation",
+      "es": "nación",
+      "fr": "nation"
+    },
+    "definitions": {
+      "pt-BR": "Comunidade ligada por identidade coletiva.",
+      "en": "Community linked by collective identity.",
+      "es": "Comunidad unida por identidad colectiva.",
+      "fr": "Communauté liée par une identité collective."
+    }
+  },
+  {
+    "id": "word-natural",
+    "word": "natural",
+    "normalized": "NATURAL",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "natural",
+      "en": "natural",
+      "es": "natural",
+      "fr": "naturel"
+    },
+    "definitions": {
+      "pt-BR": "Que ocorre na natureza sem fabricação humana.",
+      "en": "Occurring in nature without human manufacture.",
+      "es": "Que ocurre en la naturaleza sin fabricación humana.",
+      "fr": "Qui existe dans la nature sans fabrication humaine."
+    }
+  },
+  {
+    "id": "word-navel",
+    "word": "navel",
+    "normalized": "NAVEL",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "umbigo",
+      "en": "navel",
+      "es": "ombligo",
+      "fr": "nombril"
+    },
+    "definitions": {
+      "pt-BR": "Marca abdominal deixada pelo cordão umbilical.",
+      "en": "Abdominal mark left by the umbilical cord.",
+      "es": "Marca abdominal dejada por el cordón umbilical.",
+      "fr": "Marque abdominale laissée par le cordon ombilical."
+    }
+  },
+  {
+    "id": "word-nectar",
+    "word": "nectar",
+    "normalized": "NECTAR",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "néctar",
+      "en": "nectar",
+      "es": "néctar",
+      "fr": "nectar"
+    },
+    "definitions": {
+      "pt-BR": "Líquido açucarado produzido por plantas.",
+      "en": "Sugary liquid produced by plants.",
+      "es": "Líquido azucarado producido por plantas.",
+      "fr": "Liquide sucré produit par les plantes."
+    }
+  },
+  {
+    "id": "word-noise",
+    "word": "noise",
+    "normalized": "NOISE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "ruído",
+      "en": "noise",
+      "es": "ruido",
+      "fr": "bruit"
+    },
+    "definitions": {
+      "pt-BR": "Som indesejado ou irregular.",
+      "en": "Unwanted or irregular sound.",
+      "es": "Sonido no deseado o irregular.",
+      "fr": "Son indésirable ou irrégulier."
+    }
+  },
+  {
+    "id": "word-normal",
+    "word": "normal",
+    "normalized": "NORMAL",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "normal",
+      "en": "normal",
+      "es": "normal",
+      "fr": "normal"
+    },
+    "definitions": {
+      "pt-BR": "Que corresponde ao padrão habitual.",
+      "en": "Conforming to the usual pattern.",
+      "es": "Que corresponde al patrón habitual.",
+      "fr": "Qui correspond à la norme habituelle."
+    }
+  },
+  {
+    "id": "word-notice",
+    "word": "notice",
+    "normalized": "NOTICE",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "notar",
+      "en": "notice",
+      "es": "notar",
+      "fr": "noter"
+    },
+    "definitions": {
+      "pt-BR": "Perceber algo que chama a atenção.",
+      "en": "Become aware of something.",
+      "es": "Percibir algo que llama la atención.",
+      "fr": "Remarquer quelque chose."
+    }
+  },
+  {
+    "id": "word-novel",
+    "word": "novel",
+    "normalized": "NOVEL",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "romance",
+      "en": "novel",
+      "es": "novela",
+      "fr": "roman"
+    },
+    "definitions": {
+      "pt-BR": "Narrativa literária longa de ficção.",
+      "en": "Long fictional literary narrative.",
+      "es": "Narración literaria extensa de ficción.",
+      "fr": "Long récit littéraire de fiction."
+    }
+  },
+  {
+    "id": "word-ocean",
+    "word": "ocean",
+    "normalized": "OCEAN",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "oceano",
+      "en": "ocean",
+      "es": "océano",
+      "fr": "océan"
+    },
+    "definitions": {
+      "pt-BR": "Grande extensão de água salgada.",
+      "en": "Vast expanse of salt water.",
+      "es": "Gran extensión de agua salada.",
+      "fr": "Vaste étendue d'eau salée."
+    }
+  },
+  {
+    "id": "word-octopus",
+    "word": "octopus",
+    "normalized": "OCTOPUS",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "polvo",
+      "en": "octopus",
+      "es": "pulpo",
+      "fr": "pieuvre"
+    },
+    "definitions": {
+      "pt-BR": "Molusco marinho de oito braços.",
+      "en": "Marine mollusk with eight arms.",
+      "es": "Molusco marino de ocho brazos.",
+      "fr": "Mollusque marin à huit bras."
+    }
+  },
+  {
+    "id": "word-offer",
+    "word": "offer",
+    "normalized": "OFFER",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "oferta",
+      "en": "offer",
+      "es": "oferta",
+      "fr": "offre"
+    },
+    "definitions": {
+      "pt-BR": "Proposta de fornecer algo.",
+      "en": "Proposal to provide something.",
+      "es": "Propuesta de proporcionar algo.",
+      "fr": "Proposition de fournir quelque chose."
+    }
+  },
+  {
+    "id": "word-onion",
+    "word": "onion",
+    "normalized": "ONION",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "cebola",
+      "en": "onion",
+      "es": "cebolla",
+      "fr": "oignon"
+    },
+    "definitions": {
+      "pt-BR": "Bulbo comestível de sabor marcante.",
+      "en": "Edible bulb with a strong flavor.",
+      "es": "Bulbo comestible de sabor intenso.",
+      "fr": "Bulbe comestible au goût prononcé."
+    }
+  },
+  {
+    "id": "word-opinion",
+    "word": "opinion",
+    "normalized": "OPINION",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "opinião",
+      "en": "opinion",
+      "es": "opinión",
+      "fr": "opinion"
+    },
+    "definitions": {
+      "pt-BR": "Julgamento ou ponto de vista pessoal.",
+      "en": "Personal judgment or viewpoint.",
+      "es": "Juicio o punto de vista personal.",
+      "fr": "Jugement ou point de vue personnel."
+    }
+  },
+  {
+    "id": "word-orange",
+    "word": "orange",
+    "normalized": "ORANGE",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "laranja",
+      "en": "orange",
+      "es": "naranja",
+      "fr": "orange"
+    },
+    "definitions": {
+      "pt-BR": "Fruta cítrica de casca alaranjada.",
+      "en": "Citrus fruit with orange peel.",
+      "es": "Fruta cítrica de cáscara naranja.",
+      "fr": "Agrume à peau orange."
+    }
+  },
+  {
+    "id": "word-orbit",
+    "word": "orbit",
+    "normalized": "ORBIT",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "órbita",
+      "en": "orbit",
+      "es": "órbita",
+      "fr": "orbite"
+    },
+    "definitions": {
+      "pt-BR": "Trajetória de um corpo em torno de outro.",
+      "en": "Path of a body around another.",
+      "es": "Trayectoria de un cuerpo alrededor de otro.",
+      "fr": "Trajectoire d'un corps autour d'un autre."
+    }
+  },
+  {
+    "id": "word-order",
+    "word": "order",
+    "normalized": "ORDER",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "ordem",
+      "en": "order",
+      "es": "orden",
+      "fr": "ordre"
+    },
+    "definitions": {
+      "pt-BR": "Organização segundo uma sequência.",
+      "en": "Arrangement according to a sequence.",
+      "es": "Organización según una secuencia.",
+      "fr": "Organisation selon une séquence."
+    }
+  },
+  {
+    "id": "word-organ",
+    "word": "organ",
+    "normalized": "ORGAN",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "órgão",
+      "en": "organ",
+      "es": "órgano",
+      "fr": "orgue"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento de teclado que produz sons sustentados.",
+      "en": "Keyboard instrument producing sustained sounds.",
+      "es": "Instrumento de teclado que produce sonidos sostenidos.",
+      "fr": "Instrument à clavier produisant des sons soutenus."
+    }
+  },
+  {
+    "id": "word-origin",
+    "word": "origin",
+    "normalized": "ORIGIN",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "origem",
+      "en": "origin",
+      "es": "origen",
+      "fr": "origine"
+    },
+    "definitions": {
+      "pt-BR": "Ponto de onde algo procede.",
+      "en": "Point from which something comes.",
+      "es": "Punto del que procede algo.",
+      "fr": "Point d'où provient quelque chose."
+    }
+  },
+  {
+    "id": "word-otter",
+    "word": "otter",
+    "normalized": "OTTER",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "lontra",
+      "en": "otter",
+      "es": "nutria",
+      "fr": "loutre"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero semiaquático de corpo alongado.",
+      "en": "Long-bodied semiaquatic mammal.",
+      "es": "Mamífero semiacuático de cuerpo alargado.",
+      "fr": "Mammifère semi-aquatique au corps allongé."
+    }
+  },
+  {
+    "id": "word-outing",
+    "word": "outing",
+    "normalized": "OUTING",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "passeio",
+      "en": "outing",
+      "es": "paseo",
+      "fr": "sortie"
+    },
+    "definitions": {
+      "pt-BR": "Saída para lazer.",
+      "en": "Trip for recreation.",
+      "es": "Salida de ocio.",
+      "fr": "Sortie de loisir."
+    }
+  },
+  {
+    "id": "word-paint",
+    "word": "paint",
+    "normalized": "PAINT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "pintar",
+      "en": "paint",
+      "es": "pintar",
+      "fr": "peindre"
+    },
+    "definitions": {
+      "pt-BR": "Aplicar tinta sobre uma superfície.",
+      "en": "Apply paint to a surface.",
+      "es": "Aplicar pintura sobre una superficie.",
+      "fr": "Appliquer de la peinture sur une surface."
+    }
+  },
+  {
+    "id": "word-painter",
+    "word": "painter",
+    "normalized": "PAINTER",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "pintor",
+      "en": "painter",
+      "es": "pintor",
+      "fr": "peintre"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que produz pinturas.",
+      "en": "Person who produces paintings.",
+      "es": "Persona que realiza pinturas.",
+      "fr": "Personne qui réalise des peintures."
+    }
+  },
+  {
+    "id": "word-palace",
+    "word": "palace",
+    "normalized": "PALACE",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "palácio",
+      "en": "palace",
+      "es": "palacio",
+      "fr": "palais"
+    },
+    "definitions": {
+      "pt-BR": "Residência oficial ou luxuosa.",
+      "en": "Official or luxurious residence.",
+      "es": "Residencia oficial o lujosa.",
+      "fr": "Résidence officielle ou luxueuse."
+    }
+  },
+  {
+    "id": "word-panda",
+    "word": "panda",
+    "normalized": "PANDA",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "panda",
+      "en": "panda",
+      "es": "panda",
+      "fr": "panda"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero preto e branco que come bambu.",
+      "en": "Black-and-white bamboo-eating mammal.",
+      "es": "Mamífero blanco y negro que come bambú.",
+      "fr": "Mammifère noir et blanc mangeant du bambou."
+    }
+  },
+  {
+    "id": "word-papaya",
+    "word": "papaya",
+    "normalized": "PAPAYA",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "mamão",
+      "en": "papaya",
+      "es": "papaya",
+      "fr": "papaye"
+    },
+    "definitions": {
+      "pt-BR": "Fruta tropical de polpa macia e sementes escuras.",
+      "en": "Tropical fruit with soft flesh and dark seeds.",
+      "es": "Fruta tropical de pulpa blanda y semillas oscuras.",
+      "fr": "Fruit tropical à chair tendre et graines foncées."
+    }
+  },
+  {
+    "id": "word-paper",
+    "word": "paper",
+    "normalized": "PAPER",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "papel",
+      "en": "paper",
+      "es": "papel",
+      "fr": "papier"
+    },
+    "definitions": {
+      "pt-BR": "Material fino feito de fibras.",
+      "en": "Thin material made of fibers.",
+      "es": "Material fino hecho de fibras.",
+      "fr": "Matériau mince fait de fibres."
+    }
+  },
+  {
+    "id": "word-pardon",
+    "word": "pardon",
+    "normalized": "PARDON",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "perdão",
+      "en": "pardon",
+      "es": "perdón",
+      "fr": "pardon"
+    },
+    "definitions": {
+      "pt-BR": "Ato de desculpar uma ofensa.",
+      "en": "Act of forgiving an offense.",
+      "es": "Acto de perdonar una ofensa.",
+      "fr": "Acte de pardonner une offense."
+    }
+  },
+  {
+    "id": "word-partial",
+    "word": "partial",
+    "normalized": "PARTIAL",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "parcial",
+      "en": "partial",
+      "es": "parcial",
+      "fr": "partiel"
+    },
+    "definitions": {
+      "pt-BR": "Que abrange apenas uma parte.",
+      "en": "Covering only a portion.",
+      "es": "Que abarca solo una parte.",
+      "fr": "Qui ne couvre qu'une partie."
+    }
+  },
+  {
+    "id": "word-passion",
+    "word": "passion",
+    "normalized": "PASSION",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "paixão",
+      "en": "passion",
+      "es": "pasión",
+      "fr": "passion"
+    },
+    "definitions": {
+      "pt-BR": "Sentimento ou interesse muito intenso.",
+      "en": "Very intense feeling or interest.",
+      "es": "Sentimiento o interés muy intenso.",
+      "fr": "Sentiment ou intérêt très intense."
+    }
+  },
+  {
+    "id": "word-passive",
+    "word": "passive",
+    "normalized": "PASSIVE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "passivo",
+      "en": "passive",
+      "es": "pasivo",
+      "fr": "passif"
+    },
+    "definitions": {
+      "pt-BR": "Que recebe ação sem tomar iniciativa.",
+      "en": "Receiving action without taking initiative.",
+      "es": "Que recibe acción sin tomar iniciativa.",
+      "fr": "Qui reçoit une action sans prendre d'initiative."
+    }
+  },
+  {
+    "id": "word-pasta",
+    "word": "pasta",
+    "normalized": "PASTA",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "massa",
+      "en": "pasta",
+      "es": "pasta",
+      "fr": "pâtes"
+    },
+    "definitions": {
+      "pt-BR": "Alimento feito de massa moldada.",
+      "en": "Food made from shaped dough.",
+      "es": "Alimento elaborado con masa moldeada.",
+      "fr": "Aliment fait de pâte façonnée."
+    }
+  },
+  {
+    "id": "word-pause",
+    "word": "pause",
+    "normalized": "PAUSE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "pausa",
+      "en": "pause",
+      "es": "pausa",
+      "fr": "pause"
+    },
+    "definitions": {
+      "pt-BR": "Interrupção temporária.",
+      "en": "Temporary interruption.",
+      "es": "Interrupción temporal.",
+      "fr": "Interruption temporaire."
+    }
+  },
+  {
+    "id": "word-pedal",
+    "word": "pedal",
+    "normalized": "PEDAL",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "pedal",
+      "en": "pedal",
+      "es": "pedal",
+      "fr": "pédale"
+    },
+    "definitions": {
+      "pt-BR": "Peça acionada com o pé.",
+      "en": "Part operated with the foot.",
+      "es": "Pieza accionada con el pie.",
+      "fr": "Pièce actionnée avec le pied."
+    }
+  },
+  {
+    "id": "word-pencil",
+    "word": "pencil",
+    "normalized": "PENCIL",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "lápis",
+      "en": "pencil",
+      "es": "lápiz",
+      "fr": "crayon"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento de escrita com mina.",
+      "en": "Writing instrument with a core.",
+      "es": "Instrumento de escritura con mina.",
+      "fr": "Instrument d'écriture à mine."
+    }
+  },
+  {
+    "id": "word-perfume",
+    "word": "perfume",
+    "normalized": "PERFUME",
+    "length": 7,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "perfume",
+      "en": "perfume",
+      "es": "perfume",
+      "fr": "parfum"
+    },
+    "definitions": {
+      "pt-BR": "Produto aromático aplicado ao corpo.",
+      "en": "Fragrant product applied to the body.",
+      "es": "Producto aromático aplicado al cuerpo.",
+      "fr": "Produit parfumé appliqué sur le corps."
+    }
+  },
+  {
+    "id": "word-petal",
+    "word": "petal",
+    "normalized": "PETAL",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "pétala",
+      "en": "petal",
+      "es": "pétalo",
+      "fr": "pétale"
+    },
+    "definitions": {
+      "pt-BR": "Parte geralmente colorida de uma flor.",
+      "en": "Usually colorful part of a flower.",
+      "es": "Parte generalmente coloreada de una flor.",
+      "fr": "Partie généralement colorée d'une fleur."
+    }
+  },
+  {
+    "id": "word-piano",
+    "word": "piano",
+    "normalized": "PIANO",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "piano",
+      "en": "piano",
+      "es": "piano",
+      "fr": "piano"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento de teclas e cordas percutidas.",
+      "en": "Keyboard instrument with struck strings.",
+      "es": "Instrumento de teclas y cuerdas percutidas.",
+      "fr": "Instrument à clavier et cordes frappées."
+    }
+  },
+  {
+    "id": "word-pigeon",
+    "word": "pigeon",
+    "normalized": "PIGEON",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "pombo",
+      "en": "pigeon",
+      "es": "paloma",
+      "fr": "pigeon"
+    },
+    "definitions": {
+      "pt-BR": "Ave comum em ambientes urbanos.",
+      "en": "Bird common in urban areas.",
+      "es": "Ave común en zonas urbanas.",
+      "fr": "Oiseau courant en ville."
+    }
+  },
+  {
+    "id": "word-pillar",
+    "word": "pillar",
+    "normalized": "PILLAR",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "pilar",
+      "en": "pillar",
+      "es": "pilar",
+      "fr": "pilier"
+    },
+    "definitions": {
+      "pt-BR": "Elemento vertical de sustentação.",
+      "en": "Vertical supporting element.",
+      "es": "Elemento vertical de soporte.",
+      "fr": "Élément vertical de soutien."
+    }
+  },
+  {
+    "id": "word-piston",
+    "word": "piston",
+    "normalized": "PISTON",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "pistão",
+      "en": "piston",
+      "es": "pistón",
+      "fr": "piston"
+    },
+    "definitions": {
+      "pt-BR": "Peça móvel que desliza em um cilindro.",
+      "en": "Moving part sliding inside a cylinder.",
+      "es": "Pieza móvil que se desliza en un cilindro.",
+      "fr": "Pièce mobile coulissant dans un cylindre."
+    }
+  },
+  {
+    "id": "word-pizza",
+    "word": "pizza",
+    "normalized": "PIZZA",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "pizza",
+      "en": "pizza",
+      "es": "pizza",
+      "fr": "pizza"
+    },
+    "definitions": {
+      "pt-BR": "Massa assada coberta com ingredientes.",
+      "en": "Baked dough topped with ingredients.",
+      "es": "Masa horneada cubierta de ingredientes.",
+      "fr": "Pâte cuite garnie d'ingrédients."
+    }
+  },
+  {
+    "id": "word-plane",
+    "word": "plane",
+    "normalized": "PLANE",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "avião",
+      "en": "plane",
+      "es": "avión",
+      "fr": "avion"
+    },
+    "definitions": {
+      "pt-BR": "Aeronave com asas fixas.",
+      "en": "Aircraft with fixed wings.",
+      "es": "Aeronave de alas fijas.",
+      "fr": "Aéronef à ailes fixes."
+    }
+  },
+  {
+    "id": "word-planet",
+    "word": "planet",
+    "normalized": "PLANET",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "planeta",
+      "en": "planet",
+      "es": "planeta",
+      "fr": "planète"
+    },
+    "definitions": {
+      "pt-BR": "Corpo celeste que orbita uma estrela.",
+      "en": "Celestial body orbiting a star.",
+      "es": "Cuerpo celeste que orbita una estrella.",
+      "fr": "Corps céleste orbitant autour d'une étoile."
+    }
+  },
+  {
+    "id": "word-plant",
+    "word": "plant",
+    "normalized": "PLANT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "plantar",
+      "en": "plant",
+      "es": "plantar",
+      "fr": "planter"
+    },
+    "definitions": {
+      "pt-BR": "Colocar sementes ou mudas no solo.",
+      "en": "Put seeds or seedlings in soil.",
+      "es": "Colocar semillas o plantas en el suelo.",
+      "fr": "Mettre des graines ou plants en terre."
+    }
+  },
+  {
+    "id": "word-poetry",
+    "word": "poetry",
+    "normalized": "POETRY",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "poesia",
+      "en": "poetry",
+      "es": "poesía",
+      "fr": "poésie"
+    },
+    "definitions": {
+      "pt-BR": "Arte literária que explora ritmo e linguagem.",
+      "en": "Literary art exploring rhythm and language.",
+      "es": "Arte literario que explora ritmo y lenguaje.",
+      "fr": "Art littéraire explorant le rythme et le langage."
+    }
+  },
+  {
+    "id": "word-point",
+    "word": "point",
+    "normalized": "POINT",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "ponto",
+      "en": "point",
+      "es": "punto",
+      "fr": "point"
+    },
+    "definitions": {
+      "pt-BR": "Unidade usada para marcar resultados.",
+      "en": "Unit used to keep score.",
+      "es": "Unidad usada para marcar resultados.",
+      "fr": "Unité utilisée pour compter les résultats."
+    }
+  },
+  {
+    "id": "word-poker",
+    "word": "poker",
+    "normalized": "POKER",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "pôquer",
+      "en": "poker",
+      "es": "póquer",
+      "fr": "poker"
+    },
+    "definitions": {
+      "pt-BR": "Jogo de cartas com apostas.",
+      "en": "Card game involving bets.",
+      "es": "Juego de cartas con apuestas.",
+      "fr": "Jeu de cartes comportant des mises."
+    }
+  },
+  {
+    "id": "word-pollen",
+    "word": "pollen",
+    "normalized": "POLLEN",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "pólen",
+      "en": "pollen",
+      "es": "polen",
+      "fr": "pollen"
+    },
+    "definitions": {
+      "pt-BR": "Grãos produzidos pelas estruturas reprodutivas masculinas das plantas.",
+      "en": "Grains produced by male reproductive structures of plants.",
+      "es": "Granos producidos por estructuras reproductoras masculinas de plantas.",
+      "fr": "Grains produits par les structures reproductrices mâles des plantes."
+    }
+  },
+  {
+    "id": "word-poster",
+    "word": "poster",
+    "normalized": "POSTER",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "cartaz",
+      "en": "poster",
+      "es": "cartel",
+      "fr": "affiche"
+    },
+    "definitions": {
+      "pt-BR": "Folha impressa para exposição pública.",
+      "en": "Printed sheet for public display.",
+      "es": "Hoja impresa para exposición pública.",
+      "fr": "Feuille imprimée destinée à être affichée."
+    }
+  },
+  {
+    "id": "word-power",
+    "word": "power",
+    "normalized": "POWER",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "poder",
+      "en": "power",
+      "es": "poder",
+      "fr": "pouvoir"
+    },
+    "definitions": {
+      "pt-BR": "Capacidade de agir ou influenciar.",
+      "en": "Ability to act or influence.",
+      "es": "Capacidad de actuar o influir.",
+      "fr": "Capacité d'agir ou d'influencer."
+    }
+  },
+  {
+    "id": "word-precise",
+    "word": "precise",
+    "normalized": "PRECISE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "preciso",
+      "en": "precise",
+      "es": "preciso",
+      "fr": "précis"
+    },
+    "definitions": {
+      "pt-BR": "Que apresenta pouca margem de erro.",
+      "en": "Having little margin for error.",
+      "es": "Que presenta poco margen de error.",
+      "fr": "Qui présente une faible marge d'erreur."
+    }
+  },
+  {
+    "id": "word-press",
+    "word": "press",
+    "normalized": "PRESS",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "apertar",
+      "en": "press",
+      "es": "apretar",
+      "fr": "presser"
+    },
+    "definitions": {
+      "pt-BR": "Exercer pressão sobre algo.",
+      "en": "Apply pressure to something.",
+      "es": "Ejercer presión sobre algo.",
+      "fr": "Exercer une pression sur quelque chose."
+    }
+  },
+  {
+    "id": "word-pride",
+    "word": "pride",
+    "normalized": "PRIDE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "orgulho",
+      "en": "pride",
+      "es": "orgullo",
+      "fr": "fierté"
+    },
+    "definitions": {
+      "pt-BR": "Satisfação com uma qualidade ou conquista.",
+      "en": "Satisfaction with a quality or achievement.",
+      "es": "Satisfacción por una cualidad o logro.",
+      "fr": "Satisfaction liée à une qualité ou réussite."
+    }
+  },
+  {
+    "id": "word-private",
+    "word": "private",
+    "normalized": "PRIVATE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "privado",
+      "en": "private",
+      "es": "privado",
+      "fr": "privé"
+    },
+    "definitions": {
+      "pt-BR": "Reservado a pessoas determinadas.",
+      "en": "Restricted to particular people.",
+      "es": "Reservado a personas determinadas.",
+      "fr": "Réservé à certaines personnes."
+    }
+  },
+  {
+    "id": "word-public",
+    "word": "public",
+    "normalized": "PUBLIC",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "público",
+      "en": "public",
+      "es": "público",
+      "fr": "public"
+    },
+    "definitions": {
+      "pt-BR": "Acessível à coletividade.",
+      "en": "Accessible to the community.",
+      "es": "Accesible a la colectividad.",
+      "fr": "Accessible à la collectivité."
+    }
+  },
+  {
+    "id": "word-rabbit",
+    "word": "rabbit",
+    "normalized": "RABBIT",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "coelho",
+      "en": "rabbit",
+      "es": "conejo",
+      "fr": "lapin"
+    },
+    "definitions": {
+      "pt-BR": "Mamífero de orelhas longas.",
+      "en": "Long-eared mammal.",
+      "es": "Mamífero de orejas largas.",
+      "fr": "Mammifère aux longues oreilles."
+    }
+  },
+  {
+    "id": "word-radio",
+    "word": "radio",
+    "normalized": "RADIO",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "rádio",
+      "en": "radio",
+      "es": "radio",
+      "fr": "radio"
+    },
+    "definitions": {
+      "pt-BR": "Aparelho que recebe transmissões sonoras.",
+      "en": "Device receiving audio broadcasts.",
+      "es": "Aparato que recibe emisiones sonoras.",
+      "fr": "Appareil recevant des émissions sonores."
+    }
+  },
+  {
+    "id": "word-razor",
+    "word": "razor",
+    "normalized": "RAZOR",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "navalha",
+      "en": "razor",
+      "es": "navaja",
+      "fr": "rasoir"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento de lâmina para barbear.",
+      "en": "Bladed tool for shaving.",
+      "es": "Instrumento de hoja para afeitar.",
+      "fr": "Instrument à lame pour se raser."
+    }
+  },
+  {
+    "id": "word-reason",
+    "word": "reason",
+    "normalized": "REASON",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "motivo",
+      "en": "reason",
+      "es": "motivo",
+      "fr": "raison"
+    },
+    "definitions": {
+      "pt-BR": "Explicação ou motivo de algo.",
+      "en": "Explanation or motive for something.",
+      "es": "Explicación o motivo de algo.",
+      "fr": "Explication ou motif de quelque chose."
+    }
+  },
+  {
+    "id": "word-record",
+    "word": "record",
+    "normalized": "RECORD",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "recorde",
+      "en": "record",
+      "es": "récord",
+      "fr": "record"
+    },
+    "definitions": {
+      "pt-BR": "Melhor resultado registrado.",
+      "en": "Best recorded result.",
+      "es": "Mejor resultado registrado.",
+      "fr": "Meilleur résultat enregistré."
+    }
+  },
+  {
+    "id": "word-referee",
+    "word": "referee",
+    "normalized": "REFEREE",
+    "length": 7,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "árbitro",
+      "en": "referee",
+      "es": "árbitro",
+      "fr": "arbitre"
+    },
+    "definitions": {
+      "pt-BR": "Pessoa que fiscaliza as regras de uma partida.",
+      "en": "Person who enforces the rules of a match.",
+      "es": "Persona que hace cumplir las reglas de un partido.",
+      "fr": "Personne qui fait respecter les règles d'un match."
+    }
+  },
+  {
+    "id": "word-release",
+    "word": "release",
+    "normalized": "RELEASE",
+    "length": 7,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "soltar",
+      "en": "release",
+      "es": "soltar",
+      "fr": "lâcher"
+    },
+    "definitions": {
+      "pt-BR": "Deixar de segurar ou prender.",
+      "en": "Stop holding or restraining.",
+      "es": "Dejar de sujetar o retener.",
+      "fr": "Cesser de tenir ou de retenir."
+    }
+  },
+  {
+    "id": "word-remote",
+    "word": "remote",
+    "normalized": "REMOTE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "remoto",
+      "en": "remote",
+      "es": "remoto",
+      "fr": "distant"
+    },
+    "definitions": {
+      "pt-BR": "Situado a grande distância.",
+      "en": "Located far away.",
+      "es": "Situado a gran distancia.",
+      "fr": "Situé à grande distance."
+    }
+  },
+  {
+    "id": "word-repair",
+    "word": "repair",
+    "normalized": "REPAIR",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "reparar",
+      "en": "repair",
+      "es": "reparar",
+      "fr": "réparer"
+    },
+    "definitions": {
+      "pt-BR": "Restaurar o funcionamento de algo.",
+      "en": "Restore something to working order.",
+      "es": "Restaurar el funcionamiento de algo.",
+      "fr": "Rétablir le fonctionnement de quelque chose."
+    }
+  },
+  {
+    "id": "word-repeat",
+    "word": "repeat",
+    "normalized": "REPEAT",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "repetir",
+      "en": "repeat",
+      "es": "repetir",
+      "fr": "répéter"
+    },
+    "definitions": {
+      "pt-BR": "Fazer novamente algo já realizado.",
+      "en": "Do something again.",
+      "es": "Hacer de nuevo algo ya realizado.",
+      "fr": "Faire de nouveau quelque chose."
+    }
+  },
+  {
+    "id": "word-return",
+    "word": "return",
+    "normalized": "RETURN",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "voltar",
+      "en": "return",
+      "es": "volver",
+      "fr": "revenir"
+    },
+    "definitions": {
+      "pt-BR": "Ir novamente ao lugar de origem.",
+      "en": "Go back to a previous place.",
+      "es": "Regresar a un lugar anterior.",
+      "fr": "Revenir à un lieu précédent."
+    }
+  },
+  {
+    "id": "word-rhythm",
+    "word": "rhythm",
+    "normalized": "RHYTHM",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "ritmo",
+      "en": "rhythm",
+      "es": "ritmo",
+      "fr": "rythme"
+    },
+    "definitions": {
+      "pt-BR": "Alternância regular de movimentos ou sons.",
+      "en": "Regular alternation of movements or sounds.",
+      "es": "Alternancia regular de movimientos o sonidos.",
+      "fr": "Alternance régulière de mouvements ou de sons."
+    }
+  },
+  {
+    "id": "word-right",
+    "word": "right",
+    "normalized": "RIGHT",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "direito",
+      "en": "right",
+      "es": "derecho",
+      "fr": "droit"
+    },
+    "definitions": {
+      "pt-BR": "Lado oposto ao esquerdo.",
+      "en": "Side opposite the left.",
+      "es": "Lado opuesto al izquierdo.",
+      "fr": "Côté opposé à la gauche."
+    }
+  },
+  {
+    "id": "word-rigid",
+    "word": "rigid",
+    "normalized": "RIGID",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "rígido",
+      "en": "rigid",
+      "es": "rígido",
+      "fr": "rigide"
+    },
+    "definitions": {
+      "pt-BR": "Que resiste à deformação.",
+      "en": "Resistant to deformation.",
+      "es": "Que resiste a la deformación.",
+      "fr": "Qui résiste à la déformation."
+    }
+  },
+  {
+    "id": "word-rocket",
+    "word": "rocket",
+    "normalized": "ROCKET",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "foguete",
+      "en": "rocket",
+      "es": "cohete",
+      "fr": "fusée"
+    },
+    "definitions": {
+      "pt-BR": "Veículo impulsionado pela expulsão de gases.",
+      "en": "Vehicle propelled by expelled gases.",
+      "es": "Vehículo impulsado por expulsión de gases.",
+      "fr": "Véhicule propulsé par expulsion de gaz."
+    }
+  },
+  {
+    "id": "word-rough",
+    "word": "rough",
+    "normalized": "ROUGH",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "áspero",
+      "en": "rough",
+      "es": "áspero",
+      "fr": "rugueux"
+    },
+    "definitions": {
+      "pt-BR": "De superfície irregular ao toque.",
+      "en": "Having an uneven surface to the touch.",
+      "es": "De superficie irregular al tacto.",
+      "fr": "Dont la surface est irrégulière au toucher."
+    }
+  },
+  {
+    "id": "word-rugby",
+    "word": "rugby",
+    "normalized": "RUGBY",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "rúgbi",
+      "en": "rugby",
+      "es": "rugby",
+      "fr": "rugby"
+    },
+    "definitions": {
+      "pt-BR": "Esporte coletivo com bola oval.",
+      "en": "Team sport with an oval ball.",
+      "es": "Deporte colectivo con balón ovalado.",
+      "fr": "Sport collectif avec un ballon ovale."
+    }
+  },
+  {
+    "id": "word-ruler",
+    "word": "ruler",
+    "normalized": "RULER",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "régua",
+      "en": "ruler",
+      "es": "regla",
+      "fr": "règle"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento reto para medir e traçar.",
+      "en": "Straight tool for measuring and drawing.",
+      "es": "Instrumento recto para medir y trazar.",
+      "fr": "Instrument droit pour mesurer et tracer."
+    }
+  },
+  {
+    "id": "word-rural",
+    "word": "rural",
+    "normalized": "RURAL",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "rural",
+      "en": "rural",
+      "es": "rural",
+      "fr": "rural"
+    },
+    "definitions": {
+      "pt-BR": "Relativo ao campo.",
+      "en": "Relating to the countryside.",
+      "es": "Relativo al campo.",
+      "fr": "Relatif à la campagne."
+    }
+  },
+  {
+    "id": "word-salami",
+    "word": "salami",
+    "normalized": "SALAMI",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "salame",
+      "en": "salami",
+      "es": "salami",
+      "fr": "salami"
+    },
+    "definitions": {
+      "pt-BR": "Embutido de carne curada.",
+      "en": "Cured meat sausage.",
+      "es": "Embutido de carne curada.",
+      "fr": "Saucisson de viande affinée."
+    }
+  },
+  {
+    "id": "word-salary",
+    "word": "salary",
+    "normalized": "SALARY",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "salário",
+      "en": "salary",
+      "es": "salario",
+      "fr": "salaire"
+    },
+    "definitions": {
+      "pt-BR": "Remuneração regular pelo trabalho.",
+      "en": "Regular payment for work.",
+      "es": "Remuneración regular por el trabajo.",
+      "fr": "Rémunération régulière du travail."
+    }
+  },
+  {
+    "id": "word-salmon",
+    "word": "salmon",
+    "normalized": "SALMON",
+    "length": 6,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "salmão",
+      "en": "salmon",
+      "es": "salmón",
+      "fr": "saumon"
+    },
+    "definitions": {
+      "pt-BR": "Peixe que costuma migrar para desovar.",
+      "en": "Fish that often migrates to spawn.",
+      "es": "Pez que suele migrar para desovar.",
+      "fr": "Poisson qui migre souvent pour frayer."
+    }
+  },
+  {
+    "id": "word-sauce",
+    "word": "sauce",
+    "normalized": "SAUCE",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "molho",
+      "en": "sauce",
+      "es": "salsa",
+      "fr": "sauce"
+    },
+    "definitions": {
+      "pt-BR": "Preparação que acompanha ou tempera alimentos.",
+      "en": "Preparation used to flavor or accompany food.",
+      "es": "Preparación que acompaña o condimenta alimentos.",
+      "fr": "Préparation qui accompagne ou assaisonne les aliments."
+    }
+  },
+  {
+    "id": "word-school",
+    "word": "school",
+    "normalized": "SCHOOL",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "escola",
+      "en": "school",
+      "es": "escuela",
+      "fr": "école"
+    },
+    "definitions": {
+      "pt-BR": "Instituição destinada ao ensino.",
+      "en": "Institution devoted to teaching.",
+      "es": "Institución dedicada a la enseñanza.",
+      "fr": "Établissement consacré à l'enseignement."
+    }
+  },
+  {
+    "id": "word-second",
+    "word": "second",
+    "normalized": "SECOND",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "segundo",
+      "en": "second",
+      "es": "segundo",
+      "fr": "second"
+    },
+    "definitions": {
+      "pt-BR": "Que ocupa a posição após a primeira.",
+      "en": "Occupying the position after the first.",
+      "es": "Que ocupa la posición posterior a la primera.",
+      "fr": "Qui occupe la position après la première."
+    }
+  },
+  {
+    "id": "word-secret",
+    "word": "secret",
+    "normalized": "SECRET",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "secreto",
+      "en": "secret",
+      "es": "secreto",
+      "fr": "secret"
+    },
+    "definitions": {
+      "pt-BR": "Que não é divulgado.",
+      "en": "Not disclosed.",
+      "es": "Que no se divulga.",
+      "fr": "Qui n'est pas divulgué."
+    }
+  },
+  {
+    "id": "word-sensor",
+    "word": "sensor",
+    "normalized": "SENSOR",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "sensor",
+      "en": "sensor",
+      "es": "sensor",
+      "fr": "capteur"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que detecta uma condição física.",
+      "en": "Device that detects a physical condition.",
+      "es": "Dispositivo que detecta una condición física.",
+      "fr": "Dispositif détectant une condition physique."
+    }
+  },
+  {
+    "id": "word-serene",
+    "word": "serene",
+    "normalized": "SERENE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "sereno",
+      "en": "serene",
+      "es": "sereno",
+      "fr": "serein"
+    },
+    "definitions": {
+      "pt-BR": "Que demonstra tranquilidade.",
+      "en": "Showing calmness.",
+      "es": "Que muestra tranquilidad.",
+      "fr": "Qui manifeste de la tranquillité."
+    }
+  },
+  {
+    "id": "word-series",
+    "word": "series",
+    "normalized": "SERIES",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "série",
+      "en": "series",
+      "es": "serie",
+      "fr": "série"
+    },
+    "definitions": {
+      "pt-BR": "Conjunto de episódios relacionados.",
+      "en": "Set of related episodes.",
+      "es": "Conjunto de episodios relacionados.",
+      "fr": "Ensemble d'épisodes liés."
+    }
+  },
+  {
+    "id": "word-serve",
+    "word": "serve",
+    "normalized": "SERVE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "servir",
+      "en": "serve",
+      "es": "servir",
+      "fr": "servir"
+    },
+    "definitions": {
+      "pt-BR": "Oferecer alimento ou prestar atendimento.",
+      "en": "Provide food or assistance.",
+      "es": "Ofrecer alimentos o prestar atención.",
+      "fr": "Fournir de la nourriture ou une assistance."
+    }
+  },
+  {
+    "id": "word-shadow",
+    "word": "shadow",
+    "normalized": "SHADOW",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "sombra",
+      "en": "shadow",
+      "es": "sombra",
+      "fr": "ombre"
+    },
+    "definitions": {
+      "pt-BR": "Área onde a luz é bloqueada.",
+      "en": "Area where light is blocked.",
+      "es": "Zona donde se bloquea la luz.",
+      "fr": "Zone où la lumière est bloquée."
+    }
+  },
+  {
+    "id": "word-shape",
+    "word": "shape",
+    "normalized": "SHAPE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "forma",
+      "en": "shape",
+      "es": "forma",
+      "fr": "forme"
+    },
+    "definitions": {
+      "pt-BR": "Configuração externa de algo.",
+      "en": "External configuration of something.",
+      "es": "Configuración externa de algo.",
+      "fr": "Configuration extérieure de quelque chose."
+    }
+  },
+  {
+    "id": "word-shark",
+    "word": "shark",
+    "normalized": "SHARK",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "tubarão",
+      "en": "shark",
+      "es": "tiburón",
+      "fr": "requin"
+    },
+    "definitions": {
+      "pt-BR": "Peixe de esqueleto cartilaginoso.",
+      "en": "Fish with a cartilaginous skeleton.",
+      "es": "Pez de esqueleto cartilaginoso.",
+      "fr": "Poisson au squelette cartilagineux."
+    }
+  },
+  {
+    "id": "word-sheep",
+    "word": "sheep",
+    "normalized": "SHEEP",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "ovelha",
+      "en": "sheep",
+      "es": "oveja",
+      "fr": "mouton"
+    },
+    "definitions": {
+      "pt-BR": "Animal criado pela lã.",
+      "en": "Animal raised for wool.",
+      "es": "Animal criado por su lana.",
+      "fr": "Animal élevé pour sa laine."
+    }
+  },
+  {
+    "id": "word-shirt",
+    "word": "shirt",
+    "normalized": "SHIRT",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "camisa",
+      "en": "shirt",
+      "es": "camisa",
+      "fr": "chemise"
+    },
+    "definitions": {
+      "pt-BR": "Peça de roupa para o tronco.",
+      "en": "Garment worn on the upper body.",
+      "es": "Prenda para la parte superior del cuerpo.",
+      "fr": "Vêtement porté sur le haut du corps."
+    }
+  },
+  {
+    "id": "word-shock",
+    "word": "shock",
+    "normalized": "SHOCK",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "espanto",
+      "en": "shock",
+      "es": "espanto",
+      "fr": "stupeur"
+    },
+    "definitions": {
+      "pt-BR": "Reação intensa a algo inesperado.",
+      "en": "Intense reaction to something unexpected.",
+      "es": "Reacción intensa ante algo inesperado.",
+      "fr": "Réaction intense à un événement inattendu."
+    }
+  },
+  {
+    "id": "word-short",
+    "word": "short",
+    "normalized": "SHORT",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "curto",
+      "en": "short",
+      "es": "corto",
+      "fr": "court"
+    },
+    "definitions": {
+      "pt-BR": "De pouca extensão ou duração.",
+      "en": "Of limited length or duration.",
+      "es": "De poca longitud o duración.",
+      "fr": "De faible longueur ou durée."
+    }
+  },
+  {
+    "id": "word-shout",
+    "word": "shout",
+    "normalized": "SHOUT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "gritar",
+      "en": "shout",
+      "es": "gritar",
+      "fr": "crier"
+    },
+    "definitions": {
+      "pt-BR": "Falar com voz muito alta.",
+      "en": "Speak very loudly.",
+      "es": "Hablar con voz muy alta.",
+      "fr": "Parler très fort."
+    }
+  },
+  {
+    "id": "word-sieve",
+    "word": "sieve",
+    "normalized": "SIEVE",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "peneira",
+      "en": "sieve",
+      "es": "tamiz",
+      "fr": "tamis"
+    },
+    "definitions": {
+      "pt-BR": "Utensílio que separa partículas por tamanho.",
+      "en": "Tool that separates particles by size.",
+      "es": "Utensilio que separa partículas por tamaño.",
+      "fr": "Ustensile qui sépare les particules par taille."
+    }
+  },
+  {
+    "id": "word-simple",
+    "word": "simple",
+    "normalized": "SIMPLE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "simples",
+      "en": "simple",
+      "es": "simple",
+      "fr": "simple"
+    },
+    "definitions": {
+      "pt-BR": "Que não apresenta grande complexidade.",
+      "en": "Not highly complex.",
+      "es": "Que no presenta gran complejidad.",
+      "fr": "Qui ne présente pas une grande complexité."
+    }
+  },
+  {
+    "id": "word-sincere",
+    "word": "sincere",
+    "normalized": "SINCERE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "sincero",
+      "en": "sincere",
+      "es": "sincero",
+      "fr": "sincère"
+    },
+    "definitions": {
+      "pt-BR": "Que expressa o que realmente pensa ou sente.",
+      "en": "Expressing genuine thoughts or feelings.",
+      "es": "Que expresa lo que realmente piensa o siente.",
+      "fr": "Qui exprime réellement ses pensées ou sentiments."
+    }
+  },
+  {
+    "id": "word-skull",
+    "word": "skull",
+    "normalized": "SKULL",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "crânio",
+      "en": "skull",
+      "es": "cráneo",
+      "fr": "crâne"
+    },
+    "definitions": {
+      "pt-BR": "Estrutura óssea que protege o cérebro.",
+      "en": "Bony structure protecting the brain.",
+      "es": "Estructura ósea que protege el cerebro.",
+      "fr": "Structure osseuse protégeant le cerveau."
+    }
+  },
+  {
+    "id": "word-sleep",
+    "word": "sleep",
+    "normalized": "SLEEP",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "dormir",
+      "en": "sleep",
+      "es": "dormir",
+      "fr": "dormir"
+    },
+    "definitions": {
+      "pt-BR": "Repousar em estado de sono.",
+      "en": "Rest in a state of sleep.",
+      "es": "Descansar en estado de sueño.",
+      "fr": "Se reposer en état de sommeil."
+    }
+  },
+  {
+    "id": "word-small",
+    "word": "small",
+    "normalized": "SMALL",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "pequeno",
+      "en": "small",
+      "es": "pequeño",
+      "fr": "petit"
+    },
+    "definitions": {
+      "pt-BR": "Que possui dimensões reduzidas.",
+      "en": "Of limited size.",
+      "es": "De dimensiones reducidas.",
+      "fr": "De dimensions réduites."
+    }
+  },
+  {
+    "id": "word-smile",
+    "word": "smile",
+    "normalized": "SMILE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "sorrir",
+      "en": "smile",
+      "es": "sonreír",
+      "fr": "sourire"
+    },
+    "definitions": {
+      "pt-BR": "Expressar alegria com movimento dos lábios.",
+      "en": "Show pleasure by moving the lips.",
+      "es": "Expresar alegría moviendo los labios.",
+      "fr": "Exprimer la joie par un mouvement des lèvres."
+    }
+  },
+  {
+    "id": "word-socket",
+    "word": "socket",
+    "normalized": "SOCKET",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "tomada",
+      "en": "socket",
+      "es": "enchufe",
+      "fr": "prise"
+    },
+    "definitions": {
+      "pt-BR": "Conexão que recebe um plugue elétrico.",
+      "en": "Connection that accepts an electrical plug.",
+      "es": "Conexión que recibe un enchufe eléctrico.",
+      "fr": "Connexion recevant une fiche électrique."
+    }
+  },
+  {
+    "id": "word-solid",
+    "word": "solid",
+    "normalized": "SOLID",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "sólido",
+      "en": "solid",
+      "es": "sólido",
+      "fr": "solide"
+    },
+    "definitions": {
+      "pt-BR": "Estado da matéria com forma própria.",
+      "en": "State of matter with its own shape.",
+      "es": "Estado de la materia con forma propia.",
+      "fr": "État de la matière ayant une forme propre."
+    }
+  },
+  {
+    "id": "word-space",
+    "word": "space",
+    "normalized": "SPACE",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "espaço",
+      "en": "space",
+      "es": "espacio",
+      "fr": "espace"
+    },
+    "definitions": {
+      "pt-BR": "Região além da atmosfera terrestre.",
+      "en": "Region beyond Earth's atmosphere.",
+      "es": "Región más allá de la atmósfera terrestre.",
+      "fr": "Région au-delà de l'atmosphère terrestre."
+    }
+  },
+  {
+    "id": "word-sparrow",
+    "word": "sparrow",
+    "normalized": "SPARROW",
+    "length": 7,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "pardal",
+      "en": "sparrow",
+      "es": "gorrión",
+      "fr": "moineau"
+    },
+    "definitions": {
+      "pt-BR": "Pequena ave comum em cidades.",
+      "en": "Small bird common in cities.",
+      "es": "Ave pequeña común en ciudades.",
+      "fr": "Petit oiseau courant en ville."
+    }
+  },
+  {
+    "id": "word-speak",
+    "word": "speak",
+    "normalized": "SPEAK",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "falar",
+      "en": "speak",
+      "es": "hablar",
+      "fr": "parler"
+    },
+    "definitions": {
+      "pt-BR": "Expressar-se por meio da voz.",
+      "en": "Express oneself using the voice.",
+      "es": "Expresarse mediante la voz.",
+      "fr": "S'exprimer par la voix."
+    }
+  },
+  {
+    "id": "word-sponge",
+    "word": "sponge",
+    "normalized": "SPONGE",
+    "length": 6,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "esponja",
+      "en": "sponge",
+      "es": "esponja",
+      "fr": "éponge"
+    },
+    "definitions": {
+      "pt-BR": "Material poroso que absorve líquidos.",
+      "en": "Porous material that absorbs liquids.",
+      "es": "Material poroso que absorbe líquidos.",
+      "fr": "Matériau poreux qui absorbe les liquides."
+    }
+  },
+  {
+    "id": "word-sport",
+    "word": "sport",
+    "normalized": "SPORT",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "esporte",
+      "en": "sport",
+      "es": "deporte",
+      "fr": "sport"
+    },
+    "definitions": {
+      "pt-BR": "Atividade física ou competitiva com regras.",
+      "en": "Physical or competitive activity with rules.",
+      "es": "Actividad física o competitiva con reglas.",
+      "fr": "Activité physique ou compétitive avec des règles."
+    }
+  },
+  {
+    "id": "word-spring",
+    "word": "spring",
+    "normalized": "SPRING",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "fonte",
+      "en": "spring",
+      "es": "fuente",
+      "fr": "source"
+    },
+    "definitions": {
+      "pt-BR": "Local onde água subterrânea emerge.",
+      "en": "Place where groundwater emerges.",
+      "es": "Lugar donde brota agua subterránea.",
+      "fr": "Lieu où jaillit l'eau souterraine."
+    }
+  },
+  {
+    "id": "word-sprout",
+    "word": "sprout",
+    "normalized": "SPROUT",
+    "length": 6,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "broto",
+      "en": "sprout",
+      "es": "brote",
+      "fr": "pousse"
+    },
+    "definitions": {
+      "pt-BR": "Crescimento inicial de uma planta.",
+      "en": "Early growth of a plant.",
+      "es": "Crecimiento inicial de una planta.",
+      "fr": "Jeune pousse d'une plante."
+    }
+  },
+  {
+    "id": "word-square",
+    "word": "square",
+    "normalized": "SQUARE",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "praça",
+      "en": "square",
+      "es": "plaza",
+      "fr": "place"
+    },
+    "definitions": {
+      "pt-BR": "Espaço público aberto em uma cidade.",
+      "en": "Open public space in a town.",
+      "es": "Espacio público abierto en una ciudad.",
+      "fr": "Espace public ouvert en ville."
+    }
+  },
+  {
+    "id": "word-stable",
+    "word": "stable",
+    "normalized": "STABLE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "estável",
+      "en": "stable",
+      "es": "estable",
+      "fr": "stable"
+    },
+    "definitions": {
+      "pt-BR": "Que tende a permanecer sem mudanças.",
+      "en": "Tending to remain unchanged.",
+      "es": "Que tiende a permanecer sin cambios.",
+      "fr": "Qui tend à rester sans changement."
+    }
+  },
+  {
+    "id": "word-stadium",
+    "word": "stadium",
+    "normalized": "STADIUM",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "estádio",
+      "en": "stadium",
+      "es": "estadio",
+      "fr": "stade"
+    },
+    "definitions": {
+      "pt-BR": "Local com arquibancadas para eventos esportivos.",
+      "en": "Venue with stands for sporting events.",
+      "es": "Recinto con gradas para eventos deportivos.",
+      "fr": "Lieu avec tribunes pour événements sportifs."
+    }
+  },
+  {
+    "id": "word-start",
+    "word": "start",
+    "normalized": "START",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "início",
+      "en": "start",
+      "es": "inicio",
+      "fr": "début"
+    },
+    "definitions": {
+      "pt-BR": "Momento em que algo começa.",
+      "en": "Moment when something begins.",
+      "es": "Momento en que algo comienza.",
+      "fr": "Moment où quelque chose commence."
+    }
+  },
+  {
+    "id": "word-steam",
+    "word": "steam",
+    "normalized": "STEAM",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "vapor",
+      "en": "steam",
+      "es": "vapor",
+      "fr": "vapeur"
+    },
+    "definitions": {
+      "pt-BR": "Água em estado gasoso.",
+      "en": "Water in gaseous form.",
+      "es": "Agua en estado gaseoso.",
+      "fr": "Eau à l'état gazeux."
+    }
+  },
+  {
+    "id": "word-stick",
+    "word": "stick",
+    "normalized": "STICK",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "colar",
+      "en": "stick",
+      "es": "pegar",
+      "fr": "coller"
+    },
+    "definitions": {
+      "pt-BR": "Fixar uma coisa a outra.",
+      "en": "Attach one thing to another.",
+      "es": "Fijar una cosa a otra.",
+      "fr": "Fixer une chose à une autre."
+    }
+  },
+  {
+    "id": "word-stock",
+    "word": "stock",
+    "normalized": "STOCK",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "estoque",
+      "en": "stock",
+      "es": "stock",
+      "fr": "stock"
+    },
+    "definitions": {
+      "pt-BR": "Quantidade de mercadorias disponíveis.",
+      "en": "Quantity of goods available.",
+      "es": "Cantidad de mercancías disponibles.",
+      "fr": "Quantité de marchandises disponibles."
+    }
+  },
+  {
+    "id": "word-stone",
+    "word": "stone",
+    "normalized": "STONE",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "pedra",
+      "en": "stone",
+      "es": "piedra",
+      "fr": "pierre"
+    },
+    "definitions": {
+      "pt-BR": "Fragmento de material rochoso.",
+      "en": "Fragment of rocky material.",
+      "es": "Fragmento de material rocoso.",
+      "fr": "Fragment de matière rocheuse."
+    }
+  },
+  {
+    "id": "word-store",
+    "word": "store",
+    "normalized": "STORE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "guardar",
+      "en": "store",
+      "es": "guardar",
+      "fr": "ranger"
+    },
+    "definitions": {
+      "pt-BR": "Conservar algo para uso posterior.",
+      "en": "Keep something for later use.",
+      "es": "Conservar algo para uso posterior.",
+      "fr": "Conserver quelque chose pour un usage ultérieur."
+    }
+  },
+  {
+    "id": "word-sturdy",
+    "word": "sturdy",
+    "normalized": "STURDY",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "robusto",
+      "en": "sturdy",
+      "es": "robusto",
+      "fr": "robuste"
+    },
+    "definitions": {
+      "pt-BR": "Que possui resistência física.",
+      "en": "Having physical strength.",
+      "es": "Que posee resistencia física.",
+      "fr": "Qui possède une résistance physique."
+    }
+  },
+  {
+    "id": "word-style",
+    "word": "style",
+    "normalized": "STYLE",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "estilo",
+      "en": "style",
+      "es": "estilo",
+      "fr": "style"
+    },
+    "definitions": {
+      "pt-BR": "Maneira característica de fazer algo.",
+      "en": "Characteristic way of doing something.",
+      "es": "Manera característica de hacer algo.",
+      "fr": "Manière caractéristique de faire quelque chose."
+    }
+  },
+  {
+    "id": "word-success",
+    "word": "success",
+    "normalized": "SUCCESS",
+    "length": 7,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "sucesso",
+      "en": "success",
+      "es": "éxito",
+      "fr": "succès"
+    },
+    "definitions": {
+      "pt-BR": "Resultado favorável de uma ação.",
+      "en": "Favorable outcome of an action.",
+      "es": "Resultado favorable de una acción.",
+      "fr": "Résultat favorable d'une action."
+    }
+  },
+  {
+    "id": "word-sugar",
+    "word": "sugar",
+    "normalized": "SUGAR",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "açúcar",
+      "en": "sugar",
+      "es": "azúcar",
+      "fr": "sucre"
+    },
+    "definitions": {
+      "pt-BR": "Substância doce usada para adoçar.",
+      "en": "Sweet substance used as a sweetener.",
+      "es": "Sustancia dulce usada para endulzar.",
+      "fr": "Substance sucrée utilisée pour édulcorer."
+    }
+  },
+  {
+    "id": "word-swamp",
+    "word": "swamp",
+    "normalized": "SWAMP",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "pântano",
+      "en": "swamp",
+      "es": "pantano",
+      "fr": "marais"
+    },
+    "definitions": {
+      "pt-BR": "Terreno encharcado com vegetação.",
+      "en": "Waterlogged land with vegetation.",
+      "es": "Terreno encharcado con vegetación.",
+      "fr": "Terrain gorgé d'eau avec végétation."
+    }
+  },
+  {
+    "id": "word-sweep",
+    "word": "sweep",
+    "normalized": "SWEEP",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "varrer",
+      "en": "sweep",
+      "es": "barrer",
+      "fr": "balayer"
+    },
+    "definitions": {
+      "pt-BR": "Limpar uma superfície com vassoura.",
+      "en": "Clean a surface with a broom.",
+      "es": "Limpiar una superficie con escoba.",
+      "fr": "Nettoyer une surface avec un balai."
+    }
+  },
+  {
+    "id": "word-syrup",
+    "word": "syrup",
+    "normalized": "SYRUP",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "xarope",
+      "en": "syrup",
+      "es": "jarabe",
+      "fr": "sirop"
+    },
+    "definitions": {
+      "pt-BR": "Líquido espesso geralmente açucarado.",
+      "en": "Thick usually sugary liquid.",
+      "es": "Líquido espeso generalmente azucarado.",
+      "fr": "Liquide épais généralement sucré."
+    }
+  },
+  {
+    "id": "word-system",
+    "word": "system",
+    "normalized": "SYSTEM",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "sistema",
+      "en": "system",
+      "es": "sistema",
+      "fr": "système"
+    },
+    "definitions": {
+      "pt-BR": "Conjunto de elementos interligados.",
+      "en": "Set of interconnected elements.",
+      "es": "Conjunto de elementos interconectados.",
+      "fr": "Ensemble d'éléments interconnectés."
+    }
+  },
+  {
+    "id": "word-taste",
+    "word": "taste",
+    "normalized": "TASTE",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "provar",
+      "en": "taste",
+      "es": "probar",
+      "fr": "goûter"
+    },
+    "definitions": {
+      "pt-BR": "Experimentar o sabor de algo.",
+      "en": "Sample the flavor of something.",
+      "es": "Probar el sabor de algo.",
+      "fr": "Éprouver la saveur de quelque chose."
+    }
+  },
+  {
+    "id": "word-temple",
+    "word": "temple",
+    "normalized": "TEMPLE",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "templo",
+      "en": "temple",
+      "es": "templo",
+      "fr": "temple"
+    },
+    "definitions": {
+      "pt-BR": "Edifício destinado ao culto religioso.",
+      "en": "Building devoted to religious worship.",
+      "es": "Edificio destinado al culto religioso.",
+      "fr": "Édifice consacré au culte religieux."
+    }
+  },
+  {
+    "id": "word-tender",
+    "word": "tender",
+    "normalized": "TENDER",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "macio",
+      "en": "tender",
+      "es": "tierno",
+      "fr": "tendre"
+    },
+    "definitions": {
+      "pt-BR": "Que cede facilmente à pressão ou mastigação.",
+      "en": "Easily yielding to pressure or chewing.",
+      "es": "Que cede fácilmente a la presión o masticación.",
+      "fr": "Qui cède facilement à la pression ou à la mastication."
+    }
+  },
+  {
+    "id": "word-tendon",
+    "word": "tendon",
+    "normalized": "TENDON",
+    "length": 6,
+    "category": "body",
+    "translations": {
+      "pt-BR": "tendão",
+      "en": "tendon",
+      "es": "tendón",
+      "fr": "tendon"
+    },
+    "definitions": {
+      "pt-BR": "Tecido que liga músculo a osso.",
+      "en": "Tissue connecting muscle to bone.",
+      "es": "Tejido que une músculo y hueso.",
+      "fr": "Tissu reliant un muscle à un os."
+    }
+  },
+  {
+    "id": "word-tennis",
+    "word": "tennis",
+    "normalized": "TENNIS",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "tênis",
+      "en": "tennis",
+      "es": "tenis",
+      "fr": "tennis"
+    },
+    "definitions": {
+      "pt-BR": "Esporte de raquete disputado sobre uma rede.",
+      "en": "Racket sport played across a net.",
+      "es": "Deporte de raqueta disputado sobre una red.",
+      "fr": "Sport de raquette pratiqué au-dessus d'un filet."
+    }
+  },
+  {
+    "id": "word-theater",
+    "word": "theater",
+    "normalized": "THEATER",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "teatro",
+      "en": "theater",
+      "es": "teatro",
+      "fr": "théâtre"
+    },
+    "definitions": {
+      "pt-BR": "Local de apresentações cênicas.",
+      "en": "Venue for stage performances.",
+      "es": "Lugar de representaciones escénicas.",
+      "fr": "Lieu de représentations scéniques."
+    }
+  },
+  {
+    "id": "word-think",
+    "word": "think",
+    "normalized": "THINK",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "pensar",
+      "en": "think",
+      "es": "pensar",
+      "fr": "penser"
+    },
+    "definitions": {
+      "pt-BR": "Formar ou examinar ideias mentalmente.",
+      "en": "Form or examine ideas mentally.",
+      "es": "Formar o examinar ideas mentalmente.",
+      "fr": "Former ou examiner mentalement des idées."
+    }
+  },
+  {
+    "id": "word-thorn",
+    "word": "thorn",
+    "normalized": "THORN",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "espinho",
+      "en": "thorn",
+      "es": "espina",
+      "fr": "épine"
+    },
+    "definitions": {
+      "pt-BR": "Estrutura vegetal pontiaguda.",
+      "en": "Pointed plant structure.",
+      "es": "Estructura vegetal puntiaguda.",
+      "fr": "Structure végétale pointue."
+    }
+  },
+  {
+    "id": "word-throw",
+    "word": "throw",
+    "normalized": "THROW",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "lançar",
+      "en": "throw",
+      "es": "lanzar",
+      "fr": "lancer"
+    },
+    "definitions": {
+      "pt-BR": "Projetar algo pelo ar.",
+      "en": "Propel something through the air.",
+      "es": "Lanzar algo por el aire.",
+      "fr": "Projeter quelque chose dans l'air."
+    }
+  },
+  {
+    "id": "word-thumb",
+    "word": "thumb",
+    "normalized": "THUMB",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "polegar",
+      "en": "thumb",
+      "es": "pulgar",
+      "fr": "pouce"
+    },
+    "definitions": {
+      "pt-BR": "Primeiro dedo da mão.",
+      "en": "First digit of the hand.",
+      "es": "Primer dedo de la mano.",
+      "fr": "Premier doigt de la main."
+    }
+  },
+  {
+    "id": "word-tiger",
+    "word": "tiger",
+    "normalized": "TIGER",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "tigre",
+      "en": "tiger",
+      "es": "tigre",
+      "fr": "tigre"
+    },
+    "definitions": {
+      "pt-BR": "Felino de pelagem listrada.",
+      "en": "Large striped cat.",
+      "es": "Felino de pelaje rayado.",
+      "fr": "Grand félin rayé."
+    }
+  },
+  {
+    "id": "word-toast",
+    "word": "toast",
+    "normalized": "TOAST",
+    "length": 5,
+    "category": "food",
+    "translations": {
+      "pt-BR": "torrada",
+      "en": "toast",
+      "es": "tostada",
+      "fr": "toast"
+    },
+    "definitions": {
+      "pt-BR": "Fatia de pão dourada pelo calor.",
+      "en": "Slice of bread browned by heat.",
+      "es": "Rebanada de pan dorada por calor.",
+      "fr": "Tranche de pain dorée par la chaleur."
+    }
+  },
+  {
+    "id": "word-tomato",
+    "word": "tomato",
+    "normalized": "TOMATO",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "tomate",
+      "en": "tomato",
+      "es": "tomate",
+      "fr": "tomate"
+    },
+    "definitions": {
+      "pt-BR": "Fruto suculento usado em saladas e molhos.",
+      "en": "Juicy fruit used in salads and sauces.",
+      "es": "Fruto jugoso usado en ensaladas y salsas.",
+      "fr": "Fruit juteux utilisé en salade et en sauce."
+    }
+  },
+  {
+    "id": "word-tongue",
+    "word": "tongue",
+    "normalized": "TONGUE",
+    "length": 6,
+    "category": "body",
+    "translations": {
+      "pt-BR": "língua",
+      "en": "tongue",
+      "es": "lengua",
+      "fr": "langue"
+    },
+    "definitions": {
+      "pt-BR": "Órgão muscular usado no paladar e na fala.",
+      "en": "Muscular organ used in taste and speech.",
+      "es": "Órgano muscular usado en el gusto y el habla.",
+      "fr": "Organe musculaire servant au goût et à la parole."
+    }
+  },
+  {
+    "id": "word-tornado",
+    "word": "tornado",
+    "normalized": "TORNADO",
+    "length": 7,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "tornado",
+      "en": "tornado",
+      "es": "tornado",
+      "fr": "tornade"
+    },
+    "definitions": {
+      "pt-BR": "Coluna de ar em rotação intensa.",
+      "en": "Violently rotating column of air.",
+      "es": "Columna de aire en rotación intensa.",
+      "fr": "Colonne d'air en rotation intense."
+    }
+  },
+  {
+    "id": "word-touch",
+    "word": "touch",
+    "normalized": "TOUCH",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "tocar",
+      "en": "touch",
+      "es": "tocar",
+      "fr": "toucher"
+    },
+    "definitions": {
+      "pt-BR": "Estabelecer contato físico.",
+      "en": "Make physical contact.",
+      "es": "Establecer contacto físico.",
+      "fr": "Établir un contact physique."
+    }
+  },
+  {
+    "id": "word-trapped",
+    "word": "trapped",
+    "normalized": "TRAPPED",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "preso",
+      "en": "trapped",
+      "es": "preso",
+      "fr": "coincé"
+    },
+    "definitions": {
+      "pt-BR": "Que não consegue sair de um lugar.",
+      "en": "Unable to escape from a place.",
+      "es": "Que no puede salir de un lugar.",
+      "fr": "Qui ne peut pas sortir d'un lieu."
+    }
+  },
+  {
+    "id": "word-travel",
+    "word": "travel",
+    "normalized": "TRAVEL",
+    "length": 6,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "viajar",
+      "en": "travel",
+      "es": "viajar",
+      "fr": "voyager"
+    },
+    "definitions": {
+      "pt-BR": "Deslocar-se para outro lugar.",
+      "en": "Go from one place to another.",
+      "es": "Desplazarse a otro lugar.",
+      "fr": "Se déplacer vers un autre lieu."
+    }
+  },
+  {
+    "id": "word-triple",
+    "word": "triple",
+    "normalized": "TRIPLE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "triplo",
+      "en": "triple",
+      "es": "triple",
+      "fr": "triple"
+    },
+    "definitions": {
+      "pt-BR": "Que corresponde a três vezes uma quantidade.",
+      "en": "Equal to three times an amount.",
+      "es": "Que equivale a tres veces una cantidad.",
+      "fr": "Qui équivaut à trois fois une quantité."
+    }
+  },
+  {
+    "id": "word-trophy",
+    "word": "trophy",
+    "normalized": "TROPHY",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "troféu",
+      "en": "trophy",
+      "es": "trofeo",
+      "fr": "trophée"
+    },
+    "definitions": {
+      "pt-BR": "Objeto concedido como prêmio.",
+      "en": "Object awarded as a prize.",
+      "es": "Objeto concedido como premio.",
+      "fr": "Objet décerné comme récompense."
+    }
+  },
+  {
+    "id": "word-trunk",
+    "word": "trunk",
+    "normalized": "TRUNK",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "tronco",
+      "en": "trunk",
+      "es": "tronco",
+      "fr": "tronc"
+    },
+    "definitions": {
+      "pt-BR": "Parte principal lenhosa de uma árvore.",
+      "en": "Main woody stem of a tree.",
+      "es": "Tallo leñoso principal de un árbol.",
+      "fr": "Tige ligneuse principale d'un arbre."
+    }
+  },
+  {
+    "id": "word-truth",
+    "word": "truth",
+    "normalized": "TRUTH",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "verdade",
+      "en": "truth",
+      "es": "verdad",
+      "fr": "vérité"
+    },
+    "definitions": {
+      "pt-BR": "Aquilo que corresponde aos fatos.",
+      "en": "That which corresponds to facts.",
+      "es": "Aquello que corresponde a los hechos.",
+      "fr": "Ce qui correspond aux faits."
+    }
+  },
+  {
+    "id": "word-tulip",
+    "word": "tulip",
+    "normalized": "TULIP",
+    "length": 5,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "tulipa",
+      "en": "tulip",
+      "es": "tulipán",
+      "fr": "tulipe"
+    },
+    "definitions": {
+      "pt-BR": "Planta bulbosa de flores vistosas.",
+      "en": "Bulbous plant with showy flowers.",
+      "es": "Planta bulbosa de flores vistosas.",
+      "fr": "Plante bulbeuse aux fleurs voyantes."
+    }
+  },
+  {
+    "id": "word-tunnel",
+    "word": "tunnel",
+    "normalized": "TUNNEL",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "túnel",
+      "en": "tunnel",
+      "es": "túnel",
+      "fr": "tunnel"
+    },
+    "definitions": {
+      "pt-BR": "Passagem subterrânea ou através de obstáculo.",
+      "en": "Passage underground or through an obstacle.",
+      "es": "Paso subterráneo o a través de un obstáculo.",
+      "fr": "Passage souterrain ou traversant un obstacle."
+    }
+  },
+  {
+    "id": "word-unique",
+    "word": "unique",
+    "normalized": "UNIQUE",
+    "length": 6,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "único",
+      "en": "unique",
+      "es": "único",
+      "fr": "unique"
+    },
+    "definitions": {
+      "pt-BR": "Que não possui outro igual.",
+      "en": "Having no equal counterpart.",
+      "es": "Que no tiene otro igual.",
+      "fr": "Qui n'a pas d'équivalent."
+    }
+  },
+  {
+    "id": "word-urban",
+    "word": "urban",
+    "normalized": "URBAN",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "urbano",
+      "en": "urban",
+      "es": "urbano",
+      "fr": "urbain"
+    },
+    "definitions": {
+      "pt-BR": "Relativo à cidade.",
+      "en": "Relating to a city.",
+      "es": "Relativo a la ciudad.",
+      "fr": "Relatif à la ville."
+    }
+  },
+  {
+    "id": "word-useless",
+    "word": "useless",
+    "normalized": "USELESS",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "inútil",
+      "en": "useless",
+      "es": "inútil",
+      "fr": "inutile"
+    },
+    "definitions": {
+      "pt-BR": "Que não possui utilidade para um fim.",
+      "en": "Of no use for a purpose.",
+      "es": "Que no tiene utilidad para un fin.",
+      "fr": "Qui ne présente pas d'utilité pour un but."
+    }
+  },
+  {
+    "id": "word-valve",
+    "word": "valve",
+    "normalized": "VALVE",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "válvula",
+      "en": "valve",
+      "es": "válvula",
+      "fr": "vanne"
+    },
+    "definitions": {
+      "pt-BR": "Dispositivo que controla o fluxo.",
+      "en": "Device controlling flow.",
+      "es": "Dispositivo que controla el flujo.",
+      "fr": "Dispositif contrôlant un débit."
+    }
+  },
+  {
+    "id": "word-village",
+    "word": "village",
+    "normalized": "VILLAGE",
+    "length": 7,
+    "category": "places",
+    "translations": {
+      "pt-BR": "aldeia",
+      "en": "village",
+      "es": "aldea",
+      "fr": "village"
+    },
+    "definitions": {
+      "pt-BR": "Pequeno povoado.",
+      "en": "Small settlement.",
+      "es": "Pequeña población.",
+      "fr": "Petite agglomération."
+    }
+  },
+  {
+    "id": "word-violin",
+    "word": "violin",
+    "normalized": "VIOLIN",
+    "length": 6,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "violino",
+      "en": "violin",
+      "es": "violín",
+      "fr": "violon"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento de quatro cordas tocado com arco.",
+      "en": "Four-stringed instrument played with a bow.",
+      "es": "Instrumento de cuatro cuerdas tocado con arco.",
+      "fr": "Instrument à quatre cordes joué avec un archet."
+    }
+  },
+  {
+    "id": "word-virtual",
+    "word": "virtual",
+    "normalized": "VIRTUAL",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "virtual",
+      "en": "virtual",
+      "es": "virtual",
+      "fr": "virtuel"
+    },
+    "definitions": {
+      "pt-BR": "Existente em ambiente digital ou simulado.",
+      "en": "Existing in a digital or simulated environment.",
+      "es": "Existente en un entorno digital o simulado.",
+      "fr": "Existant dans un environnement numérique ou simulé."
+    }
+  },
+  {
+    "id": "word-visible",
+    "word": "visible",
+    "normalized": "VISIBLE",
+    "length": 7,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "visível",
+      "en": "visible",
+      "es": "visible",
+      "fr": "visible"
+    },
+    "definitions": {
+      "pt-BR": "Que pode ser visto.",
+      "en": "Able to be seen.",
+      "es": "Que puede verse.",
+      "fr": "Qui peut être vu."
+    }
+  },
+  {
+    "id": "word-visit",
+    "word": "visit",
+    "normalized": "VISIT",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "visitar",
+      "en": "visit",
+      "es": "visitar",
+      "fr": "visiter"
+    },
+    "definitions": {
+      "pt-BR": "Ir a um lugar ou encontrar alguém temporariamente.",
+      "en": "Go to a place or see someone temporarily.",
+      "es": "Ir a un lugar o ver a alguien temporalmente.",
+      "fr": "Se rendre dans un lieu ou voir quelqu'un temporairement."
+    }
+  },
+  {
+    "id": "word-volcano",
+    "word": "volcano",
+    "normalized": "VOLCANO",
+    "length": 7,
+    "category": "nature",
+    "translations": {
+      "pt-BR": "vulcão",
+      "en": "volcano",
+      "es": "volcán",
+      "fr": "volcan"
+    },
+    "definitions": {
+      "pt-BR": "Abertura geológica por onde sai magma.",
+      "en": "Geological opening through which magma escapes.",
+      "es": "Abertura geológica por donde sale magma.",
+      "fr": "Ouverture géologique par laquelle sort le magma."
+    }
+  },
+  {
+    "id": "word-volume",
+    "word": "volume",
+    "normalized": "VOLUME",
+    "length": 6,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "volume",
+      "en": "volume",
+      "es": "volumen",
+      "fr": "volume"
+    },
+    "definitions": {
+      "pt-BR": "Espaço ocupado por um corpo.",
+      "en": "Space occupied by a body.",
+      "es": "Espacio ocupado por un cuerpo.",
+      "fr": "Espace occupé par un corps."
+    }
+  },
+  {
+    "id": "word-wagon",
+    "word": "wagon",
+    "normalized": "WAGON",
+    "length": 5,
+    "category": "daily",
+    "translations": {
+      "pt-BR": "vagão",
+      "en": "wagon",
+      "es": "vagón",
+      "fr": "wagon"
+    },
+    "definitions": {
+      "pt-BR": "Veículo ferroviário rebocado.",
+      "en": "Towed railway vehicle.",
+      "es": "Vehículo ferroviario remolcado.",
+      "fr": "Véhicule ferroviaire remorqué."
+    }
+  },
+  {
+    "id": "word-waist",
+    "word": "waist",
+    "normalized": "WAIST",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "cintura",
+      "en": "waist",
+      "es": "cintura",
+      "fr": "taille"
+    },
+    "definitions": {
+      "pt-BR": "Região entre costelas e quadril.",
+      "en": "Region between ribs and hips.",
+      "es": "Región entre costillas y caderas.",
+      "fr": "Région entre les côtes et les hanches."
+    }
+  },
+  {
+    "id": "word-watch",
+    "word": "watch",
+    "normalized": "WATCH",
+    "length": 5,
+    "category": "objects",
+    "translations": {
+      "pt-BR": "relógio",
+      "en": "watch",
+      "es": "reloj",
+      "fr": "montre"
+    },
+    "definitions": {
+      "pt-BR": "Instrumento portátil que indica as horas.",
+      "en": "Portable timekeeping instrument.",
+      "es": "Instrumento portátil que indica la hora.",
+      "fr": "Instrument portatif indiquant l'heure."
+    }
+  },
+  {
+    "id": "word-water",
+    "word": "water",
+    "normalized": "WATER",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "regar",
+      "en": "water",
+      "es": "regar",
+      "fr": "arroser"
+    },
+    "definitions": {
+      "pt-BR": "Fornecer água às plantas.",
+      "en": "Supply water to plants.",
+      "es": "Suministrar agua a las plantas.",
+      "fr": "Fournir de l'eau aux plantes."
+    }
+  },
+  {
+    "id": "word-weigh",
+    "word": "weigh",
+    "normalized": "WEIGH",
+    "length": 5,
+    "category": "actions",
+    "translations": {
+      "pt-BR": "pesar",
+      "en": "weigh",
+      "es": "pesar",
+      "fr": "peser"
+    },
+    "definitions": {
+      "pt-BR": "Determinar o peso de algo.",
+      "en": "Determine the weight of something.",
+      "es": "Determinar el peso de algo.",
+      "fr": "Déterminer le poids de quelque chose."
+    }
+  },
+  {
+    "id": "word-whale",
+    "word": "whale",
+    "normalized": "WHALE",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "baleia",
+      "en": "whale",
+      "es": "ballena",
+      "fr": "baleine"
+    },
+    "definitions": {
+      "pt-BR": "Grande mamífero marinho.",
+      "en": "Large marine mammal.",
+      "es": "Gran mamífero marino.",
+      "fr": "Grand mammifère marin."
+    }
+  },
+  {
+    "id": "word-white",
+    "word": "white",
+    "normalized": "WHITE",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "branco",
+      "en": "white",
+      "es": "blanco",
+      "fr": "blanc"
+    },
+    "definitions": {
+      "pt-BR": "Cor semelhante à da neve.",
+      "en": "Color resembling snow.",
+      "es": "Color semejante al de la nieve.",
+      "fr": "Couleur semblable à celle de la neige."
+    }
+  },
+  {
+    "id": "word-whole",
+    "word": "whole",
+    "normalized": "WHOLE",
+    "length": 5,
+    "category": "qualities",
+    "translations": {
+      "pt-BR": "inteiro",
+      "en": "whole",
+      "es": "entero",
+      "fr": "entier"
+    },
+    "definitions": {
+      "pt-BR": "Que inclui todas as partes.",
+      "en": "Including all parts.",
+      "es": "Que incluye todas las partes.",
+      "fr": "Qui comprend toutes les parties."
+    }
+  },
+  {
+    "id": "word-width",
+    "word": "width",
+    "normalized": "WIDTH",
+    "length": 5,
+    "category": "abstract",
+    "translations": {
+      "pt-BR": "largura",
+      "en": "width",
+      "es": "anchura",
+      "fr": "largeur"
+    },
+    "definitions": {
+      "pt-BR": "Dimensão transversal de algo.",
+      "en": "Crosswise dimension of something.",
+      "es": "Dimensión transversal de algo.",
+      "fr": "Dimension transversale de quelque chose."
+    }
+  },
+  {
+    "id": "word-window",
+    "word": "window",
+    "normalized": "WINDOW",
+    "length": 6,
+    "category": "places",
+    "translations": {
+      "pt-BR": "janela",
+      "en": "window",
+      "es": "ventana",
+      "fr": "fenêtre"
+    },
+    "definitions": {
+      "pt-BR": "Abertura que permite luz e ventilação.",
+      "en": "Opening allowing light and ventilation.",
+      "es": "Abertura que permite luz y ventilación.",
+      "fr": "Ouverture laissant entrer lumière et air."
+    }
+  },
+  {
+    "id": "word-wrist",
+    "word": "wrist",
+    "normalized": "WRIST",
+    "length": 5,
+    "category": "body",
+    "translations": {
+      "pt-BR": "pulso",
+      "en": "wrist",
+      "es": "muñeca",
+      "fr": "poignet"
+    },
+    "definitions": {
+      "pt-BR": "Articulação entre mão e antebraço.",
+      "en": "Joint between hand and forearm.",
+      "es": "Articulación entre mano y antebrazo.",
+      "fr": "Articulation entre la main et l'avant-bras."
+    }
+  },
+  {
+    "id": "word-yogurt",
+    "word": "yogurt",
+    "normalized": "YOGURT",
+    "length": 6,
+    "category": "food",
+    "translations": {
+      "pt-BR": "iogurte",
+      "en": "yogurt",
+      "es": "yogur",
+      "fr": "yaourt"
+    },
+    "definitions": {
+      "pt-BR": "Alimento de leite fermentado.",
+      "en": "Fermented milk food.",
+      "es": "Alimento de leche fermentada.",
+      "fr": "Aliment à base de lait fermenté."
+    }
+  },
+  {
+    "id": "word-zebra",
+    "word": "zebra",
+    "normalized": "ZEBRA",
+    "length": 5,
+    "category": "animals",
+    "translations": {
+      "pt-BR": "zebra",
+      "en": "zebra",
+      "es": "cebra",
+      "fr": "zèbre"
+    },
+    "definitions": {
+      "pt-BR": "Equino africano listrado.",
+      "en": "Striped African equine.",
+      "es": "Equino africano rayado.",
+      "fr": "Équidé africain rayé."
+    }
+  }
+]

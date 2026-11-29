@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tracos",
+    "name": "Traços",
+    "color": "#79C8A3",
+    "boards": 0,
+    "description": "Descubra pelos desenhos.",
+    "asset": "/kurio/tracos.svg",
+    "enabled": true,
+    "maxScore": 100,
+    "languages": [
+      "pt-BR",
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  {
+    "id": "lexo",
+    "name": "Lexo",
+    "color": "#8BB6E8",
+    "boards": 1,
+    "description": "Uma palavra, várias possibilidades.",
+    "asset": "/kurio/lexo.svg",
+    "enabled": false,
+    "maxScore": 100,
+    "languages": [
+      "pt-BR",
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  {
+    "id": "elos",
+    "name": "Elos",
+    "color": "#B6A0DF",
+    "boards": 2,
+    "description": "Duas palavras conectadas.",
+    "asset": "/kurio/elos.svg",
+    "enabled": false,
+    "maxScore": 100,
+    "languages": [
+      "pt-BR",
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  {
+    "id": "nexos",
+    "name": "Nexos",
+    "color": "#E2A17F",
+    "boards": 4,
+    "description": "Quatro mistérios simultâneos.",
+    "asset": "/kurio/nexos.svg",
+    "enabled": false,
+    "maxScore": 100,
+    "languages": [
+      "pt-BR",
+      "en",
+      "es",
+      "fr"
+    ]
+  }
+]

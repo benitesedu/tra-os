@@ -1,5 +1,7 @@
 import { library } from '../../../../../packages/database/content';
 import { dailyIndex, normalize, score } from '../../../../../packages/game-engine/index.mjs';
+import { brazilDay } from '../../../../../packages/game-engine/calendar';
+import { gameRegistry } from '../../../../../packages/platform';
 import { cookies } from 'next/headers';
 import { admin, clearGameProgress, currentUser, getGameProgress, saveGameProgress, saveGameScore, SESSION_COOKIE } from '../../../lib/auth';
 
@@ -23,10 +25,19 @@ async function availableLibrary() {
   } catch { return library; }
 }
 
+async function gameIsEnabled() {
+  const game = gameRegistry.find((item) => item.id === 'tracos');
+  try {
+    const { data, error } = await admin().from('game_availability').select('enabled').eq('game_key', 'tracos').maybeSingle();
+    return error ? game?.enabled ?? true : data?.enabled ?? game?.enabled ?? true;
+  } catch { return game?.enabled ?? true; }
+}
+
 export async function POST(req: Request) {
   const body = await req.json();
+  if (!(await gameIsEnabled())) return Response.json({ error: 'Este jogo está temporariamente indisponível.' }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const locale = ['pt', 'en', 'es'].includes(body.locale) ? body.locale : 'pt';
-  const day = new Date().toISOString().slice(0, 10);
+  const day = brazilDay();
   const catalog = await availableLibrary();
   if (catalog.length === 0) return Response.json({ error: 'Nenhum desenho está disponível no momento.' }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const concept = catalog[dailyIndex(day, locale, catalog.length)];

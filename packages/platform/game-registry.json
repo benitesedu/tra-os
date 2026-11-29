@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tracos",
+    "name": "Traços",
+    "description": "Descubra pelos desenhos.",
+    "asset": "/kurio/tracos.svg",
+    "color": "#79C8A3",
+    "route": "/game",
+    "enabled": true,
+    "playable": true,
+    "maxScore": 100,
+    "engine": "drawing",
+    "languages": ["pt", "en", "es", "fr"]
+  },
+  {
+    "id": "lexo",
+    "name": "Lexo",
+    "description": "Uma palavra, várias possibilidades.",
+    "asset": "/kurio/lexo.svg",
+    "color": "#8BB6E8",
+    "route": "/lexo",
+    "enabled": true,
+    "playable": true,
+    "maxScore": 100,
+    "engine": "word",
+    "languages": ["pt", "en", "es", "fr"]
+  },
+  {
+    "id": "elos",
+    "name": "Elos",
+    "description": "Duas palavras conectadas.",
+    "asset": "/kurio/elos.svg",
+    "color": "#B6A0DF",
+    "route": "/elos",
+    "enabled": true,
+    "playable": true,
+    "maxScore": 100,
+    "engine": "word",
+    "languages": ["pt", "en", "es", "fr"]
+  },
+  {
+    "id": "nexos",
+    "name": "Nexos",
+    "description": "Quatro mistérios simultâneos.",
+    "asset": "/kurio/nexos.svg",
+    "color": "#E2A17F",
+    "route": "/nexos",
+    "enabled": true,
+    "playable": false,
+    "maxScore": 100,
+    "engine": "word",
+    "languages": ["pt", "en", "es", "fr"]
+  }
+]
