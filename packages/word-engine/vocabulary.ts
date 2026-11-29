@@ -2,6 +2,15 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { loadModule } from 'hunspell-asm';
 import { dailyIndex } from '../game-engine/index.mjs';
+import ptVocabulary from '../../content/vocabulary/pt-BR.json';
+import enVocabulary from '../../content/vocabulary/en.json';
+import esVocabulary from '../../content/vocabulary/es.json';
+
+const bundledVocabulary: Record<string, VocabularyEntry[]> = {
+  pt: ptVocabulary as VocabularyEntry[],
+  en: enVocabulary as VocabularyEntry[],
+  es: esVocabulary as VocabularyEntry[],
+};
 
 export type VocabularyEntry = { id: string; word: string; translations: Record<string, string>; definitions: Record<string, string>; category?: string };
 const normalizedLength = (word: string) => word.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]/gu, '').length;
@@ -10,6 +19,8 @@ const spellcheckers = new Map<string, { spell: (word: string) => boolean }>();
 let hunspellFactory: ReturnType<typeof loadModule> | undefined;
 
 function readFile(locale: string) {
+  const bundled = bundledVocabulary[locale];
+  if (bundled) return bundled;
   const fileName = locale === 'pt' ? 'pt-BR.json' : `${locale}.json`;
   const candidates = [
     resolve(process.cwd(), 'content', 'vocabulary', fileName),
@@ -54,15 +65,23 @@ export function lexoEntryForDay(day: string, locale: string) {
 export async function isVocabularyWord(word: string, locale: string) {
   const normalized = normalizedWord(word);
   if (!normalized) return false;
-  const spellchecker = await spellcheckerFor(locale);
-  return spellchecker.spell(word) || readFile(locale).some((entry) => normalizedWord(entry.word) === normalized);
+  const entries = readFile(locale);
+  try {
+    const spellchecker = await spellcheckerFor(locale);
+    return spellchecker.spell(word) || entries.some((entry) => normalizedWord(entry.word) === normalized);
+  } catch {
+    // The dictionary files are optional in serverless deployments.
+    return entries.some((entry) => normalizedWord(entry.word) === normalized);
+  }
 }
 
 export function elosEntriesForDay(day: string, locale: string) {
   const canonical = readFile('pt');
   const localized = readFile(locale);
   const byId = new Map(localized.map((entry) => [entry.id, entry]));
-  const localizedEntries = canonical.map((entry) => ({ entry, word: byId.get(entry.id)?.word || '' })).filter((item) => normalizedLength(item.word) > 0);
+  const localizedEntries = canonical
+    .map((entry) => ({ entry, word: byId.get(entry.id)?.word || '' }))
+    .filter((item) => typeof item.word === 'string' && normalizedLength(item.word) > 0);
   const groups = new Map<number, typeof localizedEntries>();
   for (const item of localizedEntries) {
     const length = normalizedLength(item.word);

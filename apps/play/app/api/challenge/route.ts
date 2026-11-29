@@ -62,7 +62,7 @@ export async function POST(req: Request) {
   const points = score(level - 1, nextErrors, won);
   if (user && action === 'guess') {
     try {
-      if (won || failed) { await saveGameScore(user, { challengeDate: day, languageCode: locale, points, won, hints: level - 1, errors: nextErrors }); await clearGameProgress(user.id, day, locale); }
+      if (won || failed) { await saveGameScore(user, { gameKey: 'tracos', challengeDate: day, languageCode: locale, points, won, hints: level - 1, errors: nextErrors }); await clearGameProgress(user.id, day, locale); }
       else await saveGameProgress(user.id, day, locale, level, nextErrors);
     } catch { /* Keep the game response available if persistence is temporarily unavailable. */ }
   }

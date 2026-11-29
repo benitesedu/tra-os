@@ -80,8 +80,8 @@ export async function removeSession(token: string | undefined) {
   if (token) await admin().from('auth_sessions').delete().eq('token_hash', tokenHash(token));
 }
 
-export async function saveGameScore(user: AuthUser, result: { challengeDate: string; languageCode: string; points: number; won: boolean; hints: number; errors: number }) {
-  const { error } = await admin().from('game_scores').upsert({ user_id: user.id, game_key: 'tracos', challenge_date: result.challengeDate, language_code: result.languageCode, country_code: user.country, points: result.points, won: result.won, hints: result.hints, errors: result.errors }, { onConflict: 'user_id,game_key,challenge_date,language_code' });
+export async function saveGameScore(user: AuthUser, result: { gameKey?: string; challengeDate: string; languageCode: string; points: number; won: boolean; hints: number; errors: number }) {
+  const { error } = await admin().from('game_scores').upsert({ user_id: user.id, game_key: result.gameKey || 'tracos', challenge_date: result.challengeDate, language_code: result.languageCode, country_code: user.country, points: result.points, won: result.won, hints: result.hints, errors: result.errors }, { onConflict: 'user_id,game_key,challenge_date,language_code' });
   if (error) throw error;
 }
 

@@ -1,8 +1,10 @@
 import { NextResponse } from 'next/server';
+import { cookies } from 'next/headers';
 import { brazilDay } from '../../../../../packages/game-engine/calendar';
-import { normalize } from '../../../../../packages/game-engine/index.mjs';
+import { normalize, score } from '../../../../../packages/game-engine/index.mjs';
 import { evaluateGuess } from '../../../../../packages/word-engine/index.mjs';
 import { elosEntriesForDay, isVocabularyWord } from '../../../../../packages/word-engine/vocabulary';
+import { currentUser, saveGameScore, SESSION_COOKIE } from '../../../lib/auth';
 
 const MAX_ATTEMPTS = 6;
 
@@ -23,8 +25,18 @@ export async function POST(request: Request) {
     const attempts = Math.max(0, Number(body.attempts) || 0) + 1;
     const won = statuses.every((result) => result.every((status) => status === 'correct'));
     const failed = !won && attempts >= MAX_ATTEMPTS;
+    const errors = Math.min(5, Math.max(0, attempts - 1));
+    const points = score(0, errors, won);
     const details = (won || failed) ? pair.map((item, index) => ({ answer: answers[index], definition: item.entry.definitions[locale === 'pt' ? 'pt-BR' : locale], translations: item.entry.translations })) : null;
-    return NextResponse.json({ day, locale, statuses, attempts, won, failed, details });
+    if (won || failed) {
+      try {
+        const user = await currentUser((await cookies()).get(SESSION_COOKIE)?.value);
+        if (user) await saveGameScore(user, { gameKey: 'elos', challengeDate: day, languageCode: locale, points, won, hints: 0, errors });
+      } catch (error) {
+        console.error('Elos score persistence failed', error);
+      }
+    }
+    return NextResponse.json({ day, locale, statuses, attempts, errors, points, won, failed, details });
   } catch (error) {
     console.error('[api/elos]', error);
     return NextResponse.json({ error: 'Não foi possível carregar o desafio do Elos.' }, { status: 503 });

@@ -291,6 +291,7 @@ export function LexoGame({
   const [busy, setBusy] = useState(true);
   const [finished, setFinished] = useState(false);
   const [answer, setAnswer] = useState<string | null>(null);
+  const [points, setPoints] = useState(0);
   const [definition, setDefinition] = useState<string | null>(null);
   const [translations, setTranslations] = useState<Record<string, string>>({});
   const [notice, setNotice] = useState("");
@@ -302,7 +303,7 @@ export function LexoGame({
       body: JSON.stringify({ action: "start", locale: language }),
     })
       .then(async (response) => {
-        const data = await response.json();
+        const data = await response.json().catch(() => ({}));
         if (!response.ok)
           throw new Error(data.error || "Não foi possível iniciar o Lexo.");
         const length = Number(data.wordLength) || 5;
@@ -351,7 +352,7 @@ export function LexoGame({
           attempts: row,
         }),
       });
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
       if (!response.ok)
         throw new Error(data.error || "Não foi possível enviar a palavra.");
       const result = data.statuses as LexoLetterStatus[];
@@ -361,6 +362,7 @@ export function LexoGame({
       updateKeyboard(guess, result);
       if (data.won || data.failed) {
         setFinished(true);
+        setPoints(Number(data.points) || 0);
         setAnswer(data.answer || null);
         setDefinition(data.definition || null);
         setTranslations(data.translations || {});
@@ -474,6 +476,7 @@ export function LexoGame({
             </div>
           )}
           <h2>{answer ? "Mais uma descoberta!" : "Fim de jogo."}</h2>
+          <p className="result-points">{points} pontos</p>
           {definition && (
             <div className="lexo-meaning">
               <strong>Significado</strong>
@@ -569,6 +572,7 @@ export function ElosGame({
   const [busy, setBusy] = useState(true);
   const [finished, setFinished] = useState(false);
   const [won, setWon] = useState(false);
+  const [points, setPoints] = useState(0);
   const [solved, setSolved] = useState<[boolean, boolean]>([false, false]);
   const [details, setDetails] = useState<
     | {
@@ -587,7 +591,7 @@ export function ElosGame({
       body: JSON.stringify({ action: "start", locale: language }),
     })
       .then(async (response) => {
-        const data = await response.json();
+        const data = await response.json().catch(() => ({}));
         if (!response.ok)
           throw new Error(data.error || "Não foi possível iniciar o Elos.");
         const length = Number(data.wordLength) || 5;
@@ -654,7 +658,7 @@ export function ElosGame({
           attempts: row,
         }),
       });
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
       if (!response.ok)
         throw new Error(data.error || "Não foi possível enviar as palavras.");
       const result = data.statuses as [LexoLetterStatus[], LexoLetterStatus[]];
@@ -670,6 +674,7 @@ export function ElosGame({
       if (data.won || data.failed) {
         setFinished(true);
         setWon(Boolean(data.won));
+        setPoints(Number(data.points) || 0);
         setDetails(data.details || null);
         onFinished();
       } else {
@@ -799,6 +804,7 @@ export function ElosGame({
         <div className={`lexo-result-card ${won ? "won" : ""}`} role="status">
           <span className="eyebrow">KURIO / ELOS</span>
           <h2>{won ? "Mais uma conexão!" : "Fim de jogo."}</h2>
+          <p className="result-points">{points} pontos</p>
           <div className="elos-results">
             {details?.map((detail, index) => (
               <div className="elos-detail" key={detail.answer}>
