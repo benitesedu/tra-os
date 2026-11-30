@@ -118,10 +118,10 @@ function shareText(
   attempts: Attempt[],
   level: number,
 ) {
-  const attemptSquares = `${attempts.map((_, index) => (index === attempts.length - 1 && result.won ? "🟩" : "🟥")).join("")}${"⬛".repeat(Math.max(0, 5 - attempts.length))}`;
+  const attemptSquares = `${attempts.map((_, index) => (index === attempts.length - 1 && result.won ? "🟩" : "🟥")).join("")}${"⬛".repeat(Math.max(0, 7 - attempts.length))}`;
   const layerCount = Math.max(0, level - 1);
   const layerSquares = `${"🟩".repeat(layerCount)}${"⬛".repeat(Math.max(0, 4 - layerCount))}`;
-  return `✦ T R A Ç O S\nDesafio ${challenge} · ${langFlags[language]}\n\n🎯 ${result.won ? "Mistério desvendado!" : "Mistério não desvendado!"}\n\nTentativas: ${attempts.length}/5\n${attemptSquares}\n\nTraços extras: ${layerCount}/4\n${layerSquares}\n\n🏆 ${result.points}/100 pontos\n\nVocê consegue superar meu resultado?\nNem tudo precisa estar desenhado.`;
+  return `✦ T R A Ç O S\nDesafio ${challenge} · ${langFlags[language]}\n\n🎯 ${result.won ? "Mistério desvendado!" : "Mistério não desvendado!"}\n\nTentativas: ${attempts.length}/7\n${attemptSquares}\n\nTraços extras: ${layerCount}/4\n${layerSquares}\n\n🏆 ${result.points}/100 pontos\n\nVocê consegue superar meu resultado?\nNem tudo precisa estar desenhado.`;
 }
 
 function getWeek(
@@ -478,7 +478,7 @@ export default function Page() {
     setScreen("home");
   };
   const submitGuess = () => {
-    if (busy || guess.trim().length === 0 || attempts.length >= 5) return;
+    if (busy || guess.trim().length === 0 || attempts.length >= 7) return;
     void request(game.level, game.errors, guess, "guess");
   };
   const revealTutorial = () => {
@@ -798,14 +798,14 @@ export default function Page() {
                   value={guess}
                   onChange={setGuess}
                   onSubmit={submitGuess}
-                  disabled={busy || attempts.length >= 5}
+                  disabled={busy || attempts.length >= 7}
                   label={t.answer}
                   placeholder={t.typeAnswer}
                 />
                 <PrimaryButton
                   onClick={submitGuess}
                   disabled={
-                    busy || guess.trim().length === 0 || attempts.length >= 5
+                    busy || guess.trim().length === 0 || attempts.length >= 7
                   }
                 >
                   {t.confirm}

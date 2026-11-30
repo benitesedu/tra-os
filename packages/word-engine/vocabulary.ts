@@ -15,8 +15,39 @@ const bundledVocabulary: Record<string, VocabularyEntry[]> = {
 export type VocabularyEntry = { id: string; word: string; translations: Record<string, string>; definitions: Record<string, string>; category?: string };
 const normalizedLength = (word: string) => word.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]/gu, '').length;
 const normalizedWord = (word: string) => word.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLocaleLowerCase();
-const spellcheckers = new Map<string, { spell: (word: string) => boolean }>();
+const spellcheckers = new Map<string, { spell: (word: string) => boolean; suggest: (word: string) => string[] }>();
+const normalizedDictionaryWords = new Map<string, Map<string, string>>();
 let hunspellFactory: ReturnType<typeof loadModule> | undefined;
+
+function dictionaryFiles(locale: string) {
+  const baseName = locale === 'pt' ? 'pt-BR' : locale;
+  const candidates = [
+    [resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.dic`)],
+    [resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.dic`)],
+  ];
+  return candidates.find(([aff, dic]) => existsSync(aff) && existsSync(dic));
+}
+
+function normalizedWordsFromDictionary(dicPath: string) {
+  const words = new Map<string, string>();
+  const lines = readFileSync(dicPath, 'utf8').split(/\r?\n/);
+  for (const line of lines.slice(1)) {
+    const word = line.split('/', 1)[0].trim();
+    const normalized = normalizedWord(word);
+    if (normalized) words.set(normalized, word);
+  }
+  return words;
+}
+
+function dictionaryWordsFor(locale: string) {
+  const existing = normalizedDictionaryWords.get(locale);
+  if (existing) return existing;
+  const files = dictionaryFiles(locale);
+  if (!files) return undefined;
+  const words = normalizedWordsFromDictionary(files[1]);
+  normalizedDictionaryWords.set(locale, words);
+  return words;
+}
 
 function readFile(locale: string) {
   const bundled = bundledVocabulary[locale];
@@ -37,11 +68,7 @@ async function spellcheckerFor(locale: string) {
   const existing = spellcheckers.get(locale);
   if (existing) return existing;
   const baseName = locale === 'pt' ? 'pt-BR' : locale;
-  const candidates = [
-    [resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.dic`)],
-    [resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.dic`)],
-  ];
-  const files = candidates.find(([aff, dic]) => existsSync(aff) && existsSync(dic));
+  const files = dictionaryFiles(locale);
   if (!files) throw new Error(`Missing word dictionary: ${baseName}`);
   hunspellFactory ||= loadModule();
   const factory = await hunspellFactory;
@@ -63,16 +90,23 @@ export function lexoEntryForDay(day: string, locale: string) {
 }
 
 export async function isVocabularyWord(word: string, locale: string) {
+  return (await vocabularyWordForInput(word, locale)) !== null;
+}
+
+export async function vocabularyWordForInput(word: string, locale: string) {
   const normalized = normalizedWord(word);
-  if (!normalized) return false;
+  if (!normalized) return null;
   const entries = readFile(locale);
+  const entry = entries.find((item) => normalizedWord(item.word) === normalized);
   try {
     const spellchecker = await spellcheckerFor(locale);
-    return spellchecker.spell(word) || entries.some((entry) => normalizedWord(entry.word) === normalized);
+    if (spellchecker.spell(word)) return word;
+    const suggestion = spellchecker.suggest(word).find((item) => normalizedWord(item) === normalized);
+    if (suggestion) return suggestion;
   } catch {
     // The dictionary files are optional in serverless deployments.
-    return entries.some((entry) => normalizedWord(entry.word) === normalized);
   }
+  return entry?.word || dictionaryWordsFor(locale)?.get(normalized) || null;
 }
 
 export function elosEntriesForDay(day: string, locale: string) {

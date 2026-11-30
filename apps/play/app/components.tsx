@@ -269,6 +269,36 @@ function WordBoard({
   );
 }
 
+function GameLoadingSkeleton({
+  boards,
+  rows,
+  columns,
+}: {
+  boards: number;
+  rows: number;
+  columns: number;
+}) {
+  return (
+    <div className={`game-loading-skeleton${boards > 1 ? " double" : ""}`}>
+      {Array.from({ length: boards }, (_, boardIndex) => (
+        <div className="game-loading-board" key={boardIndex}>
+          {Array.from({ length: rows }, (_, rowIndex) => (
+            <div
+              className="game-loading-row"
+              key={rowIndex}
+              style={{ "--lexo-columns": columns } as CSSProperties}
+            >
+              {Array.from({ length: columns }, (_, columnIndex) => (
+                <span key={columnIndex} />
+              ))}
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function LexoGame({
   language,
   onBack,
@@ -289,6 +319,7 @@ export function LexoGame({
     {},
   );
   const [busy, setBusy] = useState(true);
+  const [loading, setLoading] = useState(true);
   const [finished, setFinished] = useState(false);
   const [answer, setAnswer] = useState<string | null>(null);
   const [points, setPoints] = useState(0);
@@ -297,6 +328,7 @@ export function LexoGame({
   const [notice, setNotice] = useState("");
 
   useEffect(() => {
+    setLoading(true);
     void fetch("/api/lexo", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -320,7 +352,10 @@ export function LexoGame({
             : "Não foi possível iniciar o Lexo.",
         ),
       )
-      .finally(() => setBusy(false));
+      .finally(() => {
+        setBusy(false);
+        setLoading(false);
+      });
   }, [language]);
 
   function updateKeyboard(guess: string, result: LexoLetterStatus[]) {
@@ -356,6 +391,11 @@ export function LexoGame({
       if (!response.ok)
         throw new Error(data.error || "Não foi possível enviar a palavra.");
       const result = data.statuses as LexoLetterStatus[];
+      const canonicalGuess =
+        typeof data.guess === "string" ? data.guess.toLocaleUpperCase() : guess;
+      setBoard((old) =>
+        old.map((line, index) => (index === row ? [...canonicalGuess] : line)),
+      );
       setStatuses((old) =>
         old.map((item, index) => (index === row ? result : item)),
       );
@@ -451,18 +491,21 @@ export function LexoGame({
       <header className="lexo-game-header">
         <span className="eyebrow">LEXO · {language.toUpperCase()}</span>
         <h1>Descubra a palavra</h1>
-        <p>Seis chances. A mesma palavra para todos hoje.</p>
       </header>
-      <WordBoard
-        className="lexo-board"
-        board={board}
-        statuses={statuses}
-        row={row}
-        column={column}
-        style={{ "--lexo-columns": wordLength } as CSSProperties}
-        onSelect={setColumn}
-      />
-      {finished && (
+      {loading ? (
+        <GameLoadingSkeleton boards={1} rows={6} columns={wordLength} />
+      ) : (
+        <>
+          <WordBoard
+            className="lexo-board"
+            board={board}
+            statuses={statuses}
+            row={row}
+            column={column}
+            style={{ "--lexo-columns": wordLength } as CSSProperties}
+            onSelect={setColumn}
+          />
+          {finished && (
         <div
           className={`lexo-result-card ${answer ? "won" : ""}`}
           role="status"
@@ -501,7 +544,7 @@ export function LexoGame({
           </button>
         </div>
       )}
-      <div className="lexo-keyboard" aria-label="Teclado do Lexo">
+          <div className="lexo-keyboard" aria-label="Teclado do Lexo">
         {keyRows.map((keys, rowIndex) => (
           <div className="lexo-keyboard-row" key={rowIndex}>
             {keys.map((key) => (
@@ -532,7 +575,9 @@ export function LexoGame({
             )}
           </div>
         ))}
-      </div>
+          </div>
+        </>
+      )}
       {notice && (
         <p className="notice error-notice" role="alert">
           {notice}
@@ -555,14 +600,14 @@ export function ElosGame({
 }) {
   const [wordLength, setWordLength] = useState(5);
   const [board, setBoard] = useState<[string[][], string[][]]>(() => [
-    Array.from({ length: 6 }, () => Array(5).fill("")),
-    Array.from({ length: 6 }, () => Array(5).fill("")),
+    Array.from({ length: 7 }, () => Array(5).fill("")),
+    Array.from({ length: 7 }, () => Array(5).fill("")),
   ]);
   const [statuses, setStatuses] = useState<
     [LexoLetterStatus[][], LexoLetterStatus[][]]
   >(() => [
-    Array.from({ length: 6 }, () => Array(5).fill("empty")),
-    Array.from({ length: 6 }, () => Array(5).fill("empty")),
+    Array.from({ length: 7 }, () => Array(5).fill("empty")),
+    Array.from({ length: 7 }, () => Array(5).fill("empty")),
   ]);
   const [row, setRow] = useState(0);
   const [column, setColumn] = useState(0);
@@ -570,6 +615,7 @@ export function ElosGame({
     Record<string, { left: LexoLetterStatus; right: LexoLetterStatus }>
   >({});
   const [busy, setBusy] = useState(true);
+  const [loading, setLoading] = useState(true);
   const [finished, setFinished] = useState(false);
   const [won, setWon] = useState(false);
   const [points, setPoints] = useState(0);
@@ -585,6 +631,7 @@ export function ElosGame({
   const [notice, setNotice] = useState("");
 
   useEffect(() => {
+    setLoading(true);
     void fetch("/api/elos", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -597,12 +644,12 @@ export function ElosGame({
         const length = Number(data.wordLength) || 5;
         setWordLength(length);
         setBoard([
-          Array.from({ length: 6 }, () => Array(length).fill("")),
-          Array.from({ length: 6 }, () => Array(length).fill("")),
+           Array.from({ length: 7 }, () => Array(length).fill("")),
+           Array.from({ length: 7 }, () => Array(length).fill("")),
         ]);
         setStatuses([
-          Array.from({ length: 6 }, () => Array(length).fill("empty")),
-          Array.from({ length: 6 }, () => Array(length).fill("empty")),
+           Array.from({ length: 7 }, () => Array(length).fill("empty")),
+           Array.from({ length: 7 }, () => Array(length).fill("empty")),
         ]);
       })
       .catch((cause) =>
@@ -612,7 +659,10 @@ export function ElosGame({
             : "Não foi possível iniciar o Elos.",
         ),
       )
-      .finally(() => setBusy(false));
+      .finally(() => {
+        setBusy(false);
+        setLoading(false);
+      });
   }, [language]);
 
   function updateKeyboard(
@@ -638,7 +688,7 @@ export function ElosGame({
     if (
       busy ||
       finished ||
-      row >= 6 ||
+       row >= 7 ||
       (!solved[0] && board[0][row].some((letter) => !letter)) ||
       (!solved[1] && board[1][row].some((letter) => !letter))
     )
@@ -662,6 +712,16 @@ export function ElosGame({
       if (!response.ok)
         throw new Error(data.error || "Não foi possível enviar as palavras.");
       const result = data.statuses as [LexoLetterStatus[], LexoLetterStatus[]];
+      const canonicalGuess =
+        typeof data.guess === "string" ? data.guess.toLocaleUpperCase() : guess;
+      setBoard(
+        (old) =>
+          old.map((lines) =>
+            lines.map((line, index) =>
+              index === row ? [...canonicalGuess] : line,
+            ),
+          ) as [string[][], string[][]],
+      );
       setStatuses((old) => [
         old[0].map((item, index) =>
           index === row && !solved[0] ? result[0] : item,
@@ -789,9 +849,11 @@ export function ElosGame({
       </button>
       <header className="lexo-game-header">
         <span className="eyebrow">ELOS · {language.toUpperCase()}</span>
-        <h1>Duas palavras conectadas</h1>
-        <p>A mesma palavra é testada nos dois lados.</p>
+        <h1>Descubra as palavras</h1>
       </header>
+      {loading ? (
+        <GameLoadingSkeleton boards={2} rows={7} columns={wordLength} />
+      ) : <>
       <div
         className="elos-boards"
         style={{ "--lexo-columns": wordLength } as CSSProperties}
@@ -879,6 +941,7 @@ export function ElosGame({
           </div>
         ))}
       </div>
+      </>}
       {notice && (
         <p className="notice error-notice" role="alert">
           {notice}
@@ -955,7 +1018,7 @@ export function AttemptsIndicator({
     <div className="attempts-indicator" aria-label={`${label}: ${errors}`}>
       <small>{label}</small>
       <div>
-        {Array.from({ length: 5 }, (_, index) => (
+        {Array.from({ length: 7 }, (_, index) => (
           <span className={index < errors ? "has-error" : ""} key={index} />
         ))}
       </div>
@@ -1271,8 +1334,9 @@ export function AppNavigation({
             <Icon size={20} strokeWidth={1.7} />
             <span>{label}</span>
           </button>
-        ))}
+          ))}
       </nav>
+      <small className="last-updated">Atualizado em 30/11/2026 às 00:28</small>
     </footer>
   );
 }

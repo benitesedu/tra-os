@@ -45,7 +45,7 @@ export async function POST(req: Request) {
   const guess = typeof body.guess === 'string' ? normalize(body.guess) : '';
   const action = ['start', 'hint', 'guess'].includes(body.action) ? body.action : 'start';
   let level = Math.max(1, Math.min(5, Number(body.level) || 1));
-  let errors = Math.max(0, Math.min(5, Number(body.errors) || 0));
+  let errors = Math.max(0, Math.min(7, Number(body.errors) || 0));
   let user = null;
   try {
     user = await currentUser((await cookies()).get(SESSION_COOKIE)?.value);
@@ -57,8 +57,8 @@ export async function POST(req: Request) {
     }
   } catch { user = null; }
   const won = action === 'guess' && guess.length > 0 && guess === answer;
-  const nextErrors = Math.min(5, errors + (action === 'guess' && guess.length > 0 && !won ? 1 : 0));
-  const failed = action === 'guess' && !won && guess.length > 0 && nextErrors >= 5;
+  const nextErrors = Math.min(7, errors + (action === 'guess' && guess.length > 0 && !won ? 1 : 0));
+  const failed = action === 'guess' && !won && guess.length > 0 && nextErrors >= 7;
   const points = score(level - 1, nextErrors, won);
   if (user && action === 'guess') {
     try {

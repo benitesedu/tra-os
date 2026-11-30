@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 import { brazilDay } from '../../../../../packages/game-engine/calendar';
 import { normalize, score } from '../../../../../packages/game-engine/index.mjs';
 import { evaluateGuess } from '../../../../../packages/word-engine/index.mjs';
-import { isVocabularyWord, lexoEntryForDay } from '../../../../../packages/word-engine/vocabulary';
+import { lexoEntryForDay, vocabularyWordForInput } from '../../../../../packages/word-engine/vocabulary';
 import { currentUser, saveGameScore, SESSION_COOKIE } from '../../../lib/auth';
 
 const MAX_ATTEMPTS = 6;
@@ -16,17 +16,18 @@ export async function POST(request: Request) {
     const selected = lexoEntryForDay(day, locale);
     const answer = selected.word;
     const action = body.action === 'guess' ? 'guess' : 'start';
-    if (action === 'start') return NextResponse.json({ day, locale, wordLength: normalize(answer).length, maxAttempts: MAX_ATTEMPTS, statuses: [], attempts: 0, won: false, failed: false });
+    if (action === 'start') return NextResponse.json({ day, locale, wordLength: normalize(answer).length, maxAttempts: MAX_ATTEMPTS, attempts: 0, errors: 0, points: 100, statuses: [], won: false, failed: false });
 
     const guess = typeof body.guess === 'string' ? body.guess.trim() : '';
     if (normalize(guess).length !== normalize(answer).length) return NextResponse.json({ error: `A palavra deve ter ${normalize(answer).length} letras.` }, { status: 400 });
-    if (!(await isVocabularyWord(guess, locale))) return NextResponse.json({ error: 'Essa palavra não existe no vocabulário.' }, { status: 400 });
-    const statuses = evaluateGuess(guess, answer);
+    const canonicalGuess = await vocabularyWordForInput(guess, locale);
+    if (!canonicalGuess) return NextResponse.json({ error: 'Essa palavra não existe no vocabulário.' }, { status: 400 });
+    const statuses = evaluateGuess(canonicalGuess, answer);
     const attempts = Math.max(0, Number(body.attempts) || 0) + 1;
     const won = statuses.every((status) => status === 'correct');
     const failed = !won && attempts >= MAX_ATTEMPTS;
-    const errors = Math.min(5, Math.max(0, attempts - 1));
-    const points = score(0, errors, won);
+    const errors = Math.min(MAX_ATTEMPTS, won ? Math.max(0, attempts - 1) : attempts);
+    const points = score(0, errors, true);
     const definitionKey = locale === 'pt' ? 'pt-BR' : locale;
     const definition = (selected.entry.definitions as Record<string, string>)[definitionKey];
     if (won || failed) {
@@ -37,7 +38,7 @@ export async function POST(request: Request) {
         console.error('Lexo score persistence failed', error);
       }
     }
-    return NextResponse.json({ day, locale, statuses, attempts, errors, points, won, failed, answer: won || failed ? answer : null, definition: won || failed ? definition : null, translations: won || failed ? selected.entry.translations : null });
+    return NextResponse.json({ day, locale, guess: canonicalGuess, statuses, attempts, errors, points, won, failed, answer: won || failed ? answer : null, definition: won || failed ? definition : null, translations: won || failed ? selected.entry.translations : null });
   } catch (error) {
     console.error('Lexo request failed', error);
     return NextResponse.json({ error: 'Não foi possível carregar o Lexo agora.' }, { status: 500 });
