@@ -8,6 +8,9 @@ nextEnv.loadEnvConfig(resolve(appDirectory, '../..'));
 
 export default {
   transpilePackages: [],
+  outputFileTracingIncludes: {
+    '/*': ['./../../content/dictionaries/**/*'],
+  },
   async rewrites() {
     return [
       { source: '/game', destination: '/' },

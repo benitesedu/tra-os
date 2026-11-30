@@ -24,6 +24,7 @@ function dictionaryFiles(locale: string) {
   const candidates = [
     [resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), 'content', 'dictionaries', `${baseName}.dic`)],
     [resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), '..', '..', 'content', 'dictionaries', `${baseName}.dic`)],
+    [resolve(process.cwd(), '.next', 'server', 'content', 'dictionaries', `${baseName}.aff`), resolve(process.cwd(), '.next', 'server', 'content', 'dictionaries', `${baseName}.dic`)],
   ];
   return candidates.find(([aff, dic]) => existsSync(aff) && existsSync(dic));
 }

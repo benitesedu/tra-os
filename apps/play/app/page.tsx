@@ -308,6 +308,7 @@ export default function Page() {
                   won: boolean;
                   hints: number;
                   errors: number;
+                  drawing: Drawing | null;
                 }) => [
                   `${entry.challenge_date}:${entry.language_code}`,
                   {
@@ -319,7 +320,7 @@ export default function Page() {
                       locale: entry.language_code,
                       wordLength: 0,
                       feedback: [],
-                      drawing: trainingDrawing,
+                      drawing: entry.drawing || trainingDrawing,
                       won: entry.won,
                       failed: !entry.won,
                       errors: entry.errors,
