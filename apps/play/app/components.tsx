@@ -203,6 +203,10 @@ export function GameLanguageSelector({
 
 type LexoLetterStatus = "correct" | "present" | "absent" | "empty";
 
+function statusSquare(status: LexoLetterStatus) {
+  return status === "correct" ? "🟩" : status === "present" ? "🟨" : "⬛";
+}
+
 function nextEmptyColumn(line: string[], start: number) {
   let column = start;
   while (column < line.length && line[column]) column += 1;
@@ -302,9 +306,15 @@ function GameLoadingSkeleton({
 export function LexoGame({
   language,
   onBack,
+  onFinished,
+  challenge,
+  shareCopiedLabel,
 }: {
   language: PlatformLanguage;
   onBack: () => void;
+  onFinished?: () => void;
+  challenge: string;
+  shareCopiedLabel: string;
 }) {
   const [wordLength, setWordLength] = useState(5);
   const [board, setBoard] = useState<string[][]>(() =>
@@ -326,9 +336,14 @@ export function LexoGame({
   const [definition, setDefinition] = useState<string | null>(null);
   const [translations, setTranslations] = useState<Record<string, string>>({});
   const [notice, setNotice] = useState("");
+  const [shareNotice, setShareNotice] = useState("");
 
   useEffect(() => {
     setLoading(true);
+    setFinished(false);
+    setAnswer(null);
+    setDefinition(null);
+    setTranslations({});
     void fetch("/api/lexo", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -344,6 +359,23 @@ export function LexoGame({
         setStatuses(
           Array.from({ length: 6 }, () => Array(length).fill("empty")),
         );
+        let saved = data.completed ? data : null;
+        if (!saved) {
+          try {
+            saved = JSON.parse(
+              localStorage.getItem(`kurio-lexo-result:${language}:${data.day}`) || "null",
+            );
+          } catch {
+            saved = null;
+          }
+        }
+        if (saved?.finished || saved?.completed) {
+          setFinished(true);
+          setPoints(Number(saved.points) || 0);
+          setAnswer(saved.answer || null);
+          setDefinition(saved.definition || null);
+          setTranslations(saved.translations || {});
+        }
       })
       .catch((cause) =>
         setNotice(
@@ -406,6 +438,21 @@ export function LexoGame({
         setAnswer(data.answer || null);
         setDefinition(data.definition || null);
         setTranslations(data.translations || {});
+        try {
+          localStorage.setItem(
+            `kurio-lexo-result:${language}:${data.day}`,
+            JSON.stringify({
+              finished: true,
+              points: data.points,
+              answer: data.answer,
+              definition: data.definition,
+              translations: data.translations,
+            }),
+          );
+        } catch {
+          // Local result persistence is optional.
+        }
+        onFinished?.();
       } else {
         setRow((old) => old + 1);
         setColumn(0);
@@ -482,6 +529,21 @@ export function LexoGame({
     ["fr", "🇫🇷 Francês"],
   ];
   const selectedTranslation = language === "pt" ? "pt-BR" : language;
+  async function shareResult() {
+    if (!answer) return;
+    const attemptCount = Math.min(row + 1, 6);
+    const mapping = statuses
+      .slice(0, attemptCount)
+      .map((line) => line.map(statusSquare).join(""))
+      .join("\n");
+    const text = `✦ L E X O\nDesafio ${challenge} · ${language.toUpperCase()}\n\n🎯 ${answer ? "Palavra descoberta!" : "Palavra não descoberta!"}\n\nTentativas: ${attemptCount}/6\n${mapping}\n\n🏆 ${points}/100 pontos\n\nVocê consegue superar meu resultado?`;
+    try {
+      await navigator.clipboard?.writeText(text);
+      setShareNotice(shareCopiedLabel);
+    } catch {
+      // Sharing can be cancelled by the user.
+    }
+  }
   return (
     <section className="lexo-game">
       <button className="back-button" onClick={onBack}>
@@ -496,15 +558,17 @@ export function LexoGame({
         <GameLoadingSkeleton boards={1} rows={6} columns={wordLength} />
       ) : (
         <>
-          <WordBoard
-            className="lexo-board"
-            board={board}
-            statuses={statuses}
-            row={row}
-            column={column}
-            style={{ "--lexo-columns": wordLength } as CSSProperties}
-            onSelect={setColumn}
-          />
+          {!finished && (
+            <WordBoard
+              className="lexo-board"
+              board={board}
+              statuses={statuses}
+              row={row}
+              column={column}
+              style={{ "--lexo-columns": wordLength } as CSSProperties}
+              onSelect={setColumn}
+            />
+          )}
           {finished && (
         <div
           className={`lexo-result-card ${answer ? "won" : ""}`}
@@ -539,43 +603,52 @@ export function LexoGame({
               ))}
             </div>
           )}
-          <button className="secondary-button" onClick={onBack}>
-            Voltar aos jogos
-          </button>
-        </div>
+          <div className="elos-result-actions">
+            <button className="share-button" onClick={() => void shareResult()}>
+              <Share2 size={19} strokeWidth={2} />
+              Compartilhar
+            </button>
+           <button className="secondary-button" onClick={onBack}>
+             Voltar aos jogos
+           </button>
+          </div>
+          {shareNotice && <p className="notice" role="status">{shareNotice}</p>}
+         </div>
       )}
-          <div className="lexo-keyboard" aria-label="Teclado do Lexo">
-        {keyRows.map((keys, rowIndex) => (
-          <div className="lexo-keyboard-row" key={rowIndex}>
-            {keys.map((key) => (
-              <button
-                className={`lexo-key ${keyboard[key] || ""}`}
-                key={key}
-                onClick={() => press(key)}
-              >
-                {key}
-              </button>
-            ))}
-            {rowIndex === 1 && (
-              <button
-                className="lexo-key lexo-key-wide"
-                onClick={() => press("BACKSPACE")}
-                aria-label="Apagar"
-              >
-                ⌫
-              </button>
-            )}
-            {rowIndex === 2 && (
-              <button
-                className="lexo-key lexo-key-enter"
-                onClick={() => press("ENTER")}
-              >
-                ENTER
-              </button>
-            )}
+      {!finished && (
+        <div className="lexo-keyboard" aria-label="Teclado do Lexo">
+          {keyRows.map((keys, rowIndex) => (
+            <div className="lexo-keyboard-row" key={rowIndex}>
+              {keys.map((key) => (
+                <button
+                  className={`lexo-key ${keyboard[key] || ""}`}
+                  key={key}
+                  onClick={() => press(key)}
+                >
+                  {key}
+                </button>
+              ))}
+              {rowIndex === 1 && (
+                <button
+                  className="lexo-key lexo-key-wide"
+                  onClick={() => press("BACKSPACE")}
+                  aria-label="Apagar"
+                >
+                  ⌫
+                </button>
+              )}
+              {rowIndex === 2 && (
+                <button
+                  className="lexo-key lexo-key-enter"
+                  onClick={() => press("ENTER")}
+                >
+                  ENTER
+                </button>
+              )}
+            </div>
+          ))}
           </div>
-        ))}
-          </div>
+      )}
         </>
       )}
       {notice && (
@@ -590,13 +663,15 @@ export function LexoGame({
 export function ElosGame({
   language,
   onBack,
-  onShare,
   onFinished,
+  challenge,
+  shareCopiedLabel,
 }: {
   language: PlatformLanguage;
   onBack: () => void;
-  onShare: () => void;
   onFinished: () => void;
+  challenge: string;
+  shareCopiedLabel: string;
 }) {
   const [wordLength, setWordLength] = useState(5);
   const [board, setBoard] = useState<[string[][], string[][]]>(() => [
@@ -629,9 +704,14 @@ export function ElosGame({
     | null
   >(null);
   const [notice, setNotice] = useState("");
+  const [shareNotice, setShareNotice] = useState("");
 
   useEffect(() => {
     setLoading(true);
+    setFinished(false);
+    setWon(false);
+    setPoints(0);
+    setDetails(null);
     void fetch("/api/elos", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -651,6 +731,22 @@ export function ElosGame({
            Array.from({ length: 7 }, () => Array(length).fill("empty")),
            Array.from({ length: 7 }, () => Array(length).fill("empty")),
         ]);
+        let saved = data.completed ? data : null;
+        if (!saved) {
+          try {
+            saved = JSON.parse(
+              localStorage.getItem(`kurio-elos-result:${language}:${data.day}`) || "null",
+            );
+          } catch {
+            saved = null;
+          }
+        }
+        if (saved?.finished || saved?.completed) {
+          setFinished(true);
+          setWon(Boolean(saved.won));
+          setPoints(Number(saved.points) || 0);
+          setDetails(saved.details || null);
+        }
       })
       .catch((cause) =>
         setNotice(
@@ -706,6 +802,7 @@ export function ElosGame({
           locale: language,
           guess,
           attempts: row,
+          solved,
         }),
       });
       const data = await response.json().catch(() => ({}));
@@ -716,10 +813,12 @@ export function ElosGame({
         typeof data.guess === "string" ? data.guess.toLocaleUpperCase() : guess;
       setBoard(
         (old) =>
-          old.map((lines) =>
-            lines.map((line, index) =>
-              index === row ? [...canonicalGuess] : line,
-            ),
+          old.map((lines, boardIndex) =>
+            solved[boardIndex]
+              ? lines
+              : lines.map((line, index) =>
+                  index === row ? [...canonicalGuess] : line,
+                ),
           ) as [string[][], string[][]],
       );
       setStatuses((old) => [
@@ -731,17 +830,31 @@ export function ElosGame({
         ),
       ]);
       updateKeyboard([solved[0] ? "" : guess, solved[1] ? "" : guess], result);
+      const nextSolved = (data.solved || [
+        solved[0] || result[0].every((status) => status === "correct"),
+        solved[1] || result[1].every((status) => status === "correct"),
+      ]) as [boolean, boolean];
+      setSolved(nextSolved);
       if (data.won || data.failed) {
         setFinished(true);
         setWon(Boolean(data.won));
         setPoints(Number(data.points) || 0);
         setDetails(data.details || null);
+        try {
+          localStorage.setItem(
+            `kurio-elos-result:${language}:${data.day}`,
+            JSON.stringify({
+              finished: true,
+              won: data.won,
+              points: data.points,
+              details: data.details,
+            }),
+          );
+        } catch {
+          // Local result persistence is optional.
+        }
         onFinished();
       } else {
-        setSolved((old) => [
-          old[0] || result[0].every((status) => status === "correct"),
-          old[1] || result[1].every((status) => status === "correct"),
-        ]);
         setRow((old) => old + 1);
         setColumn(0);
       }
@@ -841,6 +954,25 @@ export function ElosGame({
       style={{ "--lexo-columns": wordLength } as CSSProperties}
     />
   );
+  async function shareResult() {
+    const attemptCount = Math.min(row + 1, 7);
+    const mapping = [0, 1]
+      .map(
+        (boardIndex) =>
+          `${boardIndex === 0 ? "Esquerda" : "Direita"}\n${statuses[boardIndex]
+            .slice(0, attemptCount)
+            .map((line) => line.map(statusSquare).join(""))
+            .join("\n")}`,
+      )
+      .join("\n\n");
+    const text = `✦ E L O S\nDesafio ${challenge} · ${language.toUpperCase()}\n\n🎯 ${won ? "Conexão encontrada!" : "Conexão não encontrada!"}\n\nTentativas: ${attemptCount}/7\n${mapping}\n\n🏆 ${points}/100 pontos\n\nVocê consegue superar meu resultado?`;
+    try {
+      await navigator.clipboard?.writeText(text);
+      setShareNotice(shareCopiedLabel);
+    } catch {
+      // Clipboard access can be unavailable in restricted browsers.
+    }
+  }
   return (
     <section className="lexo-game elos-game">
       <button className="back-button" onClick={onBack}>
@@ -854,14 +986,16 @@ export function ElosGame({
       {loading ? (
         <GameLoadingSkeleton boards={2} rows={7} columns={wordLength} />
       ) : <>
-      <div
-        className="elos-boards"
-        style={{ "--lexo-columns": wordLength } as CSSProperties}
-        aria-label="Tabuleiros do Elos"
-      >
-        {boardView(0)}
-        {boardView(1)}
-      </div>
+       {!finished && (
+         <div
+           className="elos-boards"
+           style={{ "--lexo-columns": wordLength } as CSSProperties}
+           aria-label="Tabuleiros do Elos"
+         >
+          {boardView(0)}
+          {boardView(1)}
+         </div>
+       )}
       {finished && (
         <div className={`lexo-result-card ${won ? "won" : ""}`} role="status">
           <span className="eyebrow">KURIO / ELOS</span>
@@ -887,7 +1021,7 @@ export function ElosGame({
             ))}
           </div>
           <div className="elos-result-actions">
-            <button className="share-button" onClick={onShare}>
+            <button className="share-button" onClick={() => void shareResult()}>
               <Share2 size={19} strokeWidth={2} />
               Compartilhar
             </button>
@@ -895,9 +1029,10 @@ export function ElosGame({
               Voltar aos jogos
             </button>
           </div>
+          {shareNotice && <p className="notice" role="status">{shareNotice}</p>}
         </div>
       )}
-      <div className="lexo-keyboard" aria-label="Teclado do Elos">
+      {!finished && <div className="lexo-keyboard" aria-label="Teclado do Elos">
         {keyRows.map((keys, rowIndex) => (
           <div className="lexo-keyboard-row" key={rowIndex}>
             {keys.map((key) => {
@@ -940,7 +1075,7 @@ export function ElosGame({
             )}
           </div>
         ))}
-      </div>
+      </div>}
       </>}
       {notice && (
         <p className="notice error-notice" role="alert">
@@ -1216,6 +1351,7 @@ export function GameResult({
   answerLabel,
   pointsLabel,
   shareLabel,
+  shareCopiedLabel,
   backLabel,
   onShare,
   onBack,
@@ -1235,6 +1371,7 @@ export function GameResult({
   answerLabel: string;
   pointsLabel: string;
   shareLabel: string;
+  shareCopiedLabel?: string;
   backLabel: string;
   onShare: () => void;
   onBack: () => void;
@@ -1249,6 +1386,7 @@ export function GameResult({
   exploreGamesLabel?: string;
   onExploreGames?: () => void;
 }) {
+  const [shareNotice, setShareNotice] = useState("");
   return (
     <div
       className={`game-result ${won ? "game-result-success" : ""}`}
@@ -1268,7 +1406,13 @@ export function GameResult({
       )}
       <div className="game-result-actions">
         {showShare && (
-          <button className="share-button" onClick={onShare}>
+          <button
+            className="share-button"
+            onClick={async () => {
+              await onShare();
+              setShareNotice(shareCopiedLabel || shareLabel);
+            }}
+          >
             <Share2 size={19} strokeWidth={2} />
             {shareLabel}
           </button>
@@ -1287,6 +1431,7 @@ export function GameResult({
           {backLabel}
         </button>
       </div>
+      {shareNotice && <p className="notice" role="status">{shareNotice}</p>}
     </div>
   );
 }

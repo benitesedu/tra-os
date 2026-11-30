@@ -182,6 +182,7 @@ export default function Page() {
   const [selectedGameId, setSelectedGameId] = useState<GameId>("tracos");
   const [platformGames, setPlatformGames] =
     useState<GameDefinition[]>(gameRegistry);
+  const [completedGames, setCompletedGames] = useState<string[]>([]);
   const [games, setGames] = useState<Record<string, Game>>({});
   const [ready, setReady] = useState(false);
   const [authReady, setAuthReady] = useState(false);
@@ -220,16 +221,16 @@ export default function Page() {
   const completedWeek = week.filter(
     (item) => item.status === "resolved",
   ).length;
-  const completedGames = Object.entries(games)
+  const completedTracosGames = Object.entries(games)
     .filter(([itemKey]) => itemKey.endsWith(`:${primary}`))
     .map(([, item]) => item)
     .filter((item) => item.result?.won || item.result?.failed);
-  const wins = completedGames.filter((item) => item.result?.won).length;
+  const wins = completedTracosGames.filter((item) => item.result?.won).length;
   const stats = {
-    accuracy: completedGames.length
-      ? Math.round((wins / completedGames.length) * 100)
+    accuracy: completedTracosGames.length
+      ? Math.round((wins / completedTracosGames.length) * 100)
       : 0,
-    points: completedGames.reduce(
+    points: completedTracosGames.reduce(
       (sum, item) => sum + (item.result?.points || 0),
       0,
     ),
@@ -272,6 +273,9 @@ export default function Page() {
         setPrimary(prefs.primary);
         setEnabled(prefs.enabled);
         setLocale(prefs.primary);
+        setCompletedGames(
+          Array.isArray(prefs.completedGames) ? prefs.completedGames : [],
+        );
         setTutorialCompleted(completed);
         setScreen("home");
       }
@@ -299,8 +303,17 @@ export default function Page() {
           .then(async (response) => {
             const data = await response.json();
             if (!response.ok) throw new Error(data.error);
+            const completedGameIds = Array.from(
+              new Set<string>(
+                (data.entries || []).map(
+                  (entry: { game_key: string }) => entry.game_key,
+                ),
+              ),
+            );
             const remoteGames = Object.fromEntries(
-              (data.entries || []).map(
+              (data.entries || [])
+                .filter((entry: { game_key: string }) => entry.game_key === "tracos")
+                .map(
                 (entry: {
                   challenge_date: string;
                   language_code: Lang;
@@ -328,10 +341,11 @@ export default function Page() {
                       answer: null,
                     },
                   },
-                ],
-              ),
+                  ],
+                ),
             );
             if (!cancelled) {
+              setCompletedGames(completedGameIds);
               setGames(remoteGames);
               setReady(true);
             }
@@ -357,11 +371,11 @@ export default function Page() {
     if (ready && !user) {
       localStorage.setItem(
         "tracos-prefs",
-        JSON.stringify({ ui, primary, enabled, tutorialCompleted }),
+        JSON.stringify({ ui, primary, enabled, tutorialCompleted, completedGames }),
       );
       localStorage.setItem("tracos-games", JSON.stringify(games));
     }
-  }, [ready, user, ui, primary, enabled, tutorialCompleted, games]);
+  }, [ready, user, ui, primary, enabled, tutorialCompleted, completedGames, games]);
 
   async function request(
     level: number,
@@ -472,6 +486,10 @@ export default function Page() {
   };
   const selectedGame =
     platformGames.find((game) => game.id === selectedGameId) || gameRegistry[0];
+  const markGameCompleted = (gameId: string) =>
+    setCompletedGames((old) =>
+      old.includes(gameId) ? old : [...old, gameId],
+    );
   const choose = (language: Lang) => {
     setLocale(language);
     setGuess("");
@@ -504,15 +522,6 @@ export default function Page() {
       await navigator.clipboard?.writeText(
         shareText(challengeNumber, locale, result, attempts, game.level),
       );
-  };
-  const shareElos = async () => {
-    const text = `✦ E L O S\nDesafio ${challengeNumber} · ${langFlags[locale]}\n\nDuas palavras conectadas.\n\nVocê consegue superar meu resultado?`;
-    try {
-      if (navigator.share) await navigator.share({ title: "Kurio / Elos", text });
-      else await navigator.clipboard?.writeText(text);
-    } catch {
-      // Sharing can be cancelled by the user.
-    }
   };
   const tutorialLabels = {
     stepOne: t.tutorialStepOne,
@@ -738,7 +747,7 @@ export default function Page() {
                         game.id === "tracos"
                           ? gameProgress
                           : game.playable
-                            ? t.available
+                            ? `${completedGames.includes(game.id) ? 1 : 0}/1 ${t.gameProgress}`
                             : t.comingSoon
                       }
                       onClick={() => openGame(game)}
@@ -825,6 +834,7 @@ export default function Page() {
                 answerLabel={t.correctAnswer}
                 pointsLabel={t.points}
                 shareLabel={t.share}
+                shareCopiedLabel={t.shareCopied}
                 backLabel={t.back}
                 onShare={copyShareText}
                 onBack={() => setScreen("home")}
@@ -845,14 +855,24 @@ export default function Page() {
         </>
       )}
       {screen === "lexo" && (
-        <LexoGame language={locale} onBack={() => setScreen("home")} />
+        <LexoGame
+          language={locale}
+          onBack={() => setScreen("home")}
+          onFinished={() => markGameCompleted("lexo")}
+          challenge={challengeNumber}
+          shareCopiedLabel={t.shareCopied}
+        />
       )}
       {screen === "elos" && (
         <ElosGame
           language={locale}
           onBack={() => setScreen("home")}
-          onShare={() => void shareElos()}
-          onFinished={() => setShowCalendar(false)}
+          challenge={challengeNumber}
+          shareCopiedLabel={t.shareCopied}
+          onFinished={() => {
+            markGameCompleted("elos");
+            setShowCalendar(false);
+          }}
         />
       )}
 

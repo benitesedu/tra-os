@@ -23,7 +23,7 @@ export async function GET() {
   try {
     const user = await currentUser((await cookies()).get(SESSION_COOKIE)?.value);
     if (!user) return NextResponse.json({ error: 'Login required.' }, { status: 401 });
-    const { data, error } = await admin().from('game_scores').select('game_key,challenge_date,language_code,points,won,hints,errors,completed_at').eq('user_id', user.id).eq('game_key', 'tracos').order('challenge_date', { ascending: false }).order('completed_at', { ascending: false }).limit(1000);
+    const { data, error } = await admin().from('game_scores').select('game_key,challenge_date,language_code,points,won,hints,errors,completed_at').eq('user_id', user.id).order('challenge_date', { ascending: false }).order('completed_at', { ascending: false }).limit(1000);
     if (error) throw error;
     const catalog = await availableLibrary();
     const entries = (data || []).map((entry) => ({
