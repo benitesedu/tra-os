@@ -594,6 +594,7 @@ export default function Page() {
     tryAgain: t.tryAgain,
     share: t.share,
     shareCopied: t.shareCopied,
+    resetDay: t.rumoResetDay,
   };
   const enabledChallengeLanguages = enabled.filter((language) =>
     approvedLanguages.includes(language as PlatformLanguage),

@@ -1,4 +1,5 @@
 export type RumoLocale = 'pt' | 'en' | 'es' | 'fr';
+export type RumoChallengeType = 'pattern' | 'sequence' | 'path' | 'ordering' | 'deduction';
 
 export type RumoOption = {
   id: string;
@@ -8,6 +9,8 @@ export type RumoOption = {
 export type RumoDay = {
   day: number;
   layer: string;
+  type: RumoChallengeType;
+  kind: Record<RumoLocale, string>;
   title: Record<RumoLocale, string>;
   story: Record<RumoLocale, string>;
   clue: Record<RumoLocale, string>;

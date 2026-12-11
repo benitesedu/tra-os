@@ -8,6 +8,7 @@ const illustration = JSON.parse(await readFile(new URL('../content/rumo/season-0
 test('Rumo has five ordered daily challenges', () => {
   assert.deepEqual(days.map((day) => day.day), [1, 2, 3, 4, 5]);
   assert.equal(new Set(days.map((day) => day.layer)).size, 5);
+  assert.deepEqual(new Set(days.map((day) => day.type)), new Set(['pattern', 'sequence', 'path', 'ordering', 'deduction']));
 });
 
 test('each Rumo challenge has exactly one valid answer', () => {

@@ -8,9 +8,11 @@ import type { RumoIllustration, RumoLocale } from "../../../../packages/rumo-eng
 type Payload = {
   chapter: { title: string; subtitle: string };
   illustration: RumoIllustration;
-  day: {
-    day: number;
-    layer: string;
+    day: {
+      day: number;
+      layer: string;
+      type: string;
+      kind: string;
     title: string;
     story: string;
     clue: string;
@@ -61,6 +63,7 @@ export function RumoGame({
     tryAgain: string;
     share: string;
     shareCopied: string;
+    resetDay: string;
   };
 }) {
   const [stage, setStage] = useState(1);
@@ -148,6 +151,17 @@ export function RumoGame({
     setStage(stage + 1);
   }
 
+  function resetDay() {
+    const nextHistory = history.filter((item) => item.stage !== stage);
+    setHistory(nextHistory);
+    setAttempts(0);
+    setChoice("");
+    setResult(null);
+    setNotice("");
+    setRecap(true);
+    localStorage.setItem(`kurio-rumo:${language}`, JSON.stringify({ stage, history: nextHistory }));
+  }
+
   async function share() {
     if (!result) return;
     const squares = Array.from({ length: 5 }, (_, index) => {
@@ -191,14 +205,14 @@ export function RumoGame({
       {recap && (
         <section className="rumo-recap">
           <span className="eyebrow">{labels.recap}</span>
-          <h2>{history.length ? `${labels.discovered}: ${history.length}/5` : labels.today}</h2>
+          <div className="rumo-recap-heading"><div><h2>{history.length ? `${labels.discovered}: ${history.length}/5` : labels.today}</h2><span className="rumo-kind">{payload.day.kind}</span></div>{payload.testMode && <button className="rumo-reset" onClick={resetDay}><RotateCcw size={14} />{labels.resetDay}</button>}</div>
           {history.length > 0 ? <div className="rumo-clues">{history.map((item) => <p key={item.stage}><strong>{item.stage}.</strong> {item.clue}</p>)}</div> : <p>{payload.day.story}</p>}
           <button className="primary-button" onClick={begin}>{labels.continue}<ArrowRight size={18} /></button>
         </section>
       )}
       {!recap && !result?.ended && (
         <section className="rumo-challenge">
-          <span className="eyebrow">{labels.today} · {stage}/5</span>
+          <span className="eyebrow">{labels.today} · {stage}/5 · {payload.day.kind}</span>
           <h2>{payload.day.title}</h2>
           <p className="rumo-story">{payload.day.story}</p>
           <p className="rumo-clue"><strong>{payload.day.clue}</strong></p>

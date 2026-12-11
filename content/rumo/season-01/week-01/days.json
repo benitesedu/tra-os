@@ -1,6 +1,8 @@
 [
   {
     "day": 1,
+    "type": "pattern",
+    "kind": { "pt": "Padrão", "en": "Pattern", "es": "Patrón", "fr": "Motif" },
     "layer": "foundation",
     "title": { "pt": "A primeira pedra", "en": "The first stone", "es": "La primera piedra", "fr": "La premiere pierre" },
     "story": { "pt": "Entre as ruinas, uma planta mostra a base do observatorio. Qual peca completa o desenho?", "en": "Among the ruins, a plan shows the observatory base. Which piece completes the drawing?", "es": "Entre las ruinas, un plano muestra la base. Que pieza completa el dibujo?", "fr": "Parmi les ruines, un plan montre la base. Quelle piece complete le dessin?" },
@@ -16,6 +18,8 @@
   },
   {
     "day": 2,
+    "type": "sequence",
+    "kind": { "pt": "Sequência", "en": "Sequence", "es": "Secuencia", "fr": "Séquence" },
     "layer": "tower",
     "title": { "pt": "A torre", "en": "The tower", "es": "La torre", "fr": "La tour" },
     "story": { "pt": "A base revela marcas de altura. A torre precisa continuar o padrao sem esconder a janela central.", "en": "The base reveals height marks. The tower must continue the pattern without hiding the central window.", "es": "La base revela marcas de altura. La torre debe continuar el patron sin cubrir la ventana central.", "fr": "La base revele des marques de hauteur. La tour doit continuer le motif." },
@@ -31,6 +35,8 @@
   },
   {
     "day": 3,
+    "type": "path",
+    "kind": { "pt": "Caminho", "en": "Path", "es": "Camino", "fr": "Chemin" },
     "layer": "map-room",
     "title": { "pt": "O mapa", "en": "The map", "es": "El mapa", "fr": "La carte" },
     "story": { "pt": "Um mapa antigo aponta para quatro direcoes. Apenas uma delas passa pela montanha e chega ao observatorio.", "en": "An old map points in four directions. Only one crosses the mountain and reaches the observatory.", "es": "Un mapa antiguo apunta a cuatro direcciones. Solo una cruza la montana y llega al observatorio.", "fr": "Une vieille carte indique quatre directions. Une seule traverse la montagne." },
@@ -46,6 +52,8 @@
   },
   {
     "day": 4,
+    "type": "ordering",
+    "kind": { "pt": "Ordem", "en": "Order", "es": "Orden", "fr": "Ordre" },
     "layer": "telescope",
     "title": { "pt": "O telescopio", "en": "The telescope", "es": "El telescopio", "fr": "Le telescope" },
     "story": { "pt": "O telescopio ainda funciona, mas sua lente guarda uma ordem de sinais.", "en": "The telescope still works, but its lens holds an order of signals.", "es": "El telescopio aun funciona, pero su lente guarda un orden de senales.", "fr": "Le telescope fonctionne encore, mais sa lentille garde un ordre de signaux." },
@@ -61,6 +69,8 @@
   },
   {
     "day": 5,
+    "type": "deduction",
+    "kind": { "pt": "Dedução final", "en": "Final deduction", "es": "Deducción final", "fr": "Déduction finale" },
     "layer": "signal-light",
     "title": { "pt": "A ultima mensagem", "en": "The final message", "es": "El ultimo mensaje", "fr": "Le dernier message" },
     "story": { "pt": "Com o observatorio reconstruido, a luz revela a pergunta final. As pistas apontam para uma unica resposta.", "en": "With the observatory restored, the light reveals the final question. The clues point to one answer.", "es": "Con el observatorio reconstruido, la luz revela la pregunta final.", "fr": "L'observatoire restaure, la lumiere revele la question finale." },

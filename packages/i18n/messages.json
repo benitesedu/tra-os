@@ -115,6 +115,7 @@
     "rumoFinalSuccess": "Mistério desvendado!",
     "rumoFinalFailure": "A mensagem permanece incompleta.",
     "rumoShare": "Compartilhar jornada",
+    "rumoResetDay": "Resetar esta etapa",
     "rumoChapterProgress": "Capítulo de 5 etapas"
   },
   "en": {
@@ -233,6 +234,7 @@
     "rumoFinalSuccess": "Mystery solved!",
     "rumoFinalFailure": "The message remains incomplete.",
     "rumoShare": "Share journey",
+    "rumoResetDay": "Reset this stage",
     "rumoChapterProgress": "5-step chapter"
   },
   "es": {
@@ -351,6 +353,7 @@
     "rumoFinalSuccess": "Misterio resuelto!",
     "rumoFinalFailure": "El mensaje sigue incompleto.",
     "rumoShare": "Compartir jornada",
+    "rumoResetDay": "Reiniciar esta etapa",
     "rumoChapterProgress": "Capítulo de 5 etapas",
     "platformTagline": "Juega. Descubre. Aprende.",
     "gamesTitle": "Juegos",
@@ -480,6 +483,7 @@
     "rumoFinalSuccess": "Mystere resolu !",
     "rumoFinalFailure": "Le message reste incomplet.",
     "rumoShare": "Partager le voyage",
+    "rumoResetDay": "Recommencer cette étape",
     "rumoChapterProgress": "Chapitre en 5 etapes"
   }
 }
