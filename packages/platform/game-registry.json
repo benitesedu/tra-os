@@ -50,5 +50,18 @@
     "maxScore": 100,
     "engine": "word",
     "languages": ["pt", "en", "es", "fr"]
+  },
+  {
+    "id": "rumo",
+    "name": "Rumo",
+    "description": "Reconstrua a história, um passo por dia.",
+    "asset": "/kurio/rumo.svg",
+    "color": "#D7AD55",
+    "route": "/rumo",
+    "enabled": true,
+    "playable": true,
+    "maxScore": 100,
+    "engine": "logic",
+    "languages": ["pt", "en", "es", "fr"]
   }
 ]

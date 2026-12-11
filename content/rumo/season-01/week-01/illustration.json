@@ -1,0 +1,12 @@
+{
+  "id": "observatorio-01",
+  "viewBox": "0 0 800 500",
+  "layers": ["sky", "ground", "ruins", "foundation", "tower", "map-room", "telescope", "signal-light"],
+  "revealByDay": {
+    "1": ["sky", "ground", "ruins", "foundation"],
+    "2": ["sky", "ground", "ruins", "foundation", "tower"],
+    "3": ["sky", "ground", "ruins", "foundation", "tower", "map-room"],
+    "4": ["sky", "ground", "ruins", "foundation", "tower", "map-room", "telescope"],
+    "5": ["sky", "ground", "ruins", "foundation", "tower", "map-room", "telescope", "signal-light"]
+  }
+}

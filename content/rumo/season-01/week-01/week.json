@@ -1,0 +1,20 @@
+{
+  "id": "season-01-week-01",
+  "weekNumber": 1,
+  "title": {
+    "pt": "O Observatório Abandonado",
+    "en": "The Abandoned Observatory",
+    "es": "El Observatorio Abandonado",
+    "fr": "L'observatoire abandonne"
+  },
+  "subtitle": {
+    "pt": "Cinco passos para descobrir quem enviou o sinal.",
+    "en": "Five steps to discover who sent the signal.",
+    "es": "Cinco pasos para descubrir quien envio la senal.",
+    "fr": "Cinq etapes pour decouvrir qui a envoye le signal."
+  },
+  "startDate": "2026-12-14",
+  "finalDate": "2026-12-18",
+  "closeDate": "2026-12-19",
+  "illustration": "observatorio-01"
+}

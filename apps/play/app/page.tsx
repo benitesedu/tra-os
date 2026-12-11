@@ -23,6 +23,7 @@ import {
   TutorialGame,
   WeeklyProgressCalendar,
 } from "./components";
+import { RumoGame } from "./rumo/components";
 import { DrawingView } from "../../../packages/drawing-engine";
 import { CONTENT_COUNT } from "../../../packages/database/content-meta";
 import { dailyIndex, normalize } from "../../../packages/game-engine/index.mjs";
@@ -58,6 +59,7 @@ type Screen =
   | "game"
   | "lexo"
   | "elos"
+  | "rumo"
   | "game-select"
   | "settings"
   | "auth"
@@ -476,12 +478,20 @@ export default function Page() {
     setLocale(language);
     setScreen("elos");
   };
+  const startRumo = (language: Lang = primary) => {
+    track("game_language_selected", "rumo", language);
+    track("game_started", "rumo", language);
+    setLocale(language);
+    setScreen("rumo");
+  };
   const openGame = (game: GameDefinition) => {
     track("game_selected", game.id);
     setSelectedGameId(game.id);
     if (game.id === "lexo" && game.playable && game.enabled) startLexo(primary);
     else if (game.id === "elos" && game.playable && game.enabled)
       startElos(primary);
+    else if (game.id === "rumo" && game.playable && game.enabled)
+      startRumo(primary);
     else setScreen("game-select");
   };
   const selectedGame =
@@ -564,6 +574,26 @@ export default function Page() {
     submitRegister: t.submitRegister,
     switchToLogin: t.switchToLogin,
     switchToRegister: t.switchToRegister,
+  };
+  const rumoLabels = {
+    back: t.back,
+    continue: t.rumoContinue,
+    recap: t.rumoRecap,
+    progress: t.rumoProgress,
+    discovered: t.rumoDiscovered,
+    today: t.rumoToday,
+    attempts: t.attempts,
+    answer: t.answer,
+    confirm: t.confirm,
+    wrong: t.rumoWrong,
+    correct: t.correct,
+    next: t.rumoNext,
+    final: t.rumoFinal,
+    finalSuccess: t.rumoFinalSuccess,
+    finalFailure: t.rumoFinalFailure,
+    tryAgain: t.tryAgain,
+    share: t.share,
+    shareCopied: t.shareCopied,
   };
   const enabledChallengeLanguages = enabled.filter((language) =>
     approvedLanguages.includes(language as PlatformLanguage),
@@ -746,6 +776,8 @@ export default function Page() {
                       progress={
                         game.id === "tracos"
                           ? gameProgress
+                          : game.id === "rumo"
+                            ? t.rumoChapterProgress
                           : game.playable
                             ? `${completedGames.includes(game.id) ? 1 : 0}/1 ${t.gameProgress}`
                             : t.comingSoon
@@ -873,6 +905,13 @@ export default function Page() {
             markGameCompleted("elos");
             setShowCalendar(false);
           }}
+        />
+      )}
+      {screen === "rumo" && (
+        <RumoGame
+          language={locale}
+          labels={rumoLabels}
+          onBack={() => setScreen("home")}
         />
       )}
 

@@ -1,8 +1,8 @@
 import rawRegistry from './game-registry.json';
 
-export type GameId = 'tracos' | 'lexo' | 'elos' | 'nexos';
+export type GameId = 'tracos' | 'lexo' | 'elos' | 'nexos' | 'rumo';
 export type PlatformLanguage = 'pt' | 'en' | 'es' | 'fr';
-export type GameEngine = 'drawing' | 'word';
+export type GameEngine = 'drawing' | 'word' | 'logic';
 export type ChallengeStatus = 'available' | 'in_progress' | 'completed_success' | 'completed_failure' | 'unavailable';
 
 export type GameDefinition = {
