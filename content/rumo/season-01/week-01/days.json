@@ -2,86 +2,86 @@
   {
     "day": 1,
     "type": "pattern",
-    "kind": { "pt": "Padrão", "en": "Pattern", "es": "Patrón", "fr": "Motif" },
+    "kind": { "pt": "A fundação", "en": "The foundation", "es": "La fundacion", "fr": "La fondation" },
     "layer": "foundation",
     "title": { "pt": "A primeira pedra", "en": "The first stone", "es": "La primera piedra", "fr": "La premiere pierre" },
-    "story": { "pt": "Entre as ruinas, uma planta mostra a base do observatorio. Qual peca completa o desenho?", "en": "Among the ruins, a plan shows the observatory base. Which piece completes the drawing?", "es": "Entre las ruinas, un plano muestra la base. Que pieza completa el dibujo?", "fr": "Parmi les ruines, un plan montre la base. Quelle piece complete le dessin?" },
-    "clue": { "pt": "A base tem tres lados iguais e uma entrada voltada para o leste.", "en": "The base has three equal sides and an entrance facing east.", "es": "La base tiene tres lados iguales y una entrada hacia el este.", "fr": "La base a trois cotes egaux et une entree vers l'est." },
-    "question": { "pt": "Qual formato deve ser colocado na fundacao?", "en": "Which shape belongs on the foundation?", "es": "Que forma debe ir en la base?", "fr": "Quelle forme va sur la fondation?" },
+    "story": { "pt": "As ruinas escondem a planta do observatorio. A primeira estrutura precisa ser reconstruida antes que a torre possa ser lida.", "en": "The ruins hide the observatory plan. The first structure must be rebuilt before the tower can be read.", "es": "Las ruinas esconden el plano del observatorio. La primera estructura debe reconstruirse antes de leer la torre.", "fr": "Les ruines cachent le plan de l'observatoire. La premiere structure doit etre reconstruite avant de lire la tour." },
+    "clue": { "pt": "A marca da fundacao tem tres lados iguais e uma abertura voltada para o leste.", "en": "The foundation mark has three equal sides and an opening facing east.", "es": "La marca de la base tiene tres lados iguales y una abertura hacia el este.", "fr": "La marque de la fondation a trois cotes egaux et une ouverture vers l'est." },
+    "question": { "pt": "Qual formato completa a fundacao?", "en": "Which shape completes the foundation?", "es": "Que forma completa la base?", "fr": "Quelle forme complete la fondation?" },
     "options": [
-      { "id": "a", "label": { "pt": "Triangulo", "en": "Triangle", "es": "Triangulo", "fr": "Triangle" } },
-      { "id": "b", "label": { "pt": "Circulo", "en": "Circle", "es": "Circulo", "fr": "Cercle" } },
-      { "id": "c", "label": { "pt": "Quadrado", "en": "Square", "es": "Cuadrado", "fr": "Carre" } }
+      { "id": "a", "label": { "pt": "Triangulo com abertura a leste", "en": "Triangle with an opening to the east", "es": "Triangulo con abertura al este", "fr": "Triangle avec une ouverture a l'est" } },
+      { "id": "b", "label": { "pt": "Circulo fechado", "en": "Closed circle", "es": "Circulo cerrado", "fr": "Cercle ferme" } },
+      { "id": "c", "label": { "pt": "Quadrado com abertura ao norte", "en": "Square with an opening to the north", "es": "Cuadrado con abertura al norte", "fr": "Carre avec une ouverture au nord" } }
     ],
     "answer": "a",
-    "explanation": { "pt": "Tres lados iguais formam um triangulo.", "en": "Three equal sides form a triangle.", "es": "Tres lados iguales forman un triangulo.", "fr": "Trois cotes egaux forment un triangle." }
+    "explanation": { "pt": "O triangulo completa a fundacao. A abertura para o leste indica onde procurar a proxima marca: na torre.", "en": "The triangle completes the foundation. Its opening to the east points to the next mark: the tower.", "es": "El triangulo completa la base. Su abertura hacia el este apunta a la siguiente marca: la torre.", "fr": "Le triangle complete la fondation. Son ouverture vers l'est indique la prochaine marque: la tour." }
   },
   {
     "day": 2,
     "type": "sequence",
-    "kind": { "pt": "Sequência", "en": "Sequence", "es": "Secuencia", "fr": "Séquence" },
+    "kind": { "pt": "A torre", "en": "The tower", "es": "La torre", "fr": "La tour" },
     "layer": "tower",
-    "title": { "pt": "A torre", "en": "The tower", "es": "La torre", "fr": "La tour" },
-    "story": { "pt": "A base revela marcas de altura. A torre precisa continuar o padrao sem esconder a janela central.", "en": "The base reveals height marks. The tower must continue the pattern without hiding the central window.", "es": "La base revela marcas de altura. La torre debe continuar el patron sin cubrir la ventana central.", "fr": "La base revele des marques de hauteur. La tour doit continuer le motif." },
-    "clue": { "pt": "Cada nivel alterna uma janela clara e duas janelas escuras.", "en": "Each level alternates one light window and two dark windows.", "es": "Cada nivel alterna una ventana clara y dos oscuras.", "fr": "Chaque niveau alterne une fenetre claire et deux fenetres sombres." },
-    "question": { "pt": "Qual sequencia vem depois de claro, escuro, escuro?", "en": "What comes after light, dark, dark?", "es": "Que viene despues de claro, oscuro, oscuro?", "fr": "Que vient apres clair, sombre, sombre?" },
+    "title": { "pt": "A janela da torre", "en": "The tower window", "es": "La ventana de la torre", "fr": "La fenetre de la tour" },
+    "story": { "pt": "A fundacao aponta para a torre. Nela, as janelas formam o mesmo ritmo em cada nivel: uma clara e duas escuras.", "en": "The foundation points to the tower. Its windows repeat the same rhythm on every level: one light and two dark.", "es": "La base apunta a la torre. Sus ventanas repiten el mismo ritmo en cada nivel: una clara y dos oscuras.", "fr": "La fondation indique la tour. Ses fenetres repetent le meme rythme a chaque niveau: une claire et deux sombres." },
+    "clue": { "pt": "O primeiro sinal e claro; depois dele vem escuro, escuro. O ciclo aponta para a sala do mapa.", "en": "The first signal is light; dark, dark follow it. The cycle points to the map room.", "es": "La primera senal es clara; despues vienen oscuro, oscuro. El ciclo apunta a la sala del mapa.", "fr": "Le premier signal est clair; sombre, sombre le suivent. Le cycle indique la salle de la carte." },
+    "question": { "pt": "Qual sinal vem depois de claro, escuro, escuro?", "en": "Which signal comes after light, dark, dark?", "es": "Que senal viene despues de claro, oscuro, oscuro?", "fr": "Quel signal vient apres clair, sombre, sombre?" },
     "options": [
       { "id": "a", "label": { "pt": "Claro", "en": "Light", "es": "Claro", "fr": "Clair" } },
       { "id": "b", "label": { "pt": "Escuro", "en": "Dark", "es": "Oscuro", "fr": "Sombre" } },
       { "id": "c", "label": { "pt": "Sem janela", "en": "No window", "es": "Sin ventana", "fr": "Sans fenetre" } }
     ],
     "answer": "a",
-    "explanation": { "pt": "O padrao reinicia a cada tres janelas: claro, escuro, escuro.", "en": "The pattern restarts every three windows: light, dark, dark.", "es": "El patron reinicia cada tres ventanas.", "fr": "Le motif recommence toutes les trois fenetres." }
+    "explanation": { "pt": "O ciclo e claro, escuro, escuro. A nova janela clara confirma a direcao da sala do mapa.", "en": "The cycle is light, dark, dark. The new light window confirms the direction to the map room.", "es": "El ciclo es claro, oscuro, oscuro. La nueva ventana clara confirma la direccion de la sala del mapa.", "fr": "Le cycle est clair, sombre, sombre. La nouvelle fenetre claire confirme la direction de la salle de la carte." }
   },
   {
     "day": 3,
     "type": "path",
-    "kind": { "pt": "Caminho", "en": "Path", "es": "Camino", "fr": "Chemin" },
+    "kind": { "pt": "A sala do mapa", "en": "The map room", "es": "La sala del mapa", "fr": "La salle de la carte" },
     "layer": "map-room",
-    "title": { "pt": "O mapa", "en": "The map", "es": "El mapa", "fr": "La carte" },
-    "story": { "pt": "Um mapa antigo aponta para quatro direcoes. Apenas uma delas passa pela montanha e chega ao observatorio.", "en": "An old map points in four directions. Only one crosses the mountain and reaches the observatory.", "es": "Un mapa antiguo apunta a cuatro direcciones. Solo una cruza la montana y llega al observatorio.", "fr": "Une vieille carte indique quatre directions. Une seule traverse la montagne." },
-    "clue": { "pt": "A trilha correta nunca passa duas vezes pelo mesmo simbolo.", "en": "The correct path never crosses the same symbol twice.", "es": "El camino correcto nunca pasa dos veces por el mismo simbolo.", "fr": "Le bon chemin ne passe jamais deux fois par le meme symbole." },
-    "question": { "pt": "Qual trilha respeita a pista?", "en": "Which path follows the clue?", "es": "Que camino sigue la pista?", "fr": "Quel chemin suit l'indice?" },
+    "title": { "pt": "O caminho sem repeticao", "en": "The path without repetition", "es": "El camino sin repeticion", "fr": "Le chemin sans repetition" },
+    "story": { "pt": "A janela clara da torre ilumina um mapa na sala ao lado. O mapa mostra tres simbolos entre a torre e o telescopio.", "en": "The tower's light window illuminates a map in the next room. It shows three symbols between the tower and the telescope.", "es": "La ventana clara de la torre ilumina un mapa en la sala siguiente. Muestra tres simbolos entre la torre y el telescopio.", "fr": "La fenetre claire de la tour eclaire une carte dans la salle voisine. Elle montre trois symboles entre la tour et le telescope." },
+    "clue": { "pt": "A trilha correta usa tres simbolos diferentes e termina na montanha, onde o telescopio esta apontado.", "en": "The correct path uses three different symbols and ends at the mountain, where the telescope points.", "es": "El camino correcto usa tres simbolos diferentes y termina en la montana, hacia donde apunta el telescopio.", "fr": "Le bon chemin utilise trois symboles differents et finit a la montagne, vers laquelle pointe le telescope." },
+    "question": { "pt": "Qual trilha pode ser seguida?", "en": "Which path can be followed?", "es": "Que camino se puede seguir?", "fr": "Quel chemin peut-on suivre?" },
     "options": [
       { "id": "a", "label": { "pt": "Lua - arvore - lua", "en": "Moon - tree - moon", "es": "Luna - arbol - luna", "fr": "Lune - arbre - lune" } },
       { "id": "b", "label": { "pt": "Lua - arvore - ponte", "en": "Moon - tree - bridge", "es": "Luna - arbol - puente", "fr": "Lune - arbre - pont" } },
       { "id": "c", "label": { "pt": "Ponte - montanha - ponte", "en": "Bridge - mountain - bridge", "es": "Puente - montana - puente", "fr": "Pont - montagne - pont" } }
     ],
     "answer": "b",
-    "explanation": { "pt": "A trilha B usa tres simbolos diferentes e chega a montanha.", "en": "Path B uses three different symbols and reaches the mountain.", "es": "El camino B usa tres simbolos distintos.", "fr": "Le chemin B utilise trois symboles differents." }
+    "explanation": { "pt": "A trilha B nao repete simbolos e termina na montanha. Ela leva ao telescopio no alto do observatorio.", "en": "Path B does not repeat symbols and ends at the mountain. It leads to the telescope above the observatory.", "es": "El camino B no repite simbolos y termina en la montana. Lleva al telescopio sobre el observatorio.", "fr": "Le chemin B ne repete aucun symbole et finit a la montagne. Il mene au telescope au-dessus de l'observatoire." }
   },
   {
     "day": 4,
     "type": "ordering",
-    "kind": { "pt": "Ordem", "en": "Order", "es": "Orden", "fr": "Ordre" },
+    "kind": { "pt": "O telescopio", "en": "The telescope", "es": "El telescopio", "fr": "Le telescope" },
     "layer": "telescope",
-    "title": { "pt": "O telescopio", "en": "The telescope", "es": "El telescopio", "fr": "Le telescope" },
-    "story": { "pt": "O telescopio ainda funciona, mas sua lente guarda uma ordem de sinais.", "en": "The telescope still works, but its lens holds an order of signals.", "es": "El telescopio aun funciona, pero su lente guarda un orden de senales.", "fr": "Le telescope fonctionne encore, mais sa lentille garde un ordre de signaux." },
-    "clue": { "pt": "O sinal mais curto vem antes do sinal mais longo.", "en": "The shortest signal comes before the longest signal.", "es": "La senal mas corta viene antes de la mas larga.", "fr": "Le signal le plus court vient avant le plus long." },
-    "question": { "pt": "Qual ordem deve ser usada?", "en": "Which order should be used?", "es": "Que orden debe usarse?", "fr": "Quel ordre faut-il utiliser?" },
+    "title": { "pt": "A ordem do sinal", "en": "The signal order", "es": "El orden de la senal", "fr": "L'ordre du signal" },
+    "story": { "pt": "A trilha chega ao telescopio. Sua lente guarda tres pulsos, e a ordem correta pode acender a luz no topo.", "en": "The path reaches the telescope. Its lens holds three pulses, and the correct order can light the beacon above.", "es": "El camino llega al telescopio. Su lente guarda tres pulsos, y el orden correcto puede encender la luz de arriba.", "fr": "Le chemin arrive au telescope. Sa lentille garde trois impulsions, et le bon ordre peut allumer la lumiere au sommet." },
+    "clue": { "pt": "O pulso mais curto vem primeiro, o mais longo por ultimo, e o medio fica entre os dois.", "en": "The shortest pulse comes first, the longest last, and the medium one stays between them.", "es": "El pulso mas corto va primero, el mas largo al final y el mediano queda entre los dos.", "fr": "L'impulsion la plus courte vient d'abord, la plus longue en dernier et la moyenne reste entre les deux." },
+    "question": { "pt": "Qual ordem acende a luz?", "en": "Which order lights the beacon?", "es": "Que orden enciende la luz?", "fr": "Quel ordre allume la lumiere?" },
     "options": [
       { "id": "a", "label": { "pt": "Curto - medio - longo", "en": "Short - medium - long", "es": "Corto - medio - largo", "fr": "Court - moyen - long" } },
       { "id": "b", "label": { "pt": "Longo - curto - medio", "en": "Long - short - medium", "es": "Largo - corto - medio", "fr": "Long - court - moyen" } },
       { "id": "c", "label": { "pt": "Medio - longo - curto", "en": "Medium - long - short", "es": "Medio - largo - corto", "fr": "Moyen - long - court" } }
     ],
     "answer": "a",
-    "explanation": { "pt": "A sequencia cresce do menor para o maior sinal.", "en": "The sequence grows from the shortest to the longest signal.", "es": "La secuencia crece de la senal mas corta a la mas larga.", "fr": "La sequence va du signal le plus court au plus long." }
+    "explanation": { "pt": "Do menor para o maior, a ordem e curto, medio, longo. O sinal alcança a luz do observatorio.", "en": "From shortest to longest, the order is short, medium, long. The signal reaches the observatory beacon.", "es": "De menor a mayor, el orden es corto, medio, largo. La senal llega a la luz del observatorio.", "fr": "Du plus court au plus long, l'ordre est court, moyen, long. Le signal atteint la lumiere de l'observatoire." }
   },
   {
     "day": 5,
     "type": "deduction",
-    "kind": { "pt": "Dedução final", "en": "Final deduction", "es": "Deducción final", "fr": "Déduction finale" },
+    "kind": { "pt": "A deducao final", "en": "The final deduction", "es": "La deduccion final", "fr": "La deduction finale" },
     "layer": "signal-light",
     "title": { "pt": "A ultima mensagem", "en": "The final message", "es": "El ultimo mensaje", "fr": "Le dernier message" },
-    "story": { "pt": "Com o observatorio reconstruido, a luz revela a pergunta final. As pistas apontam para uma unica resposta.", "en": "With the observatory restored, the light reveals the final question. The clues point to one answer.", "es": "Con el observatorio reconstruido, la luz revela la pregunta final.", "fr": "L'observatoire restaure, la lumiere revele la question finale." },
-    "clue": { "pt": "A mensagem veio de quem conhecia a torre, o mapa e o ceu.", "en": "The message came from someone who knew the tower, the map, and the sky.", "es": "El mensaje vino de alguien que conocia la torre, el mapa y el cielo.", "fr": "Le message vient de quelqu'un qui connaissait la tour, la carte et le ciel." },
+    "story": { "pt": "A luz se acende. Agora, as quatro pistas formam uma mensagem: a fundacao, a janela da torre, o caminho do mapa e a ordem do telescopio.", "en": "The beacon lights up. Now the four clues form a message: the foundation, the tower window, the map path, and the telescope order.", "es": "La luz se enciende. Ahora las cuatro pistas forman un mensaje: la base, la ventana de la torre, el camino del mapa y el orden del telescopio.", "fr": "La lumiere s'allume. Les quatre indices forment maintenant un message: la fondation, la fenetre de la tour, le chemin de la carte et l'ordre du telescope." },
+    "clue": { "pt": "Quem deixou uma fundacao triangular, estudou os ceus e conhecia o mecanismo do telescopio?", "en": "Who left a triangular foundation, studied the sky, and knew the telescope mechanism?", "es": "Quien dejo una base triangular, estudio el cielo y conocia el mecanismo del telescopio?", "fr": "Qui a laisse une fondation triangulaire, etudie le ciel et connaissait le mecanisme du telescope?" },
     "question": { "pt": "Quem enviou o sinal?", "en": "Who sent the signal?", "es": "Quien envio la senal?", "fr": "Qui a envoye le signal?" },
     "options": [
-      { "id": "a", "label": { "pt": "Um viajante", "en": "A traveler", "es": "Un viajero", "fr": "Un voyageur" } },
-      { "id": "b", "label": { "pt": "A antiga astronom a", "en": "The former astronomer", "es": "La antigua astronom a", "fr": "L'ancienne astronome" } },
-      { "id": "c", "label": { "pt": "Uma tempestade", "en": "A storm", "es": "Una tormenta", "fr": "Une tempete" } }
+      { "id": "a", "label": { "pt": "Um viajante que passou pelas ruinas", "en": "A traveler who passed the ruins", "es": "Un viajero que paso por las ruinas", "fr": "Un voyageur passe par les ruines" } },
+      { "id": "b", "label": { "pt": "A antiga astronoma do observatorio", "en": "The observatory's former astronomer", "es": "La antigua astronoma del observatorio", "fr": "L'ancienne astronome de l'observatoire" } },
+      { "id": "c", "label": { "pt": "Uma tempestade que moveu a luz", "en": "A storm that moved the light", "es": "Una tormenta que movio la luz", "fr": "Une tempete qui a deplace la lumiere" } }
     ],
     "answer": "b",
-    "explanation": { "pt": "As pistas mostram que a mensagem foi deixada pela antiga astronoma.", "en": "The clues show that the message was left by the former astronomer.", "es": "Las pistas muestran que el mensaje fue dejado por la antigua astronoma.", "fr": "Les indices montrent que le message vient de l'ancienne astronome." }
+    "explanation": { "pt": "A antiga astronoma conhecia a fundacao, a torre, o mapa e o telescopio. Ela deixou o sinal para ser encontrado por quem reconstruisse o observatorio.", "en": "The former astronomer knew the foundation, tower, map, and telescope. She left the signal to be found by whoever rebuilt the observatory.", "es": "La antigua astronoma conocia la base, la torre, el mapa y el telescopio. Dejo la senal para quien reconstruyera el observatorio.", "fr": "L'ancienne astronome connaissait la fondation, la tour, la carte et le telescope. Elle a laisse le signal pour qui reconstruirait l'observatoire." }
   }
 ]
