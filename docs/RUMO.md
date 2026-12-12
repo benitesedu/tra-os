@@ -6,7 +6,7 @@ Rumo is a five-step daily chapter game. The player revisits the current illustra
 
 In non-production environments, the API exposes the five stages through the `stage` request field. The client keeps local test progress under `kurio-rumo:<language>`, so the next stage can be tested immediately after completing the current one.
 
-Production rejects the test mode automatically when `NODE_ENV=production`. The calendar uses `America/Sao_Paulo`: Monday through Friday expose stages one through five, and Saturday remains the closing/recovery day.
+Production rejects the test mode automatically when `NODE_ENV=production`. Each new visitor starts at stage one; progress is kept on the machine, while authenticated progress is persisted with the account. The chapter advances only after the current stage is completed.
 
 ## Content
 

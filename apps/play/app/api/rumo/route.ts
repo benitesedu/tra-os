@@ -10,7 +10,6 @@ import {
   rumoScore,
   rumoWeek,
   RUMO_MAX_ATTEMPTS,
-  stageForDay,
 } from '../../../../../packages/rumo-engine';
 import type { RumoLocale } from '../../../../../packages/rumo-engine/types';
 import { admin, currentUser, saveGameScore, SESSION_COOKIE } from '../../../lib/auth';
@@ -58,9 +57,45 @@ export async function POST(request: Request) {
     const locale = localeOrDefault(body.locale);
     const isTest = testMode();
     const today = brazilDay();
-    const stage = isTest
-      ? requestedStage(body.stage) || 1
-      : stageForDay(today);
+    const user = await currentPlayer();
+    let serverHistory: { stage: number; points: number; correct: boolean; clue: string }[] = [];
+    // Rumo progress belongs to the player, not to the calendar day.
+    let stage = requestedStage(body.stage) || 1;
+    if (!isTest && user) {
+      try {
+        const { data: progress } = await admin()
+          .from('rumo_progress')
+          .select('completed_days')
+          .eq('user_id', user.id)
+          .eq('week_id', rumoWeek.id)
+          .eq('language_code', locale)
+          .maybeSingle();
+        const completedDays = Array.isArray(progress?.completed_days) ? progress.completed_days : [];
+        const highestCompleted = Math.max(0, ...completedDays.map(Number).filter(Number.isInteger));
+        stage = Math.min(5, highestCompleted + 1);
+        if (body.action !== 'guess' && completedDays.length) {
+          const { data: attempts } = await admin()
+            .from('rumo_attempts')
+            .select('day_number,attempt_number,points_after,is_correct')
+            .eq('user_id', user.id)
+            .eq('week_id', rumoWeek.id)
+            .eq('language_code', locale)
+            .order('attempt_number', { ascending: false });
+          const latest = new Map<number, { points: number; correct: boolean }>();
+          for (const attempt of attempts || []) {
+            if (!latest.has(attempt.day_number)) latest.set(attempt.day_number, { points: attempt.points_after, correct: attempt.is_correct });
+          }
+          serverHistory = completedDays.map((completedStage) => ({
+            stage: completedStage,
+            points: latest.get(completedStage)?.points || 0,
+            correct: latest.get(completedStage)?.correct || false,
+            clue: getRumoDay(completedStage).clue[locale],
+          }));
+        }
+      } catch {
+        // A missing optional progress table must not block a new game.
+      }
+    }
 
     if (!stage) {
       return NextResponse.json(
@@ -75,6 +110,7 @@ export async function POST(request: Request) {
       return NextResponse.json({
         ...payload,
         stage,
+        history: serverHistory,
         challengeDate: isTest ? `teste-${stage}` : today,
         testMode: isTest,
         maxAttempts: RUMO_MAX_ATTEMPTS,
@@ -97,7 +133,6 @@ export async function POST(request: Request) {
     const failed = !correct && attempts >= RUMO_MAX_ATTEMPTS;
     const ended = correct || failed;
     const points = rumoScore(Math.max(0, attempts - 1), correct);
-    const user = await currentPlayer();
     const challengeDate = isTest ? `2026-12-${String(13 + stage).padStart(2, '0')}` : today;
     if (user) {
       try {

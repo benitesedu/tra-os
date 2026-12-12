@@ -105,6 +105,7 @@ export function RumoGame({
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.error || "Não foi possível iniciar o Rumo.");
         setStage(data.stage);
+        if (Array.isArray(data.history) && data.history.length) setHistory((current) => current.length ? current : data.history);
         setPayload(data);
       })
       .catch((error) => setNotice(error instanceof Error ? error.message : "Não foi possível iniciar o Rumo."))
