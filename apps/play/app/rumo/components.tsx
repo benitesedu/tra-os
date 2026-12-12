@@ -6,6 +6,7 @@ import { RumoIllustrationView } from "../../../../packages/rumo-engine/illustrat
 import type { RumoIllustration, RumoLocale } from "../../../../packages/rumo-engine/types";
 
 type Payload = {
+  stage: number;
   chapter: { title: string; subtitle: string };
   illustration: RumoIllustration;
     day: {
@@ -103,6 +104,7 @@ export function RumoGame({
       .then(async (response) => {
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.error || "Não foi possível iniciar o Rumo.");
+        setStage(data.stage);
         setPayload(data);
       })
       .catch((error) => setNotice(error instanceof Error ? error.message : "Não foi possível iniciar o Rumo."))
