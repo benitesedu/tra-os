@@ -37,6 +37,7 @@ function publicPayload(stage: number, locale: RumoLocale) {
     illustration: rumoIllustration,
     day: {
       ...publicDay(day),
+      kind: day.kind[locale],
       title: day.title[locale],
       story: day.story[locale],
       clue: day.clue[locale],
